@@ -1,0 +1,4 @@
+547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336  solution.ndjson  51484655 bytes
+22aa9a82635c107400c283d1eb5a49de17a3224e7735bcdede4df180e4ebb372  challenge.ndjson  26997940 bytes
+fe4cda6af37d9b558ecd4cd1ad65b4095be4e894ead0467ffb4843cefd8a8bbb  challenge-wrong.ndjson  26958437 bytes
+c985fdf7a5b01bc73423026445fa8df3dbb7a175c6968eac8a3682a515fc957b  controls.ndjson  52534838 bytes

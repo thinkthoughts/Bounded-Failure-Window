@@ -1,0 +1,32 @@
+PASS  P31 D/(2a) equals the variance formula: equal
+PASS  D   2F Pi/lam = 2 Sig Pi/lam^2: equal
+PASS  G1  sigma^2/F = V(nu, q): equal
+PASS  G2  dV/dq, thesis form: equal
+PASS  G2  dV/dq, Task 14 form: equal
+PASS  G2  dV/dnu, thesis form: equal
+PASS  G2  dV/dnu, Task 14 form: equal
+PASS  G3  V(nu, q+) = v: equal
+PASS  G3  V(nu, q-) = v: equal
+PASS  G4  q* = 2(r - 1)/nu: equal
+PASS  G4  nu q*^2/4 + q* - 1 = 0: equal
+PASS  G4  V(nu, q*) = q*: equal
+PASS  G4  (r/lam)^2 = 1 + nu: equal
+PASS  G4  q* = sigma*^2/F: equal
+PASS  G5  rational part of G+: equal
+PASS  G5  squared root part of G+: equal
+PASS  G6  rational part of P/F: equal
+PASS  G6  squared root part of P/F: equal
+PASS  C33 V - 1 = nu q (q - 2)/(4 + 2 nu q): equal
+PASS  C33 sigma^2 - F = F nu q (q - 2)/(4 + 2 nu q): equal
+PASS  B0  V(nu, 0) = 1: equal
+PASS  B2  V(nu, 2) = 1: equal
+PASS  C-1 numerator nu q^2/2: unequal
+PASS  C-2 denominator nu q/4: unequal
+PASS  C-3 nu without the factor 2: unequal
+PASS  C-4 excess factor (q - 1): unequal
+PASS  C-5 excess denominator 2 + 2 nu q: unequal
+PASS  C-6 wrong radicand in q+: unequal
+PASS  C-7 V(nu, 1) = 1: unequal
+PASS  exact rational points: 12000 tested, 0 bad; variance below/at/above the floor 4454/4000/3546
+PASS  negative gain G=-1/2 at lam=Sig=Pi=1: variance 9/4 > F = 1 with q = -1/2
+RESULT PASS

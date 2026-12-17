@@ -1,0 +1,14 @@
+PASS  thesis/Thesis_Draft_full.md sha256 f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1
+PASS  S-CONV lines 94-94 sha256 c085fbf826674711f0ad4566e547e75b2e5b7a64370d8b107352e79f91852ab2  section 1.7, noise convention and floor
+PASS  S-VER lines 302-302 sha256 1edd2d7670d44a86e34acc90ba911241e1fef4648835bbbdc1ab8069355ba412  chapter 3, verification status printed for Theorem 3.2
+PASS  S-3.1-EQ lines 306-312 sha256 208e61901e9bdbcff715e42224a1200cdf2203481623145b8d2994025b9b6ea7  section 3.1, model equation and variance formula
+PASS  S-3.1 lines 314-314 sha256 3f06434042397dccbc42fa2f627e5f0431be717d6e7adadd472ed1ca62331643  Proposition 3.1, statement with conventions
+PASS  S-3.1-PF lines 316-316 sha256 a930671cc4253685ae99e96d158c5e134d0885c60e6be6affef905dfb9702cfc  Proposition 3.1, proof
+PASS  S-3.2-COORD lines 320-326 sha256 488708b78e219a44e997e1a47f435a70f19ee48a256d8e88e7891569d1a7b758  section 3.2, coordinates ν and q
+PASS  S-3.2 lines 330-334 sha256 6144d73040897870546c96a3d69896f7324511800316df8362a551f813e59856  Theorem 3.2, statement
+PASS  S-3.2-PF lines 336-336 sha256 7c2c213d0e97e49db2474f9aa463c063d9c9d47e7eabac951406b81b6dd0f417  Theorem 3.2, proof
+PASS  S-3.3-ID lines 348-352 sha256 0aba0f6f976aba6464f7049899524494deaf040d53d2ebb7477e011bed187525  section 3.3, the displayed excess identity
+PASS  S-3.3 lines 354-354 sha256 7d9877029d554960df2ccf6acfa8e912b3eda8d54fbce173a7cef07d80aa3807  Corollary 3.3, statement
+PASS  S-SCOPE lines 479-479 sha256 a36a08229e4bea98cbdbd457c172f7c4e20f6e2dc4af15ed399299cb392bc408  section 3.8, scope of the normal form
+PASS  S-5.1 lines 641-641 sha256 68ae91c71b7a7a9e739bf49473420c807fc1e7a17b20fd6b6601f3e484839319  Theorem 5.1, where λ, Σ > 0 and G ≥ 0 are printed
+RESULT PASS

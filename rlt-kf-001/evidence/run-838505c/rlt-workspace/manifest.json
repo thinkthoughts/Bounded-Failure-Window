@@ -1,0 +1,267 @@
+{
+ "boundary": "identifies bytes; it shows neither who wrote them nor that they are true, and replays no proof",
+ "files": [
+  {
+   "bytes": 2110,
+   "path": "checks/procedures.json",
+   "sha256": "1dc143ae31b690c950c0d2c5b6353e9bfc907702f720a92539be6bb173a7efe7"
+  },
+  {
+   "bytes": 1310,
+   "path": "evidence/run-0001/CT-ADMITTED/execution.json",
+   "sha256": "a4df559947226cb6c0c64a8d921672474f224936314382f8763cdafb32ab793c"
+  },
+  {
+   "bytes": 4129,
+   "path": "evidence/run-0001/CT-ADMITTED/native.json",
+   "sha256": "5bcbae9767b1c852754a3f26b9a49aaeca4fe4eb7c40faf0312b4dc52f184083"
+  },
+  {
+   "bytes": 1001,
+   "path": "evidence/run-0001/CT-ADMITTED/raw/oxilean.stderr",
+   "sha256": "564f259df2323510412f5534cea255befa9427fc099b2a3ef02b4993131b3904"
+  },
+  {
+   "bytes": 935533,
+   "path": "evidence/run-0001/CT-ADMITTED/raw/oxilean.stdout",
+   "sha256": "fab97530238f23dc49fac89c685b789e7787959f11038517c7975d3969b8f0c8"
+  },
+  {
+   "bytes": 1318,
+   "path": "evidence/run-0001/CT-THRESHOLD/execution.json",
+   "sha256": "7395a3dfaa6eb3a376e4a2e07e245ef5dde030d544eef882bac1f24b11f82314"
+  },
+  {
+   "bytes": 4180,
+   "path": "evidence/run-0001/CT-THRESHOLD/native.json",
+   "sha256": "5ca96f754860fb413cab1daedac556e31948f0dbe6e3df9a93fcbc8f54f2b1ba"
+  },
+  {
+   "bytes": 1041,
+   "path": "evidence/run-0001/CT-THRESHOLD/raw/oxilean.stderr",
+   "sha256": "7a93cab0e63d831278acb7a1cda208f61c0bbd88ba30fee398baf525617368d7"
+  },
+  {
+   "bytes": 1795880,
+   "path": "evidence/run-0001/CT-THRESHOLD/raw/oxilean.stdout",
+   "sha256": "aa563cfabdd969401f09780e3cc610eba69e8c51450c9185a8d9300cd240a2bf"
+  },
+  {
+   "bytes": 1486,
+   "path": "evidence/run-0001/EV-INVENTORY/execution.json",
+   "sha256": "b536bce5a4eecb272d9e95ff896b204a1e812a8a4c1db7bfd4758a34b8e516f9"
+  },
+  {
+   "bytes": 1598,
+   "path": "evidence/run-0001/EV-INVENTORY/native.json",
+   "sha256": "1fec7658a3a4849d144b301b5942c262b7f45843437c14fee19062d9c92e8471"
+  },
+  {
+   "bytes": 1443,
+   "path": "evidence/run-0001/NC-ENGINES/execution.json",
+   "sha256": "c6191c5f8ff5a4ff7abc44575a6cf926384d73437041268f3edb95f15fd4da2c"
+  },
+  {
+   "bytes": 8949931,
+   "path": "evidence/run-0001/NC-ENGINES/native.json",
+   "sha256": "6c04ec4d14c88a97239170e605d20a6090917e8f83f199ba82c58f041fec52bf"
+  },
+  {
+   "bytes": 46,
+   "path": "evidence/run-0001/NC-ENGINES/raw/engine-1.stderr",
+   "sha256": "aff43507a092e608840a70421578f4a3aef581ba46117899f9b125f019cf2a6a"
+  },
+  {
+   "bytes": 1812514,
+   "path": "evidence/run-0001/NC-ENGINES/raw/engine-1.stdout",
+   "sha256": "724ac864a2f73986c0eb295791d627008bf48e3fecf1f3c6f98d4b33444cfa90"
+  },
+  {
+   "bytes": 0,
+   "path": "evidence/run-0001/NC-ENGINES/raw/engine-2.stderr",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 1268212,
+   "path": "evidence/run-0001/NC-ENGINES/raw/engine-2.stdout",
+   "sha256": "7f1c44f0c72513021551977e7f447196c881596fa956917f9a88c0e0fff80188"
+  },
+  {
+   "bytes": 1027,
+   "path": "evidence/run-0001/NF-DEFINITIONS/execution.json",
+   "sha256": "56b8a126ad390a6bd41aeff90058164fb407307958e3f2839a62a1b942910662"
+  },
+  {
+   "bytes": 6635,
+   "path": "evidence/run-0001/NF-DEFINITIONS/native.json",
+   "sha256": "a46a8fc898bad3661a6ba683c5bc5e84f0ed467892497d25d6c0c5b0f40458e5"
+  },
+  {
+   "bytes": 1443,
+   "path": "evidence/run-0001/NF-ENGINES/execution.json",
+   "sha256": "d0c99195a2dac1edf421b53b23104333ae651bc4e2028e81a4b0a73cdbd98b03"
+  },
+  {
+   "bytes": 8869530,
+   "path": "evidence/run-0001/NF-ENGINES/native.json",
+   "sha256": "5da274fce15602283ca0499a1493039a7e0e7c167a039eff029e4ce46e9408ce"
+  },
+  {
+   "bytes": 46,
+   "path": "evidence/run-0001/NF-ENGINES/raw/engine-1.stderr",
+   "sha256": "d8c7969638f968e926f2ecdf47485f11431b986bc78314e5b71b869f7e274a3b"
+  },
+  {
+   "bytes": 1795869,
+   "path": "evidence/run-0001/NF-ENGINES/raw/engine-1.stdout",
+   "sha256": "37433b1bc87e02eaa884217462288a726ae781f62c361fce9be7973ebd33b575"
+  },
+  {
+   "bytes": 0,
+   "path": "evidence/run-0001/NF-ENGINES/raw/engine-2.stderr",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "bytes": 1256818,
+   "path": "evidence/run-0001/NF-ENGINES/raw/engine-2.stdout",
+   "sha256": "aa9a7cd624d0f12e03ce07d6ecbfc31aae8f6b34dcdca3573a7a1ac092b5e765"
+  },
+  {
+   "bytes": 1308,
+   "path": "evidence/run-0001/NF-VERIFY/execution.json",
+   "sha256": "1392a525d2344f0ce5a08bfd60aec71b5fb3e9d7a93cbd985e46910e4171af21"
+  },
+  {
+   "bytes": 16870,
+   "path": "evidence/run-0001/NF-VERIFY/native.json",
+   "sha256": "1305726c8285663f7a48d04999b1628cec2e7f46b8a0031889e4735fcd52017f"
+  },
+  {
+   "bytes": 2337,
+   "path": "evidence/run-0001/NF-VERIFY/raw/oxilean.stderr",
+   "sha256": "628d6e54ad0e5569258c5549543119f76840f1eb208c6615c85560ec594c5639"
+  },
+  {
+   "bytes": 1797594,
+   "path": "evidence/run-0001/NF-VERIFY/raw/oxilean.stdout",
+   "sha256": "acd2d471dfb0956840aa03ab386eec445cb61e552d0cfaf99bb123bed8483f06"
+  },
+  {
+   "bytes": 1471,
+   "path": "evidence/run-0001/run.json",
+   "sha256": "5079802ce918568fa4d97db6cf0ec69cc69d5c201c6441b5eeceb4814c544259"
+  },
+  {
+   "bytes": 2234,
+   "path": "inputs/lean/Challenge.lean",
+   "sha256": "0b7296e1382f83ba37497fca4c3efbbc08438f8b958f976d37bfe62c16ed9a12"
+  },
+  {
+   "bytes": 9569,
+   "path": "inputs/lean/NormalForm.lean",
+   "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+  },
+  {
+   "bytes": 26997940,
+   "path": "inputs/lean/challenge-as-export.ndjson",
+   "sha256": "22aa9a82635c107400c283d1eb5a49de17a3224e7735bcdede4df180e4ebb372"
+  },
+  {
+   "bytes": 26958437,
+   "path": "inputs/lean/challenge-wrong.ndjson",
+   "sha256": "fe4cda6af37d9b558ecd4cd1ad65b4095be4e894ead0467ffb4843cefd8a8bbb"
+  },
+  {
+   "bytes": 26997940,
+   "path": "inputs/lean/challenge.ndjson",
+   "sha256": "22aa9a82635c107400c283d1eb5a49de17a3224e7735bcdede4df180e4ebb372"
+  },
+  {
+   "bytes": 52534838,
+   "path": "inputs/lean/controls.ndjson",
+   "sha256": "c985fdf7a5b01bc73423026445fa8df3dbb7a175c6968eac8a3682a515fc957b"
+  },
+  {
+   "bytes": 3155,
+   "path": "inputs/lean/lake-manifest.json",
+   "sha256": "54d0b85230ae2537778df453e31e4148a456a6048714ad57396fd466dd951cf2"
+  },
+  {
+   "bytes": 51484655,
+   "path": "inputs/lean/solution.ndjson",
+   "sha256": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+  },
+  {
+   "bytes": 173675,
+   "path": "inputs/source/Thesis_Draft_full.md",
+   "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+  },
+  {
+   "bytes": 3695,
+   "path": "inputs/source/sources.json",
+   "sha256": "eee7a9b309f5e8efb61c4a8f9d1b204814023e33f945b79551b6eae535e98a21"
+  },
+  {
+   "bytes": 496,
+   "path": "lifecycle/0001-register.json",
+   "sha256": "99d853be4446bc61f7318f5a97ccdb5d1324f95a4cdccf13d751eece17b27e93"
+  },
+  {
+   "bytes": 1311,
+   "path": "lifecycle/0002-acquire.json",
+   "sha256": "9b8957dd0a7224b4e00f58fa937a55e74a59a9112003996f14779b1654db0cb1"
+  },
+  {
+   "bytes": 372,
+   "path": "lifecycle/0003-execute.json",
+   "sha256": "0af2da2653ca90bb92ab558ce35ae05b3e4d2c2a73a52e4e94bc3543004a528d"
+  },
+  {
+   "bytes": 382,
+   "path": "lifecycle/0004-reconcile.json",
+   "sha256": "cc3cb603f4e254925778b7b4dbf1eb00f9d1565faafc34f4d82923d8af131068"
+  },
+  {
+   "bytes": 55833,
+   "path": "results/reconciliation-0001.json",
+   "sha256": "5ca3fc8f9a4aaff15749469c55ce3fca2e72f4b6e8c5825055251bc9efe91a56"
+  },
+  {
+   "bytes": 18085,
+   "path": "specification/registration.json",
+   "sha256": "8178f3c9979c46a3e545e47de1a1ecb5194d4a393d48f355299b52d44fa8c05f"
+  },
+  {
+   "bytes": 3940,
+   "path": "workspace.json",
+   "sha256": "c0b223678b2053856c678755e6386bb51b01134bf1ef27bfb37dc99d29570ad2"
+  }
+ ],
+ "format": "rlt-ws/freeze/1",
+ "host_dependent": [
+  "execution.json: host (duration, tool builds)",
+  "run.json: host, tools, operator",
+  "raw stdout and stderr files (temporary paths, tool builds)",
+  "lifecycle events: at, operator",
+  "native documents: environment, timing, resources, executable digests"
+ ],
+ "id": "RLT-KF-001B",
+ "interrupted_runs": [],
+ "missing_artifacts": [],
+ "overall": "OBLIGATIONS_SATISFIED",
+ "parent": null,
+ "pins": {
+  "outcome_spec": {
+   "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+   "version": "1.0.0"
+  },
+  "rlt_commit": "06763c72114953a9b1f2251b8e7d993aae9674a6"
+ },
+ "reconciliation": {
+  "path": "results/reconciliation-0001.json",
+  "sha256": "5ca3fc8f9a4aaff15749469c55ce3fca2e72f4b6e8c5825055251bc9efe91a56"
+ },
+ "registration_sha256": "8178f3c9979c46a3e545e47de1a1ecb5194d4a393d48f355299b52d44fa8c05f",
+ "role": "developer",
+ "title": "Normal Form of the white-noise relay: exact real algebra"
+}

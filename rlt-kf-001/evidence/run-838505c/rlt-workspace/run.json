@@ -1,0 +1,47 @@
+{
+ "consent": {
+  "allow_exec": true,
+  "trusted_subjects": []
+ },
+ "executions": {
+  "CT-ADMITTED": "a4df559947226cb6c0c64a8d921672474f224936314382f8763cdafb32ab793c",
+  "CT-THRESHOLD": "7395a3dfaa6eb3a376e4a2e07e245ef5dde030d544eef882bac1f24b11f82314",
+  "EV-INVENTORY": "b536bce5a4eecb272d9e95ff896b204a1e812a8a4c1db7bfd4758a34b8e516f9",
+  "NC-ENGINES": "c6191c5f8ff5a4ff7abc44575a6cf926384d73437041268f3edb95f15fd4da2c",
+  "NF-DEFINITIONS": "56b8a126ad390a6bd41aeff90058164fb407307958e3f2839a62a1b942910662",
+  "NF-ENGINES": "d0c99195a2dac1edf421b53b23104333ae651bc4e2028e81a4b0a73cdbd98b03",
+  "NF-VERIFY": "1392a525d2344f0ce5a08bfd60aec71b5fb3e9d7a93cbd985e46910e4171af21"
+ },
+ "format": "rlt-ws/run/1",
+ "host": {
+  "finished": "2026-12-17T17:06:41Z",
+  "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "started": "2026-12-17T17:02:32Z"
+ },
+ "operator": null,
+ "registration_sha256": "8178f3c9979c46a3e545e47de1a1ecb5194d4a393d48f355299b52d44fa8c05f",
+ "rlt_rv": "0.4.0",
+ "role": "developer",
+ "run": "run-0001",
+ "sdk": "0.1.0.dev3",
+ "selected": [
+  "NF-VERIFY",
+  "NF-DEFINITIONS",
+  "NF-ENGINES",
+  "NC-ENGINES",
+  "CT-THRESHOLD",
+  "CT-ADMITTED",
+  "EV-INVENTORY"
+ ],
+ "tools": {
+  "nanoda": {
+   "status": "AVAILABLE"
+  },
+  "oxilean": {
+   "binary_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "source_commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+   "status": "PINNED"
+  }
+ }
+}
