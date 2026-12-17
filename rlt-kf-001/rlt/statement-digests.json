@@ -1,0 +1,17 @@
+{
+ "format": "rlt-kf-001/statement-digests/1",
+ "from": "lean/Challenge.lean",
+ "digests": {
+  "RLT.KF001.variance_den_pos": "b4abc9ea9d633f658ffdb7a4647b8da7c1893016b4fbe791f6c8c8a928be332e",
+  "RLT.KF001.V_den_pos": "d628a470f598a847c0d5d71752c837d5dbbf248ac0001b5027c82bf34808aedf",
+  "RLT.KF001.excess_den_pos": "972e854e9bafcb830b119088b1fa0ea7254b0219efc38dd33b8a445b0dbfd689",
+  "RLT.KF001.normal_form": "be1c006a44e77ec4e65d56406d69e8e5f244f62669f787f07d20bb666279c591",
+  "RLT.KF001.excess_identity": "7e5abc83156d5def71984908303895ad7c1b3581caa855779573512dd8bd8812",
+  "RLT.KF001.one_lt_V_iff": "825694d45021922bb246dac01a78a83dcc7b23ac8149f2ff29439aaefc4fdea2",
+  "RLT.KF001.floor_lt_variance_iff_q": "ac08dd85b3448e9b55423078c5b52c109196ea8d2f15d0205b28da9874538dcc",
+  "RLT.KF001.floor_lt_variance_iff_gain": "b86f015ef54d6f1b6eaab7932463b35a48b713d2d8958acb5a084207b5e8a505",
+  "RLT.KF001.V_zero": "60dc58a7c586088e58a743d69f9dc9168810e4f8d498862fe4cc67af1c1a64f3",
+  "RLT.KF001.V_two": "e616642d91abe29c5997162ccbab30798f0b526727b28b6f0cf5d30e5ae46d91",
+  "RLT.KF001.V_eq_one_iff": "8c1a35a51612e3e9e6a498a0ffeac6752dd71da95a731a2d9a9464364a058b76"
+ }
+}

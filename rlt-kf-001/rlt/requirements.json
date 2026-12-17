@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KF-R01", "title": "The registered source is the thesis text at 99ff3d16, byte for byte", "mandatory": true,
+   "verification": "integrity", "artifacts": ["requirements/assets/Thesis_Draft_full.md"]},
+  {"id": "KF-R02", "title": "Task 14 Part G (G1 to G6) holds under an independent exact check", "mandatory": true},
+  {"id": "KF-R03", "title": "Both denominators, and that of the excess identity, are positive on the registered domain", "mandatory": true},
+  {"id": "KF-R04", "title": "Theorem 3.2, normal form, as algebra about the printed variance formula", "mandatory": true},
+  {"id": "KF-R05", "title": "Excess identity of section 3.3", "mandatory": true},
+  {"id": "KF-R06", "title": "Corollary 3.3, floor crossing, in the forms V, q and G", "mandatory": true},
+  {"id": "KF-R07", "title": "Boundary cases q = 0 and q = 2", "mandatory": true},
+  {"id": "KF-R08", "title": "Challenge.lean states what the registered passages state (a reading)", "mandatory": true},
+  {"id": "KF-R09", "title": "Proposition 3.1 as a statement about the stochastic relay", "mandatory": false}]}

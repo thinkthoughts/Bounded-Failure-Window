@@ -1,0 +1,20 @@
+name = "rltkf001"
+version = "0.1.0"
+defaultTargets = ["RltKf001"]
+# Mathlib is a module-system library; these files are ordinary ones. Silences one warning per import.
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "RltKf001"
+
+# Statements only, admitted on purpose. Not a default target, never imported by RltKf001.
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "ChallengeWrong"

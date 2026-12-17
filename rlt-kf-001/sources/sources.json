@@ -1,0 +1,137 @@
+{
+ "format": "rlt-kf-001/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, CC BY 4.0",
+ "repository": "https://github.com/thinkthoughts/Bounded-Failure-Window",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "file": {
+  "path": "thesis/Thesis_Draft_full.md",
+  "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+ },
+ "published_pdf": {
+  "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+  "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea",
+  "note": "Read for sections 3.1 to 3.3: same formulas and statements, different sentence breaks. The Markdown file is the registered source."
+ },
+ "passages": [
+  {
+   "id": "S-CONV",
+   "lines": [
+    94,
+    94
+   ],
+   "what": "section 1.7, noise convention and floor",
+   "contains": "Σ is half the diffusion intensity",
+   "sha256": "c085fbf826674711f0ad4566e547e75b2e5b7a64370d8b107352e79f91852ab2"
+  },
+  {
+   "id": "S-VER",
+   "lines": [
+    302,
+    302
+   ],
+   "what": "chapter 3, verification status printed for Theorem 3.2",
+   "contains": "verified symbolically in Task 14",
+   "sha256": "1edd2d7670d44a86e34acc90ba911241e1fef4648835bbbdc1ab8069355ba412"
+  },
+  {
+   "id": "S-3.1-EQ",
+   "lines": [
+    306,
+    312
+   ],
+   "what": "section 3.1, model equation and variance formula",
+   "contains": "\\dot x = -(\\lambda + G)",
+   "sha256": "208e61901e9bdbcff715e42224a1200cdf2203481623145b8d2994025b9b6ea7"
+  },
+  {
+   "id": "S-3.1",
+   "lines": [
+    314,
+    314
+   ],
+   "what": "Proposition 3.1, statement with conventions",
+   "contains": "**Proposition 3.1 (stationary variance).**",
+   "sha256": "3f06434042397dccbc42fa2f627e5f0431be717d6e7adadd472ed1ca62331643"
+  },
+  {
+   "id": "S-3.1-PF",
+   "lines": [
+    316,
+    316
+   ],
+   "what": "Proposition 3.1, proof",
+   "contains": "Ornstein–Uhlenbeck process with rate a = λ + G",
+   "sha256": "a930671cc4253685ae99e96d158c5e134d0885c60e6be6affef905dfb9702cfc"
+  },
+  {
+   "id": "S-3.2-COORD",
+   "lines": [
+    320,
+    326
+   ],
+   "what": "section 3.2, coordinates ν and q",
+   "contains": "\\nu = \\frac{2F\\Pi}{\\lambda}",
+   "sha256": "488708b78e219a44e997e1a47f435a70f19ee48a256d8e88e7891569d1a7b758"
+  },
+  {
+   "id": "S-3.2",
+   "lines": [
+    330,
+    334
+   ],
+   "what": "Theorem 3.2, statement",
+   "contains": "**Theorem 3.2 (normal form).**",
+   "sha256": "6144d73040897870546c96a3d69896f7324511800316df8362a551f813e59856"
+  },
+  {
+   "id": "S-3.2-PF",
+   "lines": [
+    336,
+    336
+   ],
+   "what": "Theorem 3.2, proof",
+   "contains": "With G = qFΠ",
+   "sha256": "7c2c213d0e97e49db2474f9aa463c063d9c9d47e7eabac951406b81b6dd0f417"
+  },
+  {
+   "id": "S-3.3-ID",
+   "lines": [
+    348,
+    352
+   ],
+   "what": "section 3.3, the displayed excess identity",
+   "contains": "\\mathcal V(\\nu, q) - 1",
+   "sha256": "0aba0f6f976aba6464f7049899524494deaf040d53d2ebb7477e011bed187525"
+  },
+  {
+   "id": "S-3.3",
+   "lines": [
+    354,
+    354
+   ],
+   "what": "Corollary 3.3, statement",
+   "contains": "so σ² > F if and only if q > 2, whatever λ, Σ and Π are",
+   "sha256": "7d9877029d554960df2ccf6acfa8e912b3eda8d54fbce173a7cef07d80aa3807"
+  },
+  {
+   "id": "S-SCOPE",
+   "lines": [
+    479,
+    479
+   ],
+   "what": "section 3.8, scope of the normal form",
+   "contains": "scalar, stationary, continuous-time relay",
+   "sha256": "a36a08229e4bea98cbdbd457c172f7c4e20f6e2dc4af15ed399299cb392bc408"
+  },
+  {
+   "id": "S-5.1",
+   "lines": [
+    641,
+    641
+   ],
+   "what": "Theorem 5.1, where λ, Σ > 0 and G ≥ 0 are printed",
+   "contains": "Fix λ, Σ > 0",
+   "sha256": "68ae91c71b7a7a9e739bf49473420c807fc1e7a17b20fd6b6601f3e484839319"
+  }
+ ]
+}
