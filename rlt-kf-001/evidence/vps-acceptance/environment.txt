@@ -1,0 +1,2 @@
+Linux srv838187 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+rlt-sdk 0.1.0.dev3 (RLT 06763c72114953a9b1f2251b8e7d993aae9674a6)

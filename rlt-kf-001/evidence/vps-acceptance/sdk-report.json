@@ -1,0 +1,1206 @@
+{
+ "evidence": {
+  "computational": [
+   {
+    "basis": "recorded bytes",
+    "obligation": "EV-INVENTORY",
+    "status": "INVENTORY_COMPLETE"
+   }
+  ],
+  "lean_export_replay": [
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean"
+    ],
+    "native": "VERIFIED_PASS",
+    "obligation": "NF-VERIFY",
+    "targets": [
+     "RLT.KF001.variance_den_pos",
+     "RLT.KF001.V_den_pos",
+     "RLT.KF001.excess_den_pos",
+     "RLT.KF001.normal_form",
+     "RLT.KF001.excess_identity",
+     "RLT.KF001.one_lt_V_iff",
+     "RLT.KF001.floor_lt_variance_iff_q",
+     "RLT.KF001.floor_lt_variance_iff_gain",
+     "RLT.KF001.V_zero",
+     "RLT.KF001.V_two",
+     "RLT.KF001.V_eq_one_iff"
+    ]
+   },
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ],
+    "native": "COMPARED",
+    "obligation": "NF-ENGINES",
+    "targets": [
+     "RLT.KF001.variance_den_pos",
+     "RLT.KF001.V_den_pos",
+     "RLT.KF001.excess_den_pos",
+     "RLT.KF001.normal_form",
+     "RLT.KF001.excess_identity",
+     "RLT.KF001.one_lt_V_iff",
+     "RLT.KF001.floor_lt_variance_iff_q",
+     "RLT.KF001.floor_lt_variance_iff_gain",
+     "RLT.KF001.V_zero",
+     "RLT.KF001.V_two",
+     "RLT.KF001.V_eq_one_iff"
+    ]
+   },
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ],
+    "native": "COMPARED",
+    "obligation": "NC-ENGINES",
+    "targets": [
+     "RLT.KF001.Controls.nc01_numerator_coefficient",
+     "RLT.KF001.Controls.nc02_denominator_coefficient",
+     "RLT.KF001.Controls.nc03_nu_factor",
+     "RLT.KF001.Controls.nc04_excess_denominator",
+     "RLT.KF001.Controls.nc05_threshold_one",
+     "RLT.KF001.Controls.nc06_threshold_three",
+     "RLT.KF001.Controls.nc07_closed_threshold",
+     "RLT.KF001.Controls.nc08_weak_both_sides",
+     "RLT.KF001.Controls.nc09_nu_zero",
+     "RLT.KF001.Controls.nc10_nu_negative",
+     "RLT.KF001.Controls.nc11_gain_sign",
+     "RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos",
+     "RLT.KF001.Controls.nc12_lambda_sign",
+     "RLT.KF001.Controls.nc13_precision_zero"
+    ]
+   }
+  ],
+  "mathematical": [],
+  "physical": [
+   {
+    "artifact": "THESIS",
+    "id": "PH-MODEL",
+    "statement": "Proposition 3.1: the relay's stationary error is an Ornstein-Uhlenbeck process and its variance is the printed formula. A premise of this study, recorded as stated.",
+    "status": "RECORDED_NOT_ESTABLISHED"
+   }
+  ],
+  "structural_correspondence": [
+   {
+    "obligation": "NF-DEFINITIONS",
+    "profile": "kernel",
+    "status": "CORRESPONDS"
+   }
+  ]
+ },
+ "format": "rlt-ws/report/1",
+ "freeze_manifest_sha256": "3269cd65c50047749ee1a4c4eab2c185ace11d9f0a886458db70ce9c1d5a8088",
+ "id": "RLT-KF-001B",
+ "limitations": [
+  "Digests identify bytes. They show neither authorship nor truth, and checking them replays no proof.",
+  "Roles and operator names are stated by whoever ran the workspace and are not authenticated.",
+  "Every kernel result is relative to the stated axiom set, convention and assumptions.",
+  "Whether a formal statement says what its written source says is not established here.",
+  "Comparative results cover the registered cases only, and the sandbox is meant for trusted fixtures, not hostile code.",
+  "Every Lean statement is exact algebra about the variance formula. None mentions a stochastic process.",
+  "That Challenge.lean says what the thesis says is a reading, recorded in CORRESPONDENCE.md and open to review.",
+  "The RLT kernel itself checks arithmetic of the natural numbers. It has no real-number theory, so it establishes nothing here.",
+  "Both engines read one export written by one exporter.",
+  "The registration was written after an exploratory replay of the solution export in the same session; its expectations are those of that run, and it is no pre-registration."
+ ],
+ "missing_artifacts": [],
+ "obligations": [
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "VERIFIED_PASS",
+     "run": "run-0001",
+     "stable_sha256": "0d18333923680b9b3a9fdc7069691dec3eafb19d3b82fa8495e6f623649280c8"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "SATISFIED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 0,
+    "status": "COMPLETED"
+   },
+   "id": "NF-VERIFY",
+   "measurements": null,
+   "native": "VERIFIED_PASS",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001.V_den_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.V_eq_one_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.V_two": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.V_zero": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.excess_den_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.excess_identity": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.floor_lt_variance_iff_gain": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.floor_lt_variance_iff_q": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.normal_form": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.one_lt_V_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001.variance_den_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Does the export replay for the statements of Challenge.lean, under the three standard axioms?",
+   "registered": {
+    "fields": {
+     "closure:RLT.KF001.V_den_pos": "PASS",
+     "closure:RLT.KF001.V_eq_one_iff": "PASS",
+     "closure:RLT.KF001.V_two": "PASS",
+     "closure:RLT.KF001.V_zero": "PASS",
+     "closure:RLT.KF001.excess_den_pos": "PASS",
+     "closure:RLT.KF001.excess_identity": "PASS",
+     "closure:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "closure:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "closure:RLT.KF001.normal_form": "PASS",
+     "closure:RLT.KF001.one_lt_V_iff": "PASS",
+     "closure:RLT.KF001.variance_den_pos": "PASS",
+     "outcome:RLT.KF001.V_den_pos": "PASS",
+     "outcome:RLT.KF001.V_eq_one_iff": "PASS",
+     "outcome:RLT.KF001.V_two": "PASS",
+     "outcome:RLT.KF001.V_zero": "PASS",
+     "outcome:RLT.KF001.excess_den_pos": "PASS",
+     "outcome:RLT.KF001.excess_identity": "PASS",
+     "outcome:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "outcome:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "outcome:RLT.KF001.normal_form": "PASS",
+     "outcome:RLT.KF001.one_lt_V_iff": "PASS",
+     "outcome:RLT.KF001.variance_den_pos": "PASS"
+    },
+    "native": "VERIFIED_PASS"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "CORRESPONDS",
+     "run": "run-0001",
+     "stable_sha256": "c73e75d9d9233ba752ea81546fc93d685e1971c6d815cde411226f12203f9ec3"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "NOT_RUN",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "CORRESPONDS"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 0,
+    "status": "COMPLETED"
+   },
+   "id": "NF-DEFINITIONS",
+   "measurements": null,
+   "native": "CORRESPONDS",
+   "normalized": null,
+   "open": [
+    "definitional equality: NOT_ESTABLISHED",
+    "physical evidence: NOT_ASSESSED",
+    "proof replay: NOT_RUN",
+    "source fidelity: NOT_ESTABLISHED"
+   ],
+   "question": "Are the five definitions of the proof file those of Challenge.lean?",
+   "registered": {
+    "fields": {},
+    "native": "CORRESPONDS"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "COMPARED",
+     "run": "run-0001",
+     "stable_sha256": "141704f77c48dba28d3dd7590a6dc80c4eb534e067009ae7b5ebff67be3cb630"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "NF-ENGINES",
+   "measurements": null,
+   "native": "COMPARED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001.V_den_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.V_eq_one_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.V_two": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.V_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.excess_den_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.excess_identity": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.floor_lt_variance_iff_gain": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.floor_lt_variance_iff_q": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.normal_form": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.one_lt_V_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.variance_den_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Do OxiLean and the pinned Nanoda build replay the export alike?",
+   "registered": {
+    "fields": {
+     "closure:nanoda:RLT.KF001.V_den_pos": "PASS",
+     "closure:nanoda:RLT.KF001.V_eq_one_iff": "PASS",
+     "closure:nanoda:RLT.KF001.V_two": "PASS",
+     "closure:nanoda:RLT.KF001.V_zero": "PASS",
+     "closure:nanoda:RLT.KF001.excess_den_pos": "PASS",
+     "closure:nanoda:RLT.KF001.excess_identity": "PASS",
+     "closure:nanoda:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "closure:nanoda:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "closure:nanoda:RLT.KF001.normal_form": "PASS",
+     "closure:nanoda:RLT.KF001.one_lt_V_iff": "PASS",
+     "closure:nanoda:RLT.KF001.variance_den_pos": "PASS",
+     "closure:oxilean:RLT.KF001.V_den_pos": "PASS",
+     "closure:oxilean:RLT.KF001.V_eq_one_iff": "PASS",
+     "closure:oxilean:RLT.KF001.V_two": "PASS",
+     "closure:oxilean:RLT.KF001.V_zero": "PASS",
+     "closure:oxilean:RLT.KF001.excess_den_pos": "PASS",
+     "closure:oxilean:RLT.KF001.excess_identity": "PASS",
+     "closure:oxilean:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "closure:oxilean:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "closure:oxilean:RLT.KF001.normal_form": "PASS",
+     "closure:oxilean:RLT.KF001.one_lt_V_iff": "PASS",
+     "closure:oxilean:RLT.KF001.variance_den_pos": "PASS",
+     "export_replay_class:RLT.KF001.V_den_pos": "agree_pass",
+     "export_replay_class:RLT.KF001.V_eq_one_iff": "agree_pass",
+     "export_replay_class:RLT.KF001.V_two": "agree_pass",
+     "export_replay_class:RLT.KF001.V_zero": "agree_pass",
+     "export_replay_class:RLT.KF001.excess_den_pos": "agree_pass",
+     "export_replay_class:RLT.KF001.excess_identity": "agree_pass",
+     "export_replay_class:RLT.KF001.floor_lt_variance_iff_gain": "agree_pass",
+     "export_replay_class:RLT.KF001.floor_lt_variance_iff_q": "agree_pass",
+     "export_replay_class:RLT.KF001.normal_form": "agree_pass",
+     "export_replay_class:RLT.KF001.one_lt_V_iff": "agree_pass",
+     "export_replay_class:RLT.KF001.variance_den_pos": "agree_pass",
+     "outcome:nanoda:RLT.KF001.V_den_pos": "PASS",
+     "outcome:nanoda:RLT.KF001.V_eq_one_iff": "PASS",
+     "outcome:nanoda:RLT.KF001.V_two": "PASS",
+     "outcome:nanoda:RLT.KF001.V_zero": "PASS",
+     "outcome:nanoda:RLT.KF001.excess_den_pos": "PASS",
+     "outcome:nanoda:RLT.KF001.excess_identity": "PASS",
+     "outcome:nanoda:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "outcome:nanoda:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "outcome:nanoda:RLT.KF001.normal_form": "PASS",
+     "outcome:nanoda:RLT.KF001.one_lt_V_iff": "PASS",
+     "outcome:nanoda:RLT.KF001.variance_den_pos": "PASS",
+     "outcome:oxilean:RLT.KF001.V_den_pos": "PASS",
+     "outcome:oxilean:RLT.KF001.V_eq_one_iff": "PASS",
+     "outcome:oxilean:RLT.KF001.V_two": "PASS",
+     "outcome:oxilean:RLT.KF001.V_zero": "PASS",
+     "outcome:oxilean:RLT.KF001.excess_den_pos": "PASS",
+     "outcome:oxilean:RLT.KF001.excess_identity": "PASS",
+     "outcome:oxilean:RLT.KF001.floor_lt_variance_iff_gain": "PASS",
+     "outcome:oxilean:RLT.KF001.floor_lt_variance_iff_q": "PASS",
+     "outcome:oxilean:RLT.KF001.normal_form": "PASS",
+     "outcome:oxilean:RLT.KF001.one_lt_V_iff": "PASS",
+     "outcome:oxilean:RLT.KF001.variance_den_pos": "PASS"
+    },
+    "native": "COMPARED"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "COMPARED",
+     "run": "run-0001",
+     "stable_sha256": "a956583b6611ff3e0cb12defdb1d3b3faed94d62fa84410a1edb5d2e870a5302"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "NC-ENGINES",
+   "measurements": null,
+   "native": "COMPARED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc01_numerator_coefficient": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc02_denominator_coefficient": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc03_nu_factor": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc04_excess_denominator": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc05_threshold_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc06_threshold_three": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc07_closed_threshold": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc08_weak_both_sides": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc09_nu_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc10_nu_negative": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc11_gain_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc12_lambda_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001.Controls.nc13_precision_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Do both engines replay the refutations of the altered statements?",
+   "registered": {
+    "fields": {
+     "closure:nanoda:RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc01_numerator_coefficient": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc02_denominator_coefficient": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc03_nu_factor": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc04_excess_denominator": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc05_threshold_one": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc06_threshold_three": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc07_closed_threshold": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc08_weak_both_sides": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc09_nu_zero": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc10_nu_negative": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc11_gain_sign": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc12_lambda_sign": "PASS",
+     "closure:nanoda:RLT.KF001.Controls.nc13_precision_zero": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc01_numerator_coefficient": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc02_denominator_coefficient": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc03_nu_factor": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc04_excess_denominator": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc05_threshold_one": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc06_threshold_three": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc07_closed_threshold": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc08_weak_both_sides": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc09_nu_zero": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc10_nu_negative": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc11_gain_sign": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc12_lambda_sign": "PASS",
+     "closure:oxilean:RLT.KF001.Controls.nc13_precision_zero": "PASS",
+     "export_replay_class:RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc01_numerator_coefficient": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc02_denominator_coefficient": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc03_nu_factor": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc04_excess_denominator": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc05_threshold_one": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc06_threshold_three": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc07_closed_threshold": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc08_weak_both_sides": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc09_nu_zero": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc10_nu_negative": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc11_gain_sign": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc12_lambda_sign": "agree_pass",
+     "export_replay_class:RLT.KF001.Controls.nc13_precision_zero": "agree_pass",
+     "outcome:nanoda:RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc01_numerator_coefficient": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc02_denominator_coefficient": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc03_nu_factor": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc04_excess_denominator": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc05_threshold_one": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc06_threshold_three": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc07_closed_threshold": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc08_weak_both_sides": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc09_nu_zero": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc10_nu_negative": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc11_gain_sign": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc12_lambda_sign": "PASS",
+     "outcome:nanoda:RLT.KF001.Controls.nc13_precision_zero": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.floor_lt_variance_iff_of_den_pos": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc01_numerator_coefficient": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc02_denominator_coefficient": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc03_nu_factor": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc04_excess_denominator": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc05_threshold_one": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc06_threshold_three": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc07_closed_threshold": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc08_weak_both_sides": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc09_nu_zero": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc10_nu_negative": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc11_gain_sign": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc12_lambda_sign": "PASS",
+     "outcome:oxilean:RLT.KF001.Controls.nc13_precision_zero": "PASS"
+    },
+    "native": "COMPARED"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "NOT_ESTABLISHED",
+     "run": "run-0001",
+     "stable_sha256": "bb696439ceb04e5f7c79dce9fc1291446204d038a697bc977ab0fabb3be76885"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "SATISFIED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MISMATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 3,
+    "status": "COMPLETED"
+   },
+   "id": "CT-THRESHOLD",
+   "measurements": null,
+   "native": "NOT_ESTABLISHED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001.one_lt_V_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [
+    "requirement:RLT.KF001.one_lt_V_iff:statement_correspondence: FAILED"
+   ],
+   "question": "Is the proof of threshold 2 refused as a proof of threshold 1?",
+   "registered": {
+    "fields": {
+     "outcome:RLT.KF001.one_lt_V_iff": "PASS",
+     "requirement:RLT.KF001.one_lt_V_iff:statement_correspondence": "FAILED"
+    },
+    "native": "NOT_ESTABLISHED"
+   },
+   "required": true,
+   "role": "control",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "NOT_ESTABLISHED",
+     "run": "run-0001",
+     "stable_sha256": "99525e5994cd88771a4b306701468f3f238b56811f0f4caeadce783466e5a128"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "FAILED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 3,
+    "status": "COMPLETED"
+   },
+   "id": "CT-ADMITTED",
+   "measurements": null,
+   "native": "NOT_ESTABLISHED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001.one_lt_V_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [
+    "requirement:RLT.KF001.one_lt_V_iff:axiom_policy: FAILED"
+   ],
+   "question": "Is an admitted proof of the right statement refused by the axiom policy?",
+   "registered": {
+    "fields": {
+     "requirement:RLT.KF001.one_lt_V_iff:axiom_policy": "FAILED"
+    },
+    "native": "NOT_ESTABLISHED"
+   },
+   "required": true,
+   "role": "control",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "INVENTORY_COMPLETE",
+     "run": "run-0001",
+     "stable_sha256": "f6865ec0d588f6d08939d097bffd5778ca111f1dd53793613527538951fbc716"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "NOT_RUN",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "EV-INVENTORY",
+   "measurements": null,
+   "native": "INVENTORY_COMPLETE",
+   "normalized": null,
+   "open": [],
+   "question": "Are the thesis text, the source register, the Lean files and the dependency manifest the registered bytes?",
+   "registered": {
+    "fields": {},
+    "native": "INVENTORY_COMPLETE"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-005"
+  }
+ ],
+ "overall": {
+  "contradicted": [],
+  "exit": 0,
+  "meaning": "whether the registered test obligations were met; a control is met by the negative outcome registered for it, so this is not a verdict on any statement",
+  "optional_not_satisfied": [],
+  "required": 7,
+  "satisfied": 7,
+  "status": "OBLIGATIONS_SATISFIED",
+  "unresolved": []
+ },
+ "parent": null,
+ "question": "Do the Lean proofs establish the registered statements of Theorem 3.2 and Corollary 3.3, boundary cases included, as statements about the printed variance formula?",
+ "registration_sha256": "8178f3c9979c46a3e545e47de1a1ecb5194d4a393d48f355299b52d44fa8c05f",
+ "replay": [
+  "rlt-sdk workspace inspect PACKAGE.zip --expect-manifest 3269cd65c50047749ee1a4c4eab2c185ace11d9f0a886458db70ce9c1d5a8088",
+  "rlt-sdk workspace replay PACKAGE.zip --out NEW_DIRECTORY --expect-manifest 3269cd65c50047749ee1a4c4eab2c185ace11d9f0a886458db70ce9c1d5a8088 --allow-exec"
+ ],
+ "role": "developer",
+ "title": "Normal Form of the white-noise relay: exact real algebra",
+ "unresolved": []
+}

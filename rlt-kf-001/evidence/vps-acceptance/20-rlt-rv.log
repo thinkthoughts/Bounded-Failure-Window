@@ -1,0 +1,18 @@
+$ rlt-rv init WORK/rv --requirements /home/dan/rlt-kf-001-replay.yiPVGM/source/rlt-kf-001/rlt/requirements.json --title RLT-KF-001B, exact algebra of the Normal Form -> exit 0
+$ rlt-rv -w WORK/rv import submission WORK/stage/implementer.zip --reviewer kf-001b-implementer -> exit 0
+$ rlt-rv -w WORK/rv import checks WORK/stage/checks.json -> exit 0
+$ rlt-rv -w WORK/rv validate -> exit 0
+$ rlt-rv -w WORK/rv reconcile --allow-exec -> exit 0
+$ rlt-rv -w WORK/rv report -> exit 0
+requirement	mandatory	claim:kf-001b-implementer	integrity	semantic	independent	consolidated	rule
+KF-R01	yes	PASS	PASS	NOT_CHECKED	PASS	VERIFIED_PASS	I3/D3
+KF-R02	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R03	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R04	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R05	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R06	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R07	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KF-R08	yes	PASS	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	CLAIMED_PASS	S2/D8
+KF-R09	no	NOT_RUN	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	UNRESOLVED	S2/D12
+
+RESULT PASS

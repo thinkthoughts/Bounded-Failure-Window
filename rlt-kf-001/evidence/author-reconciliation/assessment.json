@@ -1,0 +1,1939 @@
+{
+  "attention": {
+    "BLOCKED": [],
+    "CLAIMED_FAIL": [],
+    "CONTRADICTORY": [],
+    "MISSING": [],
+    "UNRESOLVED": [
+      "KF-R09"
+    ],
+    "VERIFIED_FAIL": []
+  },
+  "claims_only": [
+    "KF-R08"
+  ],
+  "counts": {
+    "BLOCKED": 0,
+    "CLAIMED_FAIL": 0,
+    "CLAIMED_PASS": 1,
+    "CONTRADICTORY": 0,
+    "MISSING": 0,
+    "NOT_APPLICABLE": 0,
+    "UNRESOLVED": 1,
+    "VERIFIED_FAIL": 0,
+    "VERIFIED_PASS": 7
+  },
+  "established_independently": [
+    "KF-R01",
+    "KF-R02",
+    "KF-R03",
+    "KF-R04",
+    "KF-R05",
+    "KF-R06",
+    "KF-R07"
+  ],
+  "generator": "rlt-rv 0.4.0",
+  "independent_execution_permitted": true,
+  "independent_mode": "run",
+  "inputs": {
+    "checks_sha256": "1cae2f48cced8a927e8b4e7cd9e83b8ac225cf01f275fbdd690d3f2fd5b51924",
+    "digest": "ed585105d1e276a7102dc7dc92ff048ba26cde98b575a430b309ede9957a01ea",
+    "independent_sha256": "a89d793c5b1d0b95d5c6ccb6bc7acb3a53f1de0efe4d26d75194ef6695e88abe",
+    "requirements_sha256": "7360f1067c1e044d17f2540d8faf013161ea0ae4468da4acbdd9fdc86dea756f",
+    "submissions": {
+      "john-holder-author-reading-relayed-by-dan": {
+        "adapter": "generic",
+        "archive_sha256": "b878f76e0cfb253c7602c7df8e1a5d742195f05e094994623c2e7a9beea72f16",
+        "source": "author-reading-submission.zip",
+        "tree_sha256": "f893fc53e5f2e2b0cc3df6fed7dadec08d7288b5db8b8745ebc1a64838cd7693"
+      },
+      "kf-001b-implementer": {
+        "adapter": "generic",
+        "archive_sha256": "3b5a35a4ec142b439330a5d196a6b614d6d9075d90e50e37c6a5a07f704ef40e",
+        "source": "implementer.zip",
+        "tree_sha256": "21ae819eae888ae65e12fb5151c27137aef07a4aa222a8cd49adf01a88db99c9"
+      }
+    }
+  },
+  "mandatory_without_required_check": [
+    "KF-R08"
+  ],
+  "overall": {
+    "gates": [
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G1",
+        "requires": "at least one mandatory requirement is registered"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G2",
+        "requires": "no mandatory requirement is VERIFIED_FAIL"
+      },
+      {
+        "failing": [
+          "KF-R08"
+        ],
+        "holds": false,
+        "id": "G3",
+        "requires": "every mandatory requirement has a registered check of the required kind"
+      },
+      {
+        "failing": [
+          "KF-R08"
+        ],
+        "holds": false,
+        "id": "G4",
+        "requires": "every mandatory requirement is VERIFIED_PASS"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G5",
+        "requires": "no claims for unregistered requirements"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G6",
+        "requires": "validation reports no errors"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G7",
+        "requires": "no mandatory requirement rests on a stale (invalidated) result"
+      },
+      {
+        "failing": [],
+        "holds": true,
+        "id": "G8",
+        "requires": "every mandatory result was freshly executed (no cached verification)"
+      }
+    ],
+    "reason": "7 of 8 mandatory requirements independently established as PASS; open gates G3, G4",
+    "rule": "O3",
+    "status": "INCOMPLETE"
+  },
+  "requirements": [
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/sources.json",
+              "ref": "evidence/sources.json",
+              "sha256": "eee7a9b309f5e8efb61c4a8f9d1b204814023e33f945b79551b6eae535e98a21"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[0]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "PASS",
+          "required": "integrity",
+          "rule": "I3",
+          "rule_text": "required=integrity and corresponding integrity=PASS",
+          "run_statuses": [
+            "integrity:PASS"
+          ],
+          "semantic": "NOT_CHECKED"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R01",
+      "independent": {
+        "integrity": "PASS",
+        "required": "integrity",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "7f63c72f8fe0fdf370cc79514b4184cb4ab0b73c0ac93d5a9232a01892404ac3",
+              "digest": "ef4ad3ef66d22ed345d997e35ee60cb881eb92085e04a6226da45036e56417d9",
+              "engine": "sha256",
+              "engine_version": "1",
+              "environment": {},
+              "inputs": {
+                "requirements/assets/Thesis_Draft_full.md": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+              },
+              "kind": "integrity",
+              "requirement": "KF-R01",
+              "requirement_sha256": "55c8d763ada95185d08c4ff77dc492c69202eadac0369f4b4b7313f413d4604e",
+              "rlt_rv_version": "0.4.0"
+            },
+            "corresponds": true,
+            "detail": "sha256(requirements/assets/Thesis_Draft_full.md) matches f8d0b94a632b3b91…",
+            "engine": "sha256",
+            "index": 0,
+            "kind": "integrity",
+            "label": "thesis text equals the registered digest",
+            "provenance": "executed",
+            "record_sha256": "be11189ac0203ef3f68f95d08ebc9971aad7c23946123b01d6fec3cc89b801d5",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "NOT_CHECKED",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "The registered source is the thesis text at 99ff3d16, byte for byte"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/partg_independent.py",
+              "ref": "evidence/partg_independent.py",
+              "sha256": "5e2245c0c511080501953b29975bf3767c538358ea60b8b4d22c022fce6e7483"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[1]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R02",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "8a96100577fa4338a2e31113cf31fde11d9b02a6b076b97059925bce2ad65650",
+              "digest": "fdbf401214d09ffefb75dc9d1fb643908fc909a6ab698efe213e24ce7789af03",
+              "engine": "command",
+              "engine_version": "1",
+              "environment": {},
+              "inputs": {},
+              "kind": "semantic",
+              "requirement": "KF-R02",
+              "requirement_sha256": "4fb38442f73fbb6e9af9e622437563b4c1ddfdb41bf43fb9d06a8294a6b38834",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "exit 0; stdout matched /^RESULT PASS$/",
+            "engine": "command",
+            "index": 0,
+            "kind": "semantic",
+            "label": "exact quotient arithmetic, standard library only",
+            "log": "independent/logs/KF-R02.0.command.log",
+            "log_sha256": "93dc4be3d4e65a8b2ba57840e9c9c3bd78be0b434200c07a88912fd2f5f24505",
+            "provenance": "executed",
+            "record_sha256": "745cf841cc391bf5d181c2c484825805651b974e666ff08ff48409a6a358ff68",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Task 14 Part G (G1 to G6) holds under an independent exact check"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/NormalForm.lean",
+              "ref": "evidence/NormalForm.lean",
+              "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[2]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R03",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "9687c2774b4fa98325760aca6e74c61851d2ec7dcb99838ba1bba24422149602",
+              "digest": "1f5fb8d634da66326046c8544608fbb03cff90862659aff6da11dcc907a89d5f",
+              "engine": "oxilean",
+              "engine_version": "1",
+              "environment": {
+                "oxilean": {
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "version": "0.1.7"
+                }
+              },
+              "inputs": {
+                "requirements/assets/solution.ndjson": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+              },
+              "kind": "semantic",
+              "requirement": "KF-R03",
+              "requirement_sha256": "5725cbf677675b253d97efdc7085b9f28d74f0df34f64d7cb30e9dfd80a94340",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "oxilean VERIFIED_PASS",
+            "engine": "oxilean",
+            "evidence": {
+              "assessment": "VERIFIED_PASS",
+              "backend": "oxilean-verify",
+              "backend_report_sha256": "c85514a27f98d8fd1c60c66be47fb0109b7e8503d5b340c0dbf297c0197f8aa6",
+              "declarations": {
+                "records": 11824,
+                "totals": {
+                  "VERIFIED": 12794
+                }
+              },
+              "declarations_in_closure": {
+                "RLT.KF001.V_den_pos": {},
+                "RLT.KF001.excess_den_pos": {},
+                "RLT.KF001.variance_den_pos": {}
+              },
+              "disagreements": [],
+              "format": "rlt-rv/lean-backend-report/1",
+              "id": null,
+              "invocation": {
+                "argv": [
+                  "<oxilean-verify>",
+                  "--no-color",
+                  "--quiet",
+                  "--json",
+                  "-",
+                  "--json-full",
+                  "--limits",
+                  "default",
+                  "--decl-fuel",
+                  "2^24",
+                  "--decl-timeout",
+                  "none",
+                  "--stack-size",
+                  "512",
+                  "<export>"
+                ],
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                }
+              },
+              "outcome_spec": {
+                "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+                "spec": "rlt-rv/verification-outcomes",
+                "version": "1.0.0"
+              },
+              "report_sha256": "1bd0460a46e54212e0040f606ad13a8b82e2b16529aff9d6201cf9ed69573acd",
+              "request_sha256": "e2b10ea9b6174002fb5a2c8876854f92f8f8d39a76e0266f03e7076af0d562d2",
+              "requirements": {
+                "backend_execution": {
+                  "detail": "exit 0 within 600 s",
+                  "status": "SATISFIED"
+                },
+                "backend_identity": {
+                  "detail": "oxilean-verify 0.1.7 at ae23a89ff768fe66…",
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "provenance_sha256": "1fefc84eea7276012fbd7c56b136b2027a821e3fdd6564925079cf7da8cddbbf",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "status": "SATISFIED",
+                  "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+                },
+                "backend_report": {
+                  "detail": "11824 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+                  "status": "SATISFIED"
+                },
+                "export_identity": {
+                  "detail": "export match their registered SHA-256",
+                  "status": "SATISFIED"
+                },
+                "export_readable": {
+                  "detail": "11824 records, 12794 declarations; format 3.1.0, Lean 4.37.0",
+                  "status": "SATISFIED"
+                }
+              },
+              "resources": {
+                "exit_code": 0,
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                },
+                "max_rss_kib_children": 1267800,
+                "timed_out": false,
+                "wall_s": 10.993
+              },
+              "targets": {
+                "RLT.KF001.V_den_pos": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 7517,
+                    "detail": "all 6817 records of the closure verified",
+                    "records": 6817,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "d628a470f598a847c0d5d71752c837d5dbbf248ac0001b5027c82bf34808aedf",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.V_den_pos'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.excess_den_pos": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 6940,
+                    "detail": "all 6280 records of the closure verified",
+                    "records": 6280,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "972e854e9bafcb830b119088b1fa0ea7254b0219efc38dd33b8a445b0dbfd689",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.excess_den_pos'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.variance_den_pos": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 6884,
+                    "detail": "all 6226 records of the closure verified",
+                    "records": 6226,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "b4abc9ea9d633f658ffdb7a4647b8da7c1893016b4fbe791f6c8c8a928be332e",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.variance_den_pos'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                }
+              }
+            },
+            "index": 0,
+            "kind": "semantic",
+            "label": "export replay, statements held to the digests of Challenge.lean",
+            "log": "independent/logs/KF-R03.0.oxilean.log",
+            "log_sha256": "f0b98738844ae1913c4c3ebb36a414d23dcadbfe591008f099089a74819a199e",
+            "provenance": "executed",
+            "record_sha256": "ae14c118b106fedd8580f7a756d75b25a38550b375fc1282be025facf2db19a1",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Both denominators, and that of the excess identity, are positive on the registered domain"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/NormalForm.lean",
+              "ref": "evidence/NormalForm.lean",
+              "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[3]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R04",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "19e2c37d80d3219f7d278a6cc91f65cc6cc7fba2216c7bfc62e08424587e3f0a",
+              "digest": "e4a99976919c86b0df1c890f7e1b4996dcb123c3bdcc885d2d6f3ceb80479850",
+              "engine": "oxilean",
+              "engine_version": "1",
+              "environment": {
+                "oxilean": {
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "version": "0.1.7"
+                }
+              },
+              "inputs": {
+                "requirements/assets/solution.ndjson": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+              },
+              "kind": "semantic",
+              "requirement": "KF-R04",
+              "requirement_sha256": "76b53430959ff32aef7af50db8c48ee59a714d93fcc5752ec0b201c31e8c4526",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "oxilean VERIFIED_PASS",
+            "engine": "oxilean",
+            "evidence": {
+              "assessment": "VERIFIED_PASS",
+              "backend": "oxilean-verify",
+              "backend_report_sha256": "c85514a27f98d8fd1c60c66be47fb0109b7e8503d5b340c0dbf297c0197f8aa6",
+              "declarations": {
+                "records": 11824,
+                "totals": {
+                  "VERIFIED": 12794
+                }
+              },
+              "declarations_in_closure": {
+                "RLT.KF001.normal_form": {}
+              },
+              "disagreements": [],
+              "format": "rlt-rv/lean-backend-report/1",
+              "id": null,
+              "invocation": {
+                "argv": [
+                  "<oxilean-verify>",
+                  "--no-color",
+                  "--quiet",
+                  "--json",
+                  "-",
+                  "--json-full",
+                  "--limits",
+                  "default",
+                  "--decl-fuel",
+                  "2^24",
+                  "--decl-timeout",
+                  "none",
+                  "--stack-size",
+                  "512",
+                  "<export>"
+                ],
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                }
+              },
+              "outcome_spec": {
+                "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+                "spec": "rlt-rv/verification-outcomes",
+                "version": "1.0.0"
+              },
+              "report_sha256": "cab854731e7337429f86cfe108eb65e9943ee745c851ac09824de3110779f38f",
+              "request_sha256": "83aba4dce78677f12ee5226e7703a5d7b29e848a6b56288c70856ac8990f8724",
+              "requirements": {
+                "backend_execution": {
+                  "detail": "exit 0 within 600 s",
+                  "status": "SATISFIED"
+                },
+                "backend_identity": {
+                  "detail": "oxilean-verify 0.1.7 at ae23a89ff768fe66…",
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "provenance_sha256": "1fefc84eea7276012fbd7c56b136b2027a821e3fdd6564925079cf7da8cddbbf",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "status": "SATISFIED",
+                  "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+                },
+                "backend_report": {
+                  "detail": "11824 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+                  "status": "SATISFIED"
+                },
+                "export_identity": {
+                  "detail": "export match their registered SHA-256",
+                  "status": "SATISFIED"
+                },
+                "export_readable": {
+                  "detail": "11824 records, 12794 declarations; format 3.1.0, Lean 4.37.0",
+                  "status": "SATISFIED"
+                }
+              },
+              "resources": {
+                "exit_code": 0,
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                },
+                "max_rss_kib_children": 1403620,
+                "timed_out": false,
+                "wall_s": 10.822
+              },
+              "targets": {
+                "RLT.KF001.normal_form": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8118,
+                    "detail": "all 7400 records of the closure verified",
+                    "records": 7400,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "be1c006a44e77ec4e65d56406d69e8e5f244f62669f787f07d20bb666279c591",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.normal_form'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                }
+              }
+            },
+            "index": 0,
+            "kind": "semantic",
+            "label": "export replay, statements held to the digests of Challenge.lean",
+            "log": "independent/logs/KF-R04.0.oxilean.log",
+            "log_sha256": "b2eb0a8179d3e65ea5dd81e20526a18bf9ea9de6280a6d1510039b1b2ba6ec4d",
+            "provenance": "executed",
+            "record_sha256": "e1b7cfa6b479888daa4d3a8d0da4899a7544a8b3fd03ce80e96e1bfa9e51d626",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Theorem 3.2, normal form, as algebra about the printed variance formula"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/NormalForm.lean",
+              "ref": "evidence/NormalForm.lean",
+              "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[4]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R05",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "05174e95295630ac74febb65522af1e5da4b3f697537d4e3ca056b762236be96",
+              "digest": "3d176fa99c12cdbc62535cc2c0e4e0aabd05882d677c0f45014ffb9d59949bae",
+              "engine": "oxilean",
+              "engine_version": "1",
+              "environment": {
+                "oxilean": {
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "version": "0.1.7"
+                }
+              },
+              "inputs": {
+                "requirements/assets/solution.ndjson": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+              },
+              "kind": "semantic",
+              "requirement": "KF-R05",
+              "requirement_sha256": "dc7895d27b16489c2a934c5bdc579a21c2b2ee64b2918f652bad22683e359380",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "oxilean VERIFIED_PASS",
+            "engine": "oxilean",
+            "evidence": {
+              "assessment": "VERIFIED_PASS",
+              "backend": "oxilean-verify",
+              "backend_report_sha256": "c85514a27f98d8fd1c60c66be47fb0109b7e8503d5b340c0dbf297c0197f8aa6",
+              "declarations": {
+                "records": 11824,
+                "totals": {
+                  "VERIFIED": 12794
+                }
+              },
+              "declarations_in_closure": {
+                "RLT.KF001.excess_identity": {}
+              },
+              "disagreements": [],
+              "format": "rlt-rv/lean-backend-report/1",
+              "id": null,
+              "invocation": {
+                "argv": [
+                  "<oxilean-verify>",
+                  "--no-color",
+                  "--quiet",
+                  "--json",
+                  "-",
+                  "--json-full",
+                  "--limits",
+                  "default",
+                  "--decl-fuel",
+                  "2^24",
+                  "--decl-timeout",
+                  "none",
+                  "--stack-size",
+                  "512",
+                  "<export>"
+                ],
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                }
+              },
+              "outcome_spec": {
+                "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+                "spec": "rlt-rv/verification-outcomes",
+                "version": "1.0.0"
+              },
+              "report_sha256": "0b46a5b763e522059b19d5c66943da9ed746108479660be5a654c2f2ae7a6d23",
+              "request_sha256": "15cccc96c28d0952c813cfe960703ccaceec90d82a14224c8d823f38a5af160f",
+              "requirements": {
+                "backend_execution": {
+                  "detail": "exit 0 within 600 s",
+                  "status": "SATISFIED"
+                },
+                "backend_identity": {
+                  "detail": "oxilean-verify 0.1.7 at ae23a89ff768fe66…",
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "provenance_sha256": "1fefc84eea7276012fbd7c56b136b2027a821e3fdd6564925079cf7da8cddbbf",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "status": "SATISFIED",
+                  "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+                },
+                "backend_report": {
+                  "detail": "11824 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+                  "status": "SATISFIED"
+                },
+                "export_identity": {
+                  "detail": "export match their registered SHA-256",
+                  "status": "SATISFIED"
+                },
+                "export_readable": {
+                  "detail": "11824 records, 12794 declarations; format 3.1.0, Lean 4.37.0",
+                  "status": "SATISFIED"
+                }
+              },
+              "resources": {
+                "exit_code": 0,
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                },
+                "max_rss_kib_children": 1403620,
+                "timed_out": false,
+                "wall_s": 10.648
+              },
+              "targets": {
+                "RLT.KF001.excess_identity": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8054,
+                    "detail": "all 7336 records of the closure verified",
+                    "records": 7336,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "7e5abc83156d5def71984908303895ad7c1b3581caa855779573512dd8bd8812",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.excess_identity'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                }
+              }
+            },
+            "index": 0,
+            "kind": "semantic",
+            "label": "export replay, statements held to the digests of Challenge.lean",
+            "log": "independent/logs/KF-R05.0.oxilean.log",
+            "log_sha256": "6ad7f6c3dcd3636979ccd6a150c1dfdf418581772d29c3b32c7396fab077e6d9",
+            "provenance": "executed",
+            "record_sha256": "beb3ca6848883e60c488503ff711c6b1655de207bd1c6b9c9f0989bde8b6dcf8",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Excess identity of section 3.3"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/NormalForm.lean",
+              "ref": "evidence/NormalForm.lean",
+              "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[5]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R06",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "fe8476ab3e4b1964a50df3bfd29744c20da1e4e032670243dd4da0d4ffeb88dd",
+              "digest": "63cb6bfa77cb3d6311b6c64943c547bf9dbed8f4fd147418105141974b49317d",
+              "engine": "oxilean",
+              "engine_version": "1",
+              "environment": {
+                "oxilean": {
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "version": "0.1.7"
+                }
+              },
+              "inputs": {
+                "requirements/assets/solution.ndjson": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+              },
+              "kind": "semantic",
+              "requirement": "KF-R06",
+              "requirement_sha256": "329a15009ec2d99ddc6f169f78684591605e921703090704ef93d7a8ed9d16da",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "oxilean VERIFIED_PASS",
+            "engine": "oxilean",
+            "evidence": {
+              "assessment": "VERIFIED_PASS",
+              "backend": "oxilean-verify",
+              "backend_report_sha256": "c85514a27f98d8fd1c60c66be47fb0109b7e8503d5b340c0dbf297c0197f8aa6",
+              "declarations": {
+                "records": 11824,
+                "totals": {
+                  "VERIFIED": 12794
+                }
+              },
+              "declarations_in_closure": {
+                "RLT.KF001.floor_lt_variance_iff_gain": {},
+                "RLT.KF001.floor_lt_variance_iff_q": {},
+                "RLT.KF001.one_lt_V_iff": {}
+              },
+              "disagreements": [],
+              "format": "rlt-rv/lean-backend-report/1",
+              "id": null,
+              "invocation": {
+                "argv": [
+                  "<oxilean-verify>",
+                  "--no-color",
+                  "--quiet",
+                  "--json",
+                  "-",
+                  "--json-full",
+                  "--limits",
+                  "default",
+                  "--decl-fuel",
+                  "2^24",
+                  "--decl-timeout",
+                  "none",
+                  "--stack-size",
+                  "512",
+                  "<export>"
+                ],
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                }
+              },
+              "outcome_spec": {
+                "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+                "spec": "rlt-rv/verification-outcomes",
+                "version": "1.0.0"
+              },
+              "report_sha256": "746aea74ff04f513e7cfabeffa0faa053546c3fcccc5ce87add29ffdae701327",
+              "request_sha256": "445597198c44c98db3141c545dec68bbb3aea26cdcfea08ee98c980b3f27a8e2",
+              "requirements": {
+                "backend_execution": {
+                  "detail": "exit 0 within 600 s",
+                  "status": "SATISFIED"
+                },
+                "backend_identity": {
+                  "detail": "oxilean-verify 0.1.7 at ae23a89ff768fe66…",
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "provenance_sha256": "1fefc84eea7276012fbd7c56b136b2027a821e3fdd6564925079cf7da8cddbbf",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "status": "SATISFIED",
+                  "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+                },
+                "backend_report": {
+                  "detail": "11824 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+                  "status": "SATISFIED"
+                },
+                "export_identity": {
+                  "detail": "export match their registered SHA-256",
+                  "status": "SATISFIED"
+                },
+                "export_readable": {
+                  "detail": "11824 records, 12794 declarations; format 3.1.0, Lean 4.37.0",
+                  "status": "SATISFIED"
+                }
+              },
+              "resources": {
+                "exit_code": 0,
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                },
+                "max_rss_kib_children": 1403620,
+                "timed_out": false,
+                "wall_s": 11.176
+              },
+              "targets": {
+                "RLT.KF001.floor_lt_variance_iff_gain": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8286,
+                    "detail": "all 7562 records of the closure verified",
+                    "records": 7562,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "b86f015ef54d6f1b6eaab7932463b35a48b713d2d8958acb5a084207b5e8a505",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.floor_lt_variance_iff_gain'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.floor_lt_variance_iff_q": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8283,
+                    "detail": "all 7559 records of the closure verified",
+                    "records": 7559,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "ac08dd85b3448e9b55423078c5b52c109196ea8d2f15d0205b28da9874538dcc",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.floor_lt_variance_iff_q'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.one_lt_V_iff": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8106,
+                    "detail": "all 7386 records of the closure verified",
+                    "records": 7386,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "825694d45021922bb246dac01a78a83dcc7b23ac8149f2ff29439aaefc4fdea2",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.one_lt_V_iff'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                }
+              }
+            },
+            "index": 0,
+            "kind": "semantic",
+            "label": "export replay, statements held to the digests of Challenge.lean",
+            "log": "independent/logs/KF-R06.0.oxilean.log",
+            "log_sha256": "92202564b37a89d4d45186e4fc8c317aacc929afd2194829aa92f859a7094be8",
+            "provenance": "executed",
+            "record_sha256": "84e3725dcbe29b1844f4c1a0ff1858a1f35dc178833132b3b840c9abec0f348a",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Corollary 3.3, floor crossing, in the forms V, q and G"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "VERIFIED",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/NormalForm.lean",
+              "ref": "evidence/NormalForm.lean",
+              "sha256": "446aab07ee49cee75dac6211e123abe36fd7d07099f399092a51e413d20cf7d2"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[6]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "VERIFIED_PASS",
+      "coverage": "1/2",
+      "evidence_basis": "fresh",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "fresh",
+        "has_required_check": true,
+        "independent": {
+          "effective": "PASS",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S5",
+          "rule_text": "required=semantic and semantic=PASS",
+          "run_statuses": [
+            "semantic:PASS"
+          ],
+          "semantic": "PASS"
+        },
+        "rule": "D3",
+        "rule_text": "independent=PASS",
+        "stale": false,
+        "verdict": "VERIFIED_PASS"
+      },
+      "id": "KF-R07",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [
+          {
+            "binding": {
+              "assets_sha256": "5106f656977bfd83af2617b0af4cf3cc4a53ddcbcbae23f158fa5e4e6d9505ff",
+              "check_sha256": "252164bbf85e286b318969cdc356460787c28307b0af2287f48f09a26b9438f4",
+              "digest": "ce8753e885e9a792153b4ab1dc375f176c5973efe50eb3be16dee3529f510c12",
+              "engine": "oxilean",
+              "engine_version": "1",
+              "environment": {
+                "oxilean": {
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "version": "0.1.7"
+                }
+              },
+              "inputs": {
+                "requirements/assets/solution.ndjson": "547eb5ff4002378bdad90247ac06f0f155be444f5ef6a6986de5e7ffb6e67336"
+              },
+              "kind": "semantic",
+              "requirement": "KF-R07",
+              "requirement_sha256": "56a8bc9e602561388d20da6f938e9f0b0e8cc3ebae2a7ace25a910f4970e16f2",
+              "rlt_rv_version": "0.4.0"
+            },
+            "detail": "oxilean VERIFIED_PASS",
+            "engine": "oxilean",
+            "evidence": {
+              "assessment": "VERIFIED_PASS",
+              "backend": "oxilean-verify",
+              "backend_report_sha256": "c85514a27f98d8fd1c60c66be47fb0109b7e8503d5b340c0dbf297c0197f8aa6",
+              "declarations": {
+                "records": 11824,
+                "totals": {
+                  "VERIFIED": 12794
+                }
+              },
+              "declarations_in_closure": {
+                "RLT.KF001.V_eq_one_iff": {},
+                "RLT.KF001.V_two": {},
+                "RLT.KF001.V_zero": {}
+              },
+              "disagreements": [],
+              "format": "rlt-rv/lean-backend-report/1",
+              "id": null,
+              "invocation": {
+                "argv": [
+                  "<oxilean-verify>",
+                  "--no-color",
+                  "--quiet",
+                  "--json",
+                  "-",
+                  "--json-full",
+                  "--limits",
+                  "default",
+                  "--decl-fuel",
+                  "2^24",
+                  "--decl-timeout",
+                  "none",
+                  "--stack-size",
+                  "512",
+                  "<export>"
+                ],
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                }
+              },
+              "outcome_spec": {
+                "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+                "spec": "rlt-rv/verification-outcomes",
+                "version": "1.0.0"
+              },
+              "report_sha256": "8bfaaa864c314e56cdb94279751257ecb50a8f799567a091ea08884ba91f7311",
+              "request_sha256": "cb459b6c5bceaf321eb871dc7c109edfb3588f01352592264b5b2f00f58cf457",
+              "requirements": {
+                "backend_execution": {
+                  "detail": "exit 0 within 600 s",
+                  "status": "SATISFIED"
+                },
+                "backend_identity": {
+                  "detail": "oxilean-verify 0.1.7 at ae23a89ff768fe66…",
+                  "executable_sha256": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443",
+                  "provenance_sha256": "1fefc84eea7276012fbd7c56b136b2027a821e3fdd6564925079cf7da8cddbbf",
+                  "source": {
+                    "cargo_lock_origin": "rlt-generated",
+                    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+                    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+                    "repository": "https://github.com/thinkthoughts/oxilean",
+                    "rust_toolchain": "1.97.0"
+                  },
+                  "status": "SATISFIED",
+                  "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+                },
+                "backend_report": {
+                  "detail": "11824 verified · 0 unsupported · 0 rejected; one verdict per record, in order",
+                  "status": "SATISFIED"
+                },
+                "export_identity": {
+                  "detail": "export match their registered SHA-256",
+                  "status": "SATISFIED"
+                },
+                "export_readable": {
+                  "detail": "11824 records, 12794 declarations; format 3.1.0, Lean 4.37.0",
+                  "status": "SATISFIED"
+                }
+              },
+              "resources": {
+                "exit_code": 0,
+                "limits": {
+                  "decl_fuel": "2^24",
+                  "decl_timeout_s": null,
+                  "memory_mib": 4096,
+                  "preset": "default",
+                  "stack_size_mib": 512,
+                  "wall_timeout_s": 600
+                },
+                "max_rss_kib_children": 1403620,
+                "timed_out": false,
+                "wall_s": 10.946
+              },
+              "targets": {
+                "RLT.KF001.V_eq_one_iff": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 12581,
+                    "detail": "all 11615 records of the closure verified",
+                    "records": 11615,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "8c1a35a51612e3e9e6a498a0ffeac6752dd71da95a731a2d9a9464364a058b76",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.V_eq_one_iff'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.V_two": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 8074,
+                    "detail": "all 7356 records of the closure verified",
+                    "records": 7356,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "e616642d91abe29c5997162ccbab30798f0b526727b28b6f0cf5d30e5ae46d91",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.V_two'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                },
+                "RLT.KF001.V_zero": {
+                  "axiom_policy": {
+                    "axioms": [
+                      "Classical.choice",
+                      "Quot.sound",
+                      "propext"
+                    ],
+                    "detail": "axioms ['Classical.choice', 'Quot.sound', 'propext'] within the permitted set",
+                    "status": "SATISFIED"
+                  },
+                  "dependency_closure": {
+                    "declarations": 6934,
+                    "detail": "all 6276 records of the closure verified",
+                    "records": 6276,
+                    "status": "SATISFIED"
+                  },
+                  "statement_correspondence": {
+                    "detail": "statement closure digest equals the registered digest",
+                    "rlt_statement_closure_sha256": "60dc58a7c586088e58a743d69f9dc9168810e4f8d498862fe4cc67af1c1a64f3",
+                    "status": "SATISFIED"
+                  },
+                  "target_present": {
+                    "detail": "thm at record 'RLT.KF001.V_zero'",
+                    "status": "SATISFIED"
+                  },
+                  "target_verified": {
+                    "detail": "verified by the backend",
+                    "status": "SATISFIED"
+                  }
+                }
+              }
+            },
+            "index": 0,
+            "kind": "semantic",
+            "label": "export replay, statements held to the digests of Challenge.lean",
+            "log": "independent/logs/KF-R07.0.oxilean.log",
+            "log_sha256": "926d088660d2960603d9d3878bbb584d6aef9d0af19aac617d7a1433b5bc769a",
+            "provenance": "executed",
+            "record_sha256": "767412b7a9a94d2700dd8920485b2558550f2651554624944c7486e6b2f2651b",
+            "status": "PASS"
+          }
+        ],
+        "semantic": "PASS",
+        "status": "PASS"
+      },
+      "issues": [
+        "john-holder-author-reading-relayed-by-dan: no claim"
+      ],
+      "mandatory": true,
+      "title": "Boundary cases q = 0 and q = 2"
+    },
+    {
+      "claims": {
+        "john-holder-author-reading-relayed-by-dan": {
+          "basis": "READ",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/author-reading.md",
+              "ref": "evidence/author-reading.md",
+              "sha256": "db02e2d1355f727ceb392c3c17e4ca584d1ad033d46bcfe8c667c693097d6170"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "Author response relayed by recipient Dan Hawkley; not a direct author submission.",
+          "source": "compliance.json#claims[0]",
+          "status": "PASS"
+        },
+        "kf-001b-implementer": {
+          "basis": "READ",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/CORRESPONDENCE.md",
+              "ref": "evidence/CORRESPONDENCE.md",
+              "sha256": "f1b37a79bcccf5ac948571410206276c846791112018d4ae314828182f810280"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[7]",
+          "status": "PASS"
+        }
+      },
+      "consolidated": "CLAIMED_PASS",
+      "coverage": "2/2",
+      "evidence_basis": "none",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": false,
+          "pass": true
+        },
+        "claims": {
+          "john-holder-author-reading-relayed-by-dan": {
+            "evidence_defective": false,
+            "status": "PASS"
+          },
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "PASS"
+          }
+        },
+        "evidence_basis": "none",
+        "has_required_check": false,
+        "independent": {
+          "effective": "NOT_CHECKED",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S2",
+          "rule_text": "required=semantic and semantic=NOT_CHECKED",
+          "run_statuses": [],
+          "semantic": "NOT_CHECKED"
+        },
+        "rule": "D8",
+        "rule_text": "claims are PASS only",
+        "stale": false,
+        "verdict": "CLAIMED_PASS"
+      },
+      "id": "KF-R08",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [],
+        "semantic": "NOT_CHECKED",
+        "status": "NOT_CHECKED"
+      },
+      "issues": [
+        "no independent check registered"
+      ],
+      "mandatory": true,
+      "title": "Challenge.lean states what the registered passages state (a reading)"
+    },
+    {
+      "claims": {
+        "kf-001b-implementer": {
+          "basis": "READ",
+          "evidence": [
+            {
+              "integrity": "verified",
+              "kind": "file",
+              "path": "evidence/CORRESPONDENCE.md",
+              "ref": "evidence/CORRESPONDENCE.md",
+              "sha256": "f1b37a79bcccf5ac948571410206276c846791112018d4ae314828182f810280"
+            }
+          ],
+          "evidence_problems": [],
+          "notes": "",
+          "source": "compliance.json#claims[8]",
+          "status": "NOT_RUN"
+        }
+      },
+      "consolidated": "UNRESOLVED",
+      "coverage": "1/2",
+      "evidence_basis": "none",
+      "explanation": {
+        "claim_profile": {
+          "any": true,
+          "blocked": false,
+          "defective": false,
+          "fail": false,
+          "invalid": false,
+          "not_applicable": false,
+          "not_run": true,
+          "pass": false
+        },
+        "claims": {
+          "kf-001b-implementer": {
+            "evidence_defective": false,
+            "status": "NOT_RUN"
+          }
+        },
+        "evidence_basis": "none",
+        "has_required_check": false,
+        "independent": {
+          "effective": "NOT_CHECKED",
+          "integrity": "NOT_CHECKED",
+          "required": "semantic",
+          "rule": "S2",
+          "rule_text": "required=semantic and semantic=NOT_CHECKED",
+          "run_statuses": [],
+          "semantic": "NOT_CHECKED"
+        },
+        "rule": "D12",
+        "rule_text": "any other combination",
+        "stale": false,
+        "verdict": "UNRESOLVED"
+      },
+      "id": "KF-R09",
+      "independent": {
+        "integrity": "NOT_CHECKED",
+        "required": "semantic",
+        "runs": [],
+        "semantic": "NOT_CHECKED",
+        "status": "NOT_CHECKED"
+      },
+      "issues": [
+        "claims: kf-001b-implementer NOT_RUN",
+        "john-holder-author-reading-relayed-by-dan: no claim",
+        "no independent check registered"
+      ],
+      "mandatory": false,
+      "title": "Proposition 3.1 as a statement about the stochastic relay"
+    }
+  ],
+  "reviewers": [
+    "john-holder-author-reading-relayed-by-dan",
+    "kf-001b-implementer"
+  ],
+  "schema": "rlt-rv/assessment/v1",
+  "title": "RLT-KF-001B, exact algebra of the Normal Form",
+  "unregistered_claims": [],
+  "validation": [
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R01",
+      "requirement": "KF-R01",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R02",
+      "requirement": "KF-R02",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R03",
+      "requirement": "KF-R03",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R04",
+      "requirement": "KF-R04",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R05",
+      "requirement": "KF-R05",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R06",
+      "requirement": "KF-R06",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "MISSING_CLAIM",
+      "message": "no claim for mandatory requirement KF-R07",
+      "requirement": "KF-R07",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "warning"
+    },
+    {
+      "code": "ARCHIVE_UNPINNED",
+      "message": "archive imported without an expected digest; recorded b878f76e0cfb253c…",
+      "scope": "submission:john-holder-author-reading-relayed-by-dan",
+      "severity": "info"
+    },
+    {
+      "code": "ARCHIVE_UNPINNED",
+      "message": "archive imported without an expected digest; recorded 3b5a35a4ec142b43…",
+      "scope": "submission:kf-001b-implementer",
+      "severity": "info"
+    }
+  ],
+  "validation_error_count": 0
+}

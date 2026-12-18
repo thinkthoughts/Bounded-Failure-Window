@@ -1,0 +1,23 @@
+imported john-holder-author-reading-relayed-by-dan: adapter generic, 1 claim(s), 3 file(s), archive sha256 b878f76e0cfb253c7602c7df8e1a5d742195f05e094994623c2e7a9beea72f16
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R01
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R02
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R03
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R04
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R05
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R06
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KF-R07
+validation: 0 error(s), 7 warning(s)
+KF-R01       PASS         VERIFIED_PASS
+KF-R02       PASS         VERIFIED_PASS
+KF-R03       PASS         VERIFIED_PASS
+KF-R04       PASS         VERIFIED_PASS
+KF-R05       PASS         VERIFIED_PASS
+KF-R06       PASS         VERIFIED_PASS
+KF-R07       PASS         VERIFIED_PASS
+KF-R08       NOT_CHECKED  CLAIMED_PASS
+KF-R09       NOT_CHECKED  UNRESOLVED
+reconciled 9 requirement(s) across 2 reviewer(s): VERIFIED_PASS 7, CLAIMED_PASS 1, UNRESOLVED 1
+overall: INCOMPLETE — 7 of 8 mandatory requirements independently established as PASS; open gates G3, G4
+wrote reports/reconciliation.json, matrix.tsv, matrix.md
+overall: INCOMPLETE — 7 of 8 mandatory requirements independently established as PASS; open gates G3, G4
+wrote reports/assessment.md, assessment.json
