@@ -4,9 +4,9 @@
 
 **Result.** On the accepted 001B definitions, the two partial derivatives of section 3.2 hold as printed; on ν > 0, q ≥ 0, ∂𝒱/∂q vanishes exactly at q⋆ = 2/(1 + √(1 + ν)); 𝒱(ν, q⋆) = q⋆; q⋆ is the unique minimiser of the section over q ≥ 0, which strictly decreases on [0, q⋆] and strictly increases on [q⋆, ∞); 0 < q⋆ < 1, q⋆ strictly decreasing with limits 1 and 0; and the algebraic parts of Proposition 3.5 and Lemma 3.6 hold. Lean's kernel accepts all 57 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 22 altered statements are refuted. An independent exact check, sharing no code with Lean or upstream, agrees.
 
-**Status.** Independent VPS reproduction PASS: 26/26 stages from clean commit `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`. Operator: Dan Hawkley. [Sealed VPS acceptance evidence](evidence/vps-acceptance/). No author reading of 001C yet ([questions](AUTHOR_QUESTIONS.md)).
+**Status.** Independent VPS reproduction PASS: 26/26 stages from clean commit `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`. Operator: Dan Hawkley. [Sealed VPS acceptance evidence](evidence/vps-acceptance/). John Holder confirmed all eight [author questions](AUTHOR_QUESTIONS.md) on December 20, 2026; see [recipient-relayed author reading](AUTHOR_READING.md). Separate RV import/reconciliation is pending; the frozen VPS matrix is unchanged.
 
-**Boundary.** Proposition 3.1, the covariance reading of the Riccati equation and Kalman–Bucy optimality over all estimators are premises. The proofs mention no stochastic process. E-ORTH and E-POS are registered as reported from an external audit that was not available and was not reviewed. No physical claim follows.
+**Boundary.** Proposition 3.1, the covariance reading of the Riccati equation and Kalman–Bucy optimality over all estimators are premises. The proofs mention no stochastic process. E-ORTH and E-POS were registered as reported during the developer run. The first audit was subsequently received and registered separately; Holder confirmed Π > 0 as part of the standing assumptions λ, Σ, Π > 0, G ≥ 0. The later [thesis audit round 2](EXTERNAL_AUDIT_ROUND_2.md) is separate from this formalization. No physical claim follows.
 
 ## What each kind of evidence shows
 
@@ -24,9 +24,9 @@
 | Export replay | OxiLean and Nanoda on 17,483 records (proofs) and 17,602 (refutations) | agree on every record; 0 unsupported, 0 rejected | two other kernels, one shared export |
 | Definition reuse | closure digests of the five 001B definitions in the accepted `Challenge.lean`, `ChallengeC.lean` and the proof export; Lake manifest revisions | identical | no competing definitions |
 | Statement correspondence | 57 statement-closure digests from `ChallengeC.lean`; SDK ENV-VERIFY, ENV-DEFINITIONS | equal; VERIFIED_PASS, CORRESPONDS | the kernel accepted exactly the registered statements |
-| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | RV CLAIMED_PASS | human correspondence, open to the author |
+| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | separate author import pending; human correspondence |
 | Stochastic model, Kalman–Bucy optimality | none | NOT_RUN | |
-| External audit items | none | NOT_RUN (unavailable) | |
+| External audit items | [separate register](EXTERNAL_AUDIT_ROUND_2.md) | NOT_RUN in this replay | audit received, not independently replayed |
 | Physical correspondence | none | NOT ESTABLISHED | |
 
 ## Negative controls
@@ -69,7 +69,7 @@ KF-CD1g/CD2g (derivatives wherever νq + 2 ≠ 0), KF-CS6/CS7 (sign of each part
 
 ## Limits
 
-- `ChallengeC.lean` is extracted from the statement lines of the proof file. The statement check therefore establishes what the kernel accepted; that it matches the thesis is the reading in `CORRESPONDENCE.md`, written by the party that wrote the proofs (Claude), and is the author's to confirm.
+- `ChallengeC.lean` is extracted from the statement lines of the proof file. The statement check therefore establishes what the kernel accepted; that it matches the thesis is the reading in `CORRESPONDENCE.md`, written by the party that wrote the proofs (Claude), and has now been confirmed by the author in the recipient-relayed reading.
 - The SDK registration's expected outcomes follow 001A/B and were not changed after any run. An exploratory RV run on the first challenge export was BLOCKED (finding 2), and a workspace run started on it was stopped before completion; after the fix the exports, statement digests and registration were regenerated. Both exploratory runs and the recorded run were made in the same session.
 - All engines read one export from one exporter; Mathlib came from its public cache.
 - The developer run reused SDK, OxiLean and Nanoda builds made in the same session from the pinned sources; their binary digests differ from the VPS install of 001A/B (`backend-sha256.txt` there), which establishes neither identity nor difference of behaviour.
@@ -80,11 +80,15 @@ KF-CD1g/CD2g (derivatives wherever νq + 2 ≠ 0), KF-CS6/CS7 (sign of each part
 One command. It assumes git, uv, elan and the 001A/B backend install; the three paths default to that install's python and OxiLean locations (from `../rlt-kf-001/evidence/vps-acceptance/backend-sha256.txt`) and must be overridden by exporting the variables if they moved. The Nanoda harness has no default there, so set `RLT_SDK_NANODA_PERDECL` first. It runs in a subshell, so a failure does not close the terminal.
 
 ```sh
-( set -eu; export RLT_SDK_PYTHON="${RLT_SDK_PYTHON:-$HOME/.local/share/rlt-sdk-dev3/venv/bin/python}" RLT_SDK_OXILEAN_VERIFY="${RLT_SDK_OXILEAN_VERIFY:-$HOME/.local/share/rlt-backends/oxilean/oxilean-verify}" RLT_SDK_NANODA_PERDECL="${RLT_SDK_NANODA_PERDECL:?export the path of the pinned rlt-oxi-nanoda-perdecl}"; for f in "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL"; do test -x "$f" || { echo "missing backend: $f"; exit 2; }; done; W=$(mktemp -d "$HOME/kf001c-acceptance.XXXXXX"); cd "$W"; git clone -q --branch rlt-kf-001c https://github.com/thinkthoughts/Bounded-Failure-Window src; git -C src rev-parse HEAD > source-commit.txt; date -u > timestamp-utc.txt; uname -a > environment.txt; "$RLT_SDK_PYTHON" -m rlt_sdk --version >> environment.txt 2>&1 || true; sha256sum "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL" > backend-sha256.txt; python3 src/rlt-kf-001c/scripts/reproduce.py "$W/run" 2>&1 | tee run.log; echo "source $(cat source-commit.txt); evidence in $W" )
+( set -eu; export RLT_SDK_PYTHON="${RLT_SDK_PYTHON:-$HOME/.local/share/rlt-sdk-dev3/venv/bin/python}" RLT_SDK_OXILEAN_VERIFY="${RLT_SDK_OXILEAN_VERIFY:-$HOME/.local/share/rlt-backends/oxilean/oxilean-verify}" RLT_SDK_NANODA_PERDECL="${RLT_SDK_NANODA_PERDECL:?export the path of the pinned rlt-oxi-nanoda-perdecl}"; for f in "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL"; do test -x "$f" || { echo "missing backend: $f"; exit 2; }; done; W=$(mktemp -d "$HOME/kf001c-acceptance.XXXXXX"); cd "$W"; git clone -q --branch rlt-kf-001c https://github.com/thinkthoughts/Bounded-Failure-Window src; git -C src checkout --detach b76bd4f1fdbb69728a0cde52720f0dd143ff89ef; git -C src rev-parse HEAD > source-commit.txt; date -u > timestamp-utc.txt; uname -a > environment.txt; "$RLT_SDK_PYTHON" -m rlt_sdk --version >> environment.txt 2>&1 || true; sha256sum "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL" > backend-sha256.txt; python3 src/rlt-kf-001c/scripts/reproduce.py "$W/run" 2>&1 | tee run.log; echo "source $(cat source-commit.txt); evidence in $W" )
 ```
 
-Acceptance: `source-commit.txt` names the pushed head of `rlt-kf-001c`; the last line of `run.log` is `REPRODUCTION PASS (scope full, …)` with 26 steps PASS; `run/summary.json`, `run/logs/` and the four text files are retained as the sealed evidence.
+Acceptance: `source-commit.txt` names the pinned replay revision `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`; checkout that revision before running the reproduction script. the last line of `run.log` is `REPRODUCTION PASS (scope full, …)` with 26 steps PASS; `run/summary.json`, `run/logs/` and the four text files are retained as the sealed evidence.
+
+## Author review and external audit follow-up
+
+All eight readings are accepted; the original computational evidence remains sealed. [Reconciliation helper](scripts/reconcile_author_reading.py) imports the separate KC-R09 reading using the existing VPS exports. The current machine matrix remains INCOMPLETE; the human PASS must not be promoted to VERIFIED_PASS. The new audit targets the original thesis at `99ff3d16`, not the 001C branch. The agreed next tasks are tau (§6.2), then Lemma 7.6a; proposed v1.2 assistance is recorded in the external audit register.
 
 ## AI disclosure
 
-Claude (Anthropic) wrote the registration, Lean files, scripts, register and this report, and ran every command, at the direction of Dan Hawkley.
+Claude (Anthropic) wrote the original registration, Lean files, scripts, register and report, and ran the developer commands at the direction of Dan Hawkley. Dan operated the independent VPS replay; ChatGPT prepared the author-reading record, separate audit register and reconciliation procedure.
