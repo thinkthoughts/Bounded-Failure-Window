@@ -1,0 +1,4 @@
+manifest cc95804a8950b067264a40460d911f9b536c4b4e9360c2ed7e1434ea5e6a020e
+workspace {"contradicted": [], "exit": 0, "meaning": "whether the registered test obligations were met; a control is met by the negative outcome registered for it, so this is not a verdict on any statement", "optional_not_satisfied": [], "required": 7, "satisfied": 7, "status": "OBLIGATIONS_SATISFIED", "unresolved": []}
+replay REPRODUCED
+RESULT PASS

@@ -1,0 +1,3014 @@
+{
+ "evidence": {
+  "computational": [
+   {
+    "basis": "recorded bytes",
+    "obligation": "EV-INVENTORY",
+    "status": "INVENTORY_COMPLETE"
+   }
+  ],
+  "lean_export_replay": [
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean"
+    ],
+    "native": "VERIFIED_PASS",
+    "obligation": "ENV-VERIFY",
+    "targets": [
+     "RLT.KF001C.hasDerivAt_V_q",
+     "RLT.KF001C.hasDerivAt_V_q_of_ne",
+     "RLT.KF001C.hasDerivAt_V_nu",
+     "RLT.KF001C.hasDerivAt_V_nu_of_ne",
+     "RLT.KF001C.dVdq_task14",
+     "RLT.KF001C.dVdnu_task14",
+     "RLT.KF001C.dVdq_eq_zero_iff_quadratic",
+     "RLT.KF001C.quadratic_eq_zero_iff",
+     "RLT.KF001C.dVdq_eq_zero_iff",
+     "RLT.KF001C.qStar_eq_proof_form",
+     "RLT.KF001C.qStar_relation",
+     "RLT.KF001C.dVdq_neg_iff",
+     "RLT.KF001C.dVdq_pos_iff",
+     "RLT.KF001C.dVdnu_eq_zero_iff",
+     "RLT.KF001C.dVdnu_pos_iff",
+     "RLT.KF001C.dVdnu_neg_iff",
+     "RLT.KF001C.no_joint_stationary",
+     "RLT.KF001C.V_qStar",
+     "RLT.KF001C.V_qStar_step",
+     "RLT.KF001C.V_qStar_le",
+     "RLT.KF001C.V_qStar_lt",
+     "RLT.KF001C.V_isMinOn",
+     "RLT.KF001C.V_eq_min_iff",
+     "RLT.KF001C.V_strictAntiOn",
+     "RLT.KF001C.V_strictMonoOn",
+     "RLT.KF001C.V_nu_strictMonoOn",
+     "RLT.KF001C.V_nu_strictAntiOn",
+     "RLT.KF001C.V_nu_const",
+     "RLT.KF001C.qStar_pos",
+     "RLT.KF001C.qStar_lt_one",
+     "RLT.KF001C.two_mul_qStar_lt_two",
+     "RLT.KF001C.V_qStar_lt_one",
+     "RLT.KF001C.qStar_zero",
+     "RLT.KF001C.qStar_strictAntiOn",
+     "RLT.KF001C.tendsto_qStar_zero",
+     "RLT.KF001C.tendsto_qStar_atTop",
+     "RLT.KF001C.dVdq_zero",
+     "RLT.KF001C.tendsto_V_atTop",
+     "RLT.KF001C.sigStar_pos",
+     "RLT.KF001C.sigStar_riccati",
+     "RLT.KF001C.riccati_root_unique",
+     "RLT.KF001C.gStar_eq",
+     "RLT.KF001C.sigStar_div_floor",
+     "RLT.KF001C.q_gStar",
+     "RLT.KF001C.variance_gStar",
+     "RLT.KF001C.hasDerivAt_variance",
+     "RLT.KF001C.hasDerivAt_variance_of_ne",
+     "RLT.KF001C.dVardG_eq_zero_iff",
+     "RLT.KF001C.sigStar_le_variance",
+     "RLT.KF001C.variance_eq_sigStar_iff",
+     "RLT.KF001C.sigStar_le_variance_of_den_pos",
+     "RLT.KF001C.variance_strictAntiOn",
+     "RLT.KF001C.variance_strictMonoOn",
+     "RLT.KF001C.sigStar_lt_floor",
+     "RLT.KF001C.gStar_lt",
+     "RLT.KF001C.sigStar_strictAntiOn",
+     "RLT.KF001C.tendsto_sigStar_zero"
+    ]
+   },
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ],
+    "native": "COMPARED",
+    "obligation": "ENV-ENGINES",
+    "targets": [
+     "RLT.KF001C.hasDerivAt_V_q",
+     "RLT.KF001C.hasDerivAt_V_q_of_ne",
+     "RLT.KF001C.hasDerivAt_V_nu",
+     "RLT.KF001C.hasDerivAt_V_nu_of_ne",
+     "RLT.KF001C.dVdq_task14",
+     "RLT.KF001C.dVdnu_task14",
+     "RLT.KF001C.dVdq_eq_zero_iff_quadratic",
+     "RLT.KF001C.quadratic_eq_zero_iff",
+     "RLT.KF001C.dVdq_eq_zero_iff",
+     "RLT.KF001C.qStar_eq_proof_form",
+     "RLT.KF001C.qStar_relation",
+     "RLT.KF001C.dVdq_neg_iff",
+     "RLT.KF001C.dVdq_pos_iff",
+     "RLT.KF001C.dVdnu_eq_zero_iff",
+     "RLT.KF001C.dVdnu_pos_iff",
+     "RLT.KF001C.dVdnu_neg_iff",
+     "RLT.KF001C.no_joint_stationary",
+     "RLT.KF001C.V_qStar",
+     "RLT.KF001C.V_qStar_step",
+     "RLT.KF001C.V_qStar_le",
+     "RLT.KF001C.V_qStar_lt",
+     "RLT.KF001C.V_isMinOn",
+     "RLT.KF001C.V_eq_min_iff",
+     "RLT.KF001C.V_strictAntiOn",
+     "RLT.KF001C.V_strictMonoOn",
+     "RLT.KF001C.V_nu_strictMonoOn",
+     "RLT.KF001C.V_nu_strictAntiOn",
+     "RLT.KF001C.V_nu_const",
+     "RLT.KF001C.qStar_pos",
+     "RLT.KF001C.qStar_lt_one",
+     "RLT.KF001C.two_mul_qStar_lt_two",
+     "RLT.KF001C.V_qStar_lt_one",
+     "RLT.KF001C.qStar_zero",
+     "RLT.KF001C.qStar_strictAntiOn",
+     "RLT.KF001C.tendsto_qStar_zero",
+     "RLT.KF001C.tendsto_qStar_atTop",
+     "RLT.KF001C.dVdq_zero",
+     "RLT.KF001C.tendsto_V_atTop",
+     "RLT.KF001C.sigStar_pos",
+     "RLT.KF001C.sigStar_riccati",
+     "RLT.KF001C.riccati_root_unique",
+     "RLT.KF001C.gStar_eq",
+     "RLT.KF001C.sigStar_div_floor",
+     "RLT.KF001C.q_gStar",
+     "RLT.KF001C.variance_gStar",
+     "RLT.KF001C.hasDerivAt_variance",
+     "RLT.KF001C.hasDerivAt_variance_of_ne",
+     "RLT.KF001C.dVardG_eq_zero_iff",
+     "RLT.KF001C.sigStar_le_variance",
+     "RLT.KF001C.variance_eq_sigStar_iff",
+     "RLT.KF001C.sigStar_le_variance_of_den_pos",
+     "RLT.KF001C.variance_strictAntiOn",
+     "RLT.KF001C.variance_strictMonoOn",
+     "RLT.KF001C.sigStar_lt_floor",
+     "RLT.KF001C.gStar_lt",
+     "RLT.KF001C.sigStar_strictAntiOn",
+     "RLT.KF001C.tendsto_sigStar_zero"
+    ]
+   },
+   {
+    "basis": "replay of one serialized export",
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ],
+    "native": "COMPARED",
+    "obligation": "NC-ENGINES",
+    "targets": [
+     "RLT.KF001C.Controls.ncC01_dq_factor_two",
+     "RLT.KF001C.Controls.ncC02_dq_constant_sign",
+     "RLT.KF001C.Controls.ncC03_dq_sign",
+     "RLT.KF001C.Controls.ncC04_dnu_sign",
+     "RLT.KF001C.Controls.ncC05_dnu_task14_without_four",
+     "RLT.KF001C.Controls.ncC06_root_without_one",
+     "RLT.KF001C.Controls.ncC07_root_half",
+     "RLT.KF001C.Controls.ncC08_envelope_one_minus",
+     "RLT.KF001C.Controls.ncC09_envelope_square",
+     "RLT.KF001C.Controls.ncC10_bound_half",
+     "RLT.KF001C.Controls.ncC11_direction",
+     "RLT.KF001C.Controls.ncC12_no_turning_point",
+     "RLT.KF001C.Controls.ncC13_nu_threshold_one",
+     "RLT.KF001C.Controls.ncC14_unique_root_without_sign",
+     "RLT.KF001C.Controls.ncC15_minimum_without_sign",
+     "RLT.KF001C.Controls.ncC16_nu_zero",
+     "RLT.KF001C.Controls.ncC17_nu_minus_one",
+     "RLT.KF001C.Controls.ncC18_sigma_zero",
+     "RLT.KF001C.Controls.ncC19_lambda_negative",
+     "RLT.KF001C.Controls.ncC20_riccati_wrong_root",
+     "RLT.KF001C.Controls.ncC21_zero_stationary",
+     "RLT.KF001C.Controls.ncC22_strict_everywhere"
+    ]
+   }
+  ],
+  "mathematical": [],
+  "physical": [
+   {
+    "artifact": "THESIS",
+    "id": "PH-MODEL",
+    "statement": "Proposition 3.1 (the printed formula is the relay's stationary variance) and the Kalman-Bucy reading of Proposition 3.5 (the Riccati root is the optimal error over all estimators). Premises, recorded as stated.",
+    "status": "RECORDED_NOT_ESTABLISHED"
+   },
+   {
+    "artifact": "REGISTRATION-DOC",
+    "id": "PH-AUDIT",
+    "statement": "E-ORTH (orthogonal sensory and process noises) and E-POS (Sigma, lambda > 0), reported by the author from an external audit that was not available and was not reviewed.",
+    "status": "RECORDED_NOT_ESTABLISHED"
+   }
+  ],
+  "structural_correspondence": [
+   {
+    "obligation": "ENV-DEFINITIONS",
+    "profile": "kernel",
+    "status": "CORRESPONDS"
+   }
+  ]
+ },
+ "format": "rlt-ws/report/1",
+ "freeze_manifest_sha256": "cc95804a8950b067264a40460d911f9b536c4b4e9360c2ed7e1434ea5e6a020e",
+ "id": "RLT-KF-001C",
+ "limitations": [
+  "Digests identify bytes. They show neither authorship nor truth, and checking them replays no proof.",
+  "Roles and operator names are stated by whoever ran the workspace and are not authenticated.",
+  "Every kernel result is relative to the stated axiom set, convention and assumptions.",
+  "Whether a formal statement says what its written source says is not established here.",
+  "Comparative results cover the registered cases only, and the sandbox is meant for trusted fixtures, not hostile code.",
+  "Every Lean statement is exact algebra or real analysis about the printed formulas. None mentions a stochastic process.",
+  "ChallengeC.lean is extracted mechanically from the statement lines of Envelope.lean; that it says what the thesis says is a reading, recorded in CORRESPONDENCE.md and open to review.",
+  "The RLT kernel checks arithmetic of the natural numbers. It has no real-number theory, so it establishes nothing here.",
+  "Both engines read one export written by one exporter.",
+  "The obligations follow the accepted 001B registration; their expected outcomes were fixed before the 001C workspace ran."
+ ],
+ "missing_artifacts": [],
+ "obligations": [
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "VERIFIED_PASS",
+     "run": "run-0001",
+     "stable_sha256": "1e2c24885391a7b2a391c26d982e406188d74d591faf1ca21e743431a32cfc0d"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "SATISFIED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 0,
+    "status": "COMPLETED"
+   },
+   "id": "ENV-VERIFY",
+   "measurements": null,
+   "native": "VERIFIED_PASS",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001C.V_eq_min_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_isMinOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_nu_const": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_nu_strictAntiOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_nu_strictMonoOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_qStar": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_qStar_le": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_qStar_lt": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_qStar_lt_one": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_qStar_step": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_strictAntiOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.V_strictMonoOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVardG_eq_zero_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdnu_eq_zero_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdnu_neg_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdnu_pos_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdnu_task14": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_eq_zero_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_eq_zero_iff_quadratic": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_neg_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_pos_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_task14": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.dVdq_zero": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.gStar_eq": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.gStar_lt": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_nu": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_nu_of_ne": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_q": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_q_of_ne": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_variance": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.hasDerivAt_variance_of_ne": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.no_joint_stationary": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_eq_proof_form": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_lt_one": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_relation": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_strictAntiOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.qStar_zero": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.q_gStar": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.quadratic_eq_zero_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.riccati_root_unique": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_div_floor": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_le_variance": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_le_variance_of_den_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_lt_floor": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_pos": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_riccati": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.sigStar_strictAntiOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.tendsto_V_atTop": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.tendsto_qStar_atTop": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.tendsto_qStar_zero": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.tendsto_sigStar_zero": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.two_mul_qStar_lt_two": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.variance_eq_sigStar_iff": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.variance_gStar": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.variance_strictAntiOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     },
+     "RLT.KF001C.variance_strictMonoOn": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Does the export replay for the statements of ChallengeC.lean, under the three standard axioms?",
+   "registered": {
+    "fields": {
+     "closure:RLT.KF001C.V_eq_min_iff": "PASS",
+     "closure:RLT.KF001C.V_isMinOn": "PASS",
+     "closure:RLT.KF001C.V_nu_const": "PASS",
+     "closure:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "closure:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "closure:RLT.KF001C.V_qStar": "PASS",
+     "closure:RLT.KF001C.V_qStar_le": "PASS",
+     "closure:RLT.KF001C.V_qStar_lt": "PASS",
+     "closure:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "closure:RLT.KF001C.V_qStar_step": "PASS",
+     "closure:RLT.KF001C.V_strictAntiOn": "PASS",
+     "closure:RLT.KF001C.V_strictMonoOn": "PASS",
+     "closure:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "closure:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "closure:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "closure:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "closure:RLT.KF001C.dVdnu_task14": "PASS",
+     "closure:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "closure:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "closure:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "closure:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "closure:RLT.KF001C.dVdq_task14": "PASS",
+     "closure:RLT.KF001C.dVdq_zero": "PASS",
+     "closure:RLT.KF001C.gStar_eq": "PASS",
+     "closure:RLT.KF001C.gStar_lt": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "closure:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "closure:RLT.KF001C.no_joint_stationary": "PASS",
+     "closure:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "closure:RLT.KF001C.qStar_lt_one": "PASS",
+     "closure:RLT.KF001C.qStar_pos": "PASS",
+     "closure:RLT.KF001C.qStar_relation": "PASS",
+     "closure:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "closure:RLT.KF001C.qStar_zero": "PASS",
+     "closure:RLT.KF001C.q_gStar": "PASS",
+     "closure:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "closure:RLT.KF001C.riccati_root_unique": "PASS",
+     "closure:RLT.KF001C.sigStar_div_floor": "PASS",
+     "closure:RLT.KF001C.sigStar_le_variance": "PASS",
+     "closure:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "closure:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "closure:RLT.KF001C.sigStar_pos": "PASS",
+     "closure:RLT.KF001C.sigStar_riccati": "PASS",
+     "closure:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "closure:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "closure:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "closure:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "closure:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "closure:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "closure:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "closure:RLT.KF001C.variance_gStar": "PASS",
+     "closure:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "closure:RLT.KF001C.variance_strictMonoOn": "PASS",
+     "outcome:RLT.KF001C.V_eq_min_iff": "PASS",
+     "outcome:RLT.KF001C.V_isMinOn": "PASS",
+     "outcome:RLT.KF001C.V_nu_const": "PASS",
+     "outcome:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "outcome:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "outcome:RLT.KF001C.V_qStar": "PASS",
+     "outcome:RLT.KF001C.V_qStar_le": "PASS",
+     "outcome:RLT.KF001C.V_qStar_lt": "PASS",
+     "outcome:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "outcome:RLT.KF001C.V_qStar_step": "PASS",
+     "outcome:RLT.KF001C.V_strictAntiOn": "PASS",
+     "outcome:RLT.KF001C.V_strictMonoOn": "PASS",
+     "outcome:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "outcome:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "outcome:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "outcome:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "outcome:RLT.KF001C.dVdnu_task14": "PASS",
+     "outcome:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "outcome:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "outcome:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "outcome:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "outcome:RLT.KF001C.dVdq_task14": "PASS",
+     "outcome:RLT.KF001C.dVdq_zero": "PASS",
+     "outcome:RLT.KF001C.gStar_eq": "PASS",
+     "outcome:RLT.KF001C.gStar_lt": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "outcome:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "outcome:RLT.KF001C.no_joint_stationary": "PASS",
+     "outcome:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "outcome:RLT.KF001C.qStar_lt_one": "PASS",
+     "outcome:RLT.KF001C.qStar_pos": "PASS",
+     "outcome:RLT.KF001C.qStar_relation": "PASS",
+     "outcome:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "outcome:RLT.KF001C.qStar_zero": "PASS",
+     "outcome:RLT.KF001C.q_gStar": "PASS",
+     "outcome:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "outcome:RLT.KF001C.riccati_root_unique": "PASS",
+     "outcome:RLT.KF001C.sigStar_div_floor": "PASS",
+     "outcome:RLT.KF001C.sigStar_le_variance": "PASS",
+     "outcome:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "outcome:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "outcome:RLT.KF001C.sigStar_pos": "PASS",
+     "outcome:RLT.KF001C.sigStar_riccati": "PASS",
+     "outcome:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "outcome:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "outcome:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "outcome:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "outcome:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "outcome:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "outcome:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "outcome:RLT.KF001C.variance_gStar": "PASS",
+     "outcome:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "outcome:RLT.KF001C.variance_strictMonoOn": "PASS"
+    },
+    "native": "VERIFIED_PASS"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "CORRESPONDS",
+     "run": "run-0001",
+     "stable_sha256": "7bd78fc697e4a2a8dc4f3af34b636dcd64833b298df34e7aec0907f34c034f34"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "NOT_RUN",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "CORRESPONDS"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 0,
+    "status": "COMPLETED"
+   },
+   "id": "ENV-DEFINITIONS",
+   "measurements": null,
+   "native": "CORRESPONDS",
+   "normalized": null,
+   "open": [
+    "definitional equality: NOT_ESTABLISHED",
+    "physical evidence: NOT_ASSESSED",
+    "proof replay: NOT_RUN",
+    "source fidelity: NOT_ESTABLISHED"
+   ],
+   "question": "Are the five 001B definitions and the six 001C definitions of the proof export those of ChallengeC.lean?",
+   "registered": {
+    "fields": {},
+    "native": "CORRESPONDS"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "COMPARED",
+     "run": "run-0001",
+     "stable_sha256": "69b81566d15e4d24f9c5d4d006bce4fcd51d0fd212fa2e53c5a96377e3b10747"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "ENV-ENGINES",
+   "measurements": null,
+   "native": "COMPARED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001C.V_eq_min_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_isMinOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_nu_const": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_nu_strictAntiOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_nu_strictMonoOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_qStar": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_qStar_le": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_qStar_lt": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_qStar_lt_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_qStar_step": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_strictAntiOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.V_strictMonoOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVardG_eq_zero_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdnu_eq_zero_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdnu_neg_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdnu_pos_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdnu_task14": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_eq_zero_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_eq_zero_iff_quadratic": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_neg_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_pos_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_task14": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.dVdq_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.gStar_eq": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.gStar_lt": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_nu": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_nu_of_ne": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_q": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_V_q_of_ne": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_variance": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.hasDerivAt_variance_of_ne": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.no_joint_stationary": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_eq_proof_form": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_lt_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_relation": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_strictAntiOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.qStar_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.q_gStar": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.quadratic_eq_zero_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.riccati_root_unique": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_div_floor": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_le_variance": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_le_variance_of_den_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_lt_floor": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_pos": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_riccati": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.sigStar_strictAntiOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.tendsto_V_atTop": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.tendsto_qStar_atTop": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.tendsto_qStar_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.tendsto_sigStar_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.two_mul_qStar_lt_two": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.variance_eq_sigStar_iff": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.variance_gStar": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.variance_strictAntiOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.variance_strictMonoOn": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Do OxiLean and the pinned Nanoda build replay the export alike?",
+   "registered": {
+    "fields": {
+     "closure:nanoda:RLT.KF001C.V_eq_min_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.V_isMinOn": "PASS",
+     "closure:nanoda:RLT.KF001C.V_nu_const": "PASS",
+     "closure:nanoda:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "closure:nanoda:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "closure:nanoda:RLT.KF001C.V_qStar": "PASS",
+     "closure:nanoda:RLT.KF001C.V_qStar_le": "PASS",
+     "closure:nanoda:RLT.KF001C.V_qStar_lt": "PASS",
+     "closure:nanoda:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "closure:nanoda:RLT.KF001C.V_qStar_step": "PASS",
+     "closure:nanoda:RLT.KF001C.V_strictAntiOn": "PASS",
+     "closure:nanoda:RLT.KF001C.V_strictMonoOn": "PASS",
+     "closure:nanoda:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdnu_task14": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_task14": "PASS",
+     "closure:nanoda:RLT.KF001C.dVdq_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.gStar_eq": "PASS",
+     "closure:nanoda:RLT.KF001C.gStar_lt": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "closure:nanoda:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "closure:nanoda:RLT.KF001C.no_joint_stationary": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_lt_one": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_pos": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_relation": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "closure:nanoda:RLT.KF001C.qStar_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.q_gStar": "PASS",
+     "closure:nanoda:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.riccati_root_unique": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_div_floor": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_le_variance": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_pos": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_riccati": "PASS",
+     "closure:nanoda:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "closure:nanoda:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "closure:nanoda:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "closure:nanoda:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "closure:nanoda:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "closure:nanoda:RLT.KF001C.variance_gStar": "PASS",
+     "closure:nanoda:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "closure:nanoda:RLT.KF001C.variance_strictMonoOn": "PASS",
+     "closure:oxilean:RLT.KF001C.V_eq_min_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.V_isMinOn": "PASS",
+     "closure:oxilean:RLT.KF001C.V_nu_const": "PASS",
+     "closure:oxilean:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "closure:oxilean:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "closure:oxilean:RLT.KF001C.V_qStar": "PASS",
+     "closure:oxilean:RLT.KF001C.V_qStar_le": "PASS",
+     "closure:oxilean:RLT.KF001C.V_qStar_lt": "PASS",
+     "closure:oxilean:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "closure:oxilean:RLT.KF001C.V_qStar_step": "PASS",
+     "closure:oxilean:RLT.KF001C.V_strictAntiOn": "PASS",
+     "closure:oxilean:RLT.KF001C.V_strictMonoOn": "PASS",
+     "closure:oxilean:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdnu_task14": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_task14": "PASS",
+     "closure:oxilean:RLT.KF001C.dVdq_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.gStar_eq": "PASS",
+     "closure:oxilean:RLT.KF001C.gStar_lt": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "closure:oxilean:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "closure:oxilean:RLT.KF001C.no_joint_stationary": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_lt_one": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_pos": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_relation": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "closure:oxilean:RLT.KF001C.qStar_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.q_gStar": "PASS",
+     "closure:oxilean:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.riccati_root_unique": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_div_floor": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_le_variance": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_pos": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_riccati": "PASS",
+     "closure:oxilean:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "closure:oxilean:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "closure:oxilean:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "closure:oxilean:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "closure:oxilean:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "closure:oxilean:RLT.KF001C.variance_gStar": "PASS",
+     "closure:oxilean:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "closure:oxilean:RLT.KF001C.variance_strictMonoOn": "PASS",
+     "export_replay_class:RLT.KF001C.V_eq_min_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_isMinOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_nu_const": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_nu_strictAntiOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_nu_strictMonoOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_qStar": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_qStar_le": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_qStar_lt": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_qStar_lt_one": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_qStar_step": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_strictAntiOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.V_strictMonoOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVardG_eq_zero_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdnu_eq_zero_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdnu_neg_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdnu_pos_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdnu_task14": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_eq_zero_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_neg_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_pos_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_task14": "agree_pass",
+     "export_replay_class:RLT.KF001C.dVdq_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.gStar_eq": "agree_pass",
+     "export_replay_class:RLT.KF001C.gStar_lt": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_V_nu": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_V_nu_of_ne": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_V_q": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_V_q_of_ne": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_variance": "agree_pass",
+     "export_replay_class:RLT.KF001C.hasDerivAt_variance_of_ne": "agree_pass",
+     "export_replay_class:RLT.KF001C.no_joint_stationary": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_eq_proof_form": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_lt_one": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_pos": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_relation": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_strictAntiOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.qStar_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.q_gStar": "agree_pass",
+     "export_replay_class:RLT.KF001C.quadratic_eq_zero_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.riccati_root_unique": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_div_floor": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_le_variance": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_le_variance_of_den_pos": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_lt_floor": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_pos": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_riccati": "agree_pass",
+     "export_replay_class:RLT.KF001C.sigStar_strictAntiOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.tendsto_V_atTop": "agree_pass",
+     "export_replay_class:RLT.KF001C.tendsto_qStar_atTop": "agree_pass",
+     "export_replay_class:RLT.KF001C.tendsto_qStar_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.tendsto_sigStar_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.two_mul_qStar_lt_two": "agree_pass",
+     "export_replay_class:RLT.KF001C.variance_eq_sigStar_iff": "agree_pass",
+     "export_replay_class:RLT.KF001C.variance_gStar": "agree_pass",
+     "export_replay_class:RLT.KF001C.variance_strictAntiOn": "agree_pass",
+     "export_replay_class:RLT.KF001C.variance_strictMonoOn": "agree_pass",
+     "outcome:nanoda:RLT.KF001C.V_eq_min_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_isMinOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_nu_const": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_qStar": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_qStar_le": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_qStar_lt": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_qStar_step": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_strictAntiOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.V_strictMonoOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdnu_task14": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_task14": "PASS",
+     "outcome:nanoda:RLT.KF001C.dVdq_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.gStar_eq": "PASS",
+     "outcome:nanoda:RLT.KF001C.gStar_lt": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "outcome:nanoda:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "outcome:nanoda:RLT.KF001C.no_joint_stationary": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_lt_one": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_pos": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_relation": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.qStar_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.q_gStar": "PASS",
+     "outcome:nanoda:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.riccati_root_unique": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_div_floor": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_le_variance": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_pos": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_riccati": "PASS",
+     "outcome:nanoda:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "outcome:nanoda:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "outcome:nanoda:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "outcome:nanoda:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "outcome:nanoda:RLT.KF001C.variance_gStar": "PASS",
+     "outcome:nanoda:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "outcome:nanoda:RLT.KF001C.variance_strictMonoOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_eq_min_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_isMinOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_nu_const": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_nu_strictAntiOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_nu_strictMonoOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_qStar": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_qStar_le": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_qStar_lt": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_qStar_lt_one": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_qStar_step": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_strictAntiOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.V_strictMonoOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVardG_eq_zero_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdnu_eq_zero_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdnu_neg_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdnu_pos_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdnu_task14": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_eq_zero_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_eq_zero_iff_quadratic": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_neg_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_pos_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_task14": "PASS",
+     "outcome:oxilean:RLT.KF001C.dVdq_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.gStar_eq": "PASS",
+     "outcome:oxilean:RLT.KF001C.gStar_lt": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_V_nu": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_V_nu_of_ne": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_V_q": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_V_q_of_ne": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_variance": "PASS",
+     "outcome:oxilean:RLT.KF001C.hasDerivAt_variance_of_ne": "PASS",
+     "outcome:oxilean:RLT.KF001C.no_joint_stationary": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_eq_proof_form": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_lt_one": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_pos": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_relation": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_strictAntiOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.qStar_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.q_gStar": "PASS",
+     "outcome:oxilean:RLT.KF001C.quadratic_eq_zero_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.riccati_root_unique": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_div_floor": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_le_variance": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_le_variance_of_den_pos": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_lt_floor": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_pos": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_riccati": "PASS",
+     "outcome:oxilean:RLT.KF001C.sigStar_strictAntiOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.tendsto_V_atTop": "PASS",
+     "outcome:oxilean:RLT.KF001C.tendsto_qStar_atTop": "PASS",
+     "outcome:oxilean:RLT.KF001C.tendsto_qStar_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.tendsto_sigStar_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.two_mul_qStar_lt_two": "PASS",
+     "outcome:oxilean:RLT.KF001C.variance_eq_sigStar_iff": "PASS",
+     "outcome:oxilean:RLT.KF001C.variance_gStar": "PASS",
+     "outcome:oxilean:RLT.KF001C.variance_strictAntiOn": "PASS",
+     "outcome:oxilean:RLT.KF001C.variance_strictMonoOn": "PASS"
+    },
+    "native": "COMPARED"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "COMPARED",
+     "run": "run-0001",
+     "stable_sha256": "5cc0400c1a7a32be0909b409e10fab56356c5f10f1d7ec475b45d4f11fa365f1"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "NC-ENGINES",
+   "measurements": null,
+   "native": "COMPARED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001C.Controls.ncC01_dq_factor_two": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC02_dq_constant_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC03_dq_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC04_dnu_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC05_dnu_task14_without_four": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC06_root_without_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC07_root_half": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC08_envelope_one_minus": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC09_envelope_square": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC10_bound_half": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC11_direction": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC12_no_turning_point": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC13_nu_threshold_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC14_unique_root_without_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC15_minimum_without_sign": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC16_nu_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC17_nu_minus_one": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC18_sigma_zero": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC19_lambda_negative": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC20_riccati_wrong_root": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC21_zero_stationary": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     },
+     "RLT.KF001C.Controls.ncC22_strict_everywhere": {
+      "nanoda": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      },
+      "oxilean": {
+       "closure": {
+        "outcome": "PASS"
+       },
+       "declaration": {
+        "outcome": "PASS"
+       }
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [],
+   "question": "Do both engines replay the refutations of the altered statements?",
+   "registered": {
+    "fields": {
+     "closure:nanoda:RLT.KF001C.Controls.ncC01_dq_factor_two": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC02_dq_constant_sign": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC03_dq_sign": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC04_dnu_sign": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC05_dnu_task14_without_four": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC06_root_without_one": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC07_root_half": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC08_envelope_one_minus": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC09_envelope_square": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC10_bound_half": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC11_direction": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC12_no_turning_point": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC13_nu_threshold_one": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC14_unique_root_without_sign": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC15_minimum_without_sign": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC16_nu_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC17_nu_minus_one": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC18_sigma_zero": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC19_lambda_negative": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC20_riccati_wrong_root": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC21_zero_stationary": "PASS",
+     "closure:nanoda:RLT.KF001C.Controls.ncC22_strict_everywhere": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC01_dq_factor_two": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC02_dq_constant_sign": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC03_dq_sign": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC04_dnu_sign": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC05_dnu_task14_without_four": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC06_root_without_one": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC07_root_half": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC08_envelope_one_minus": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC09_envelope_square": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC10_bound_half": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC11_direction": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC12_no_turning_point": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC13_nu_threshold_one": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC14_unique_root_without_sign": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC15_minimum_without_sign": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC16_nu_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC17_nu_minus_one": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC18_sigma_zero": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC19_lambda_negative": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC20_riccati_wrong_root": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC21_zero_stationary": "PASS",
+     "closure:oxilean:RLT.KF001C.Controls.ncC22_strict_everywhere": "PASS",
+     "export_replay_class:RLT.KF001C.Controls.ncC01_dq_factor_two": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC02_dq_constant_sign": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC03_dq_sign": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC04_dnu_sign": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC05_dnu_task14_without_four": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC06_root_without_one": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC07_root_half": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC08_envelope_one_minus": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC09_envelope_square": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC10_bound_half": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC11_direction": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC12_no_turning_point": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC13_nu_threshold_one": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC14_unique_root_without_sign": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC15_minimum_without_sign": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC16_nu_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC17_nu_minus_one": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC18_sigma_zero": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC19_lambda_negative": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC20_riccati_wrong_root": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC21_zero_stationary": "agree_pass",
+     "export_replay_class:RLT.KF001C.Controls.ncC22_strict_everywhere": "agree_pass",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC01_dq_factor_two": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC02_dq_constant_sign": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC03_dq_sign": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC04_dnu_sign": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC05_dnu_task14_without_four": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC06_root_without_one": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC07_root_half": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC08_envelope_one_minus": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC09_envelope_square": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC10_bound_half": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC11_direction": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC12_no_turning_point": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC13_nu_threshold_one": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC14_unique_root_without_sign": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC15_minimum_without_sign": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC16_nu_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC17_nu_minus_one": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC18_sigma_zero": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC19_lambda_negative": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC20_riccati_wrong_root": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC21_zero_stationary": "PASS",
+     "outcome:nanoda:RLT.KF001C.Controls.ncC22_strict_everywhere": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC01_dq_factor_two": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC02_dq_constant_sign": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC03_dq_sign": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC04_dnu_sign": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC05_dnu_task14_without_four": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC06_root_without_one": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC07_root_half": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC08_envelope_one_minus": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC09_envelope_square": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC10_bound_half": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC11_direction": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC12_no_turning_point": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC13_nu_threshold_one": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC14_unique_root_without_sign": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC15_minimum_without_sign": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC16_nu_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC17_nu_minus_one": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC18_sigma_zero": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC19_lambda_negative": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC20_riccati_wrong_root": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC21_zero_stationary": "PASS",
+     "outcome:oxilean:RLT.KF001C.Controls.ncC22_strict_everywhere": "PASS"
+    },
+    "native": "COMPARED"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "NOT_ESTABLISHED",
+     "run": "run-0001",
+     "stable_sha256": "fb42f6d152a10130e9a4ecb7f17174a49eeac12ff075b48a44d7eb6fd06470a2"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "SATISFIED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MISMATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 3,
+    "status": "COMPLETED"
+   },
+   "id": "CT-ENVELOPE",
+   "measurements": null,
+   "native": "NOT_ESTABLISHED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001C.V_qStar": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [
+    "requirement:RLT.KF001C.V_qStar:statement_correspondence: FAILED"
+   ],
+   "question": "Is the proof of V(nu, q*) = q* refused as a proof of V(nu, q*) = 1 - q*?",
+   "registered": {
+    "fields": {
+     "outcome:RLT.KF001C.V_qStar": "PASS",
+     "requirement:RLT.KF001C.V_qStar:statement_correspondence": "FAILED"
+    },
+    "native": "NOT_ESTABLISHED"
+   },
+   "required": true,
+   "role": "control",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "NOT_ESTABLISHED",
+     "run": "run-0001",
+     "stable_sha256": "236924cc0c1a9f8283acaa882bdb29b6fcc1b24a2c028ccbfc99f958689ad1d3"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "FAILED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "ACCEPTED",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "MATCH",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": 3,
+    "status": "COMPLETED"
+   },
+   "id": "CT-ADMITTED",
+   "measurements": null,
+   "native": "NOT_ESTABLISHED",
+   "normalized": {
+    "basis": "export_replay",
+    "declarations": {
+     "RLT.KF001C.V_qStar": {
+      "closure": {
+       "outcome": "PASS"
+      },
+      "declaration": {
+       "outcome": "PASS"
+      }
+     }
+    },
+    "spec": {
+     "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+     "spec": "rlt-rv/verification-outcomes",
+     "version": "1.0.0"
+    }
+   },
+   "open": [
+    "requirement:RLT.KF001C.V_qStar:axiom_policy: FAILED"
+   ],
+   "question": "Is an admitted proof of the right statement refused by the axiom policy?",
+   "registered": {
+    "fields": {
+     "requirement:RLT.KF001C.V_qStar:axiom_policy": "FAILED"
+    },
+    "native": "NOT_ESTABLISHED"
+   },
+   "required": true,
+   "role": "control",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-003"
+  },
+  {
+   "attempts": [
+    {
+     "execution": "COMPLETED",
+     "native": "INVENTORY_COMPLETE",
+     "run": "run-0001",
+     "stable_sha256": "26f7e5a7522fbd17bc759dd0419dec4fba58b5e351ce0dc10eeed93c4e05a599"
+    }
+   ],
+   "dimensions": {
+    "artifact_identity": "MATCH",
+    "axiom_policy": "NOT_ASSESSED",
+    "physical_observation": "NOT_ESTABLISHED",
+    "proof_replay": "NOT_RUN",
+    "software_comparison": "NOT_ASSESSED",
+    "source_fidelity": "NOT_ESTABLISHED",
+    "statement": "NOT_ASSESSED",
+    "structural_correspondence": "NOT_ASSESSED"
+   },
+   "executed_by": "developer",
+   "execution": {
+    "detail": null,
+    "exit": null,
+    "status": "COMPLETED"
+   },
+   "id": "EV-INVENTORY",
+   "measurements": null,
+   "native": "INVENTORY_COMPLETE",
+   "normalized": null,
+   "open": [],
+   "question": "Are the thesis, the source register, the registration, the Lean files and the manifest the registered bytes?",
+   "registered": {
+    "fields": {},
+    "native": "INVENTORY_COMPLETE"
+   },
+   "required": true,
+   "role": "claim",
+   "run": "run-0001",
+   "test_obligation": {
+    "reasons": [],
+    "status": "SATISFIED"
+   },
+   "workflow": "RLT-OP-005"
+  }
+ ],
+ "overall": {
+  "contradicted": [],
+  "exit": 0,
+  "meaning": "whether the registered test obligations were met; a control is met by the negative outcome registered for it, so this is not a verdict on any statement",
+  "optional_not_satisfied": [],
+  "required": 7,
+  "satisfied": 7,
+  "status": "OBLIGATIONS_SATISFIED",
+  "unresolved": []
+ },
+ "parent": null,
+ "question": "Do the Lean proofs establish the registered statements on the partial derivatives, the stationary point q*, the envelope V(nu, q*) = q*, monotonicity and boundary behaviour, and the algebraic parts of Proposition 3.5 and Lemma 3.6, as statements about the printed formulas, on the 001B definitions?",
+ "registration_sha256": "b1369dd27b0193e13c110e32b3939cd1b4db4cff77907c848a7bbe5f55e05611",
+ "replay": [
+  "rlt-sdk workspace inspect PACKAGE.zip --expect-manifest cc95804a8950b067264a40460d911f9b536c4b4e9360c2ed7e1434ea5e6a020e",
+  "rlt-sdk workspace replay PACKAGE.zip --out NEW_DIRECTORY --expect-manifest cc95804a8950b067264a40460d911f9b536c4b4e9360c2ed7e1434ea5e6a020e --allow-exec"
+ ],
+ "role": "developer",
+ "title": "Derivatives and optimal envelope of the Normal Form: exact real algebra and analysis",
+ "unresolved": []
+}

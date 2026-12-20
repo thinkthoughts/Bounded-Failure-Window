@@ -1,0 +1,18 @@
+PASS  thesis/Thesis_Draft_full.md sha256 f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1
+PASS  classification/t14/t14_partG.py sha256 e831bb4404c146dc349af8584e59d532ba595cd11fbb5152889060592c301cf7
+PASS  classification/t8_symbolic.py sha256 f98fdef460ac4d4eea3b61799db98e95a76d15026a987cf6aaa02652a32f8724
+PASS  S-1.2-OPT thesis/Thesis_Draft_full.md:27-27  section 1.2, optimal gain bound announced
+PASS  S-3.2-DERIV thesis/Thesis_Draft_full.md:338-344  section 3.2, the two partial derivatives of the surface
+PASS  S-3.4-ROOT thesis/Thesis_Draft_full.md:372-378  section 3.4, stationary condition, q⋆ and 𝒱⋆ = q⋆
+PASS  S-3.4-ENV thesis/Thesis_Draft_full.md:380-380  section 3.4, argument for 𝒱⋆ = q⋆ and the dimensional reading G⋆ = σ⋆²Π
+PASS  S-3.5 thesis/Thesis_Draft_full.md:382-390  Proposition 3.5, Riccati root, G⋆, σ⋆², minimality and bounds
+PASS  S-3.6 thesis/Thesis_Draft_full.md:392-392  Lemma 3.6, single minimum in G
+PASS  S-3.5-PF thesis/Thesis_Draft_full.md:394-394  proof: ∂σ²/∂G, positive zero, limit F, q⋆ = 2(√(1+ν) − 1)/ν
+PASS  S-3.5-VER thesis/Thesis_Draft_full.md:396-396  verification status printed for 3.5 and 3.6
+PASS  S-3.4-CONS thesis/Thesis_Draft_full.md:398-402  the three consequences: unimodal section, q⋆ < 1, 𝒱⋆ from 1 to 0
+PASS  S-3.4-NU thesis/Thesis_Draft_full.md:404-404  constant-q paths rise with ν when q > 2 and fall when q < 2
+PASS  S-4.1-SECTION thesis/Thesis_Draft_full.md:511-515  section 4.1, properties of the section q ↦ 𝒱(ν, q)
+PASS  U-G2 classification/t14/t14_partG.py:28-29  Task 14 Part G, the derivative rows (Task 14 form)
+PASS  U-G4 classification/t14/t14_partG.py:34-38  Task 14 Part G, the q⋆ rows (form 2(√(1+ν) − 1)/ν, positive symbols)
+PASS  U-T8.1 classification/t8_symbolic.py:1-1  Task 8 T8.1, cited by the thesis for Lemma 3.6
+RESULT PASS
