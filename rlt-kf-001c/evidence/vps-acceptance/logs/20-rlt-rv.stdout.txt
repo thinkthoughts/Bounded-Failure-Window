@@ -1,0 +1,20 @@
+$ rlt-rv init WORK/rv --requirements /home/dan/kf001c-acceptance.kYs9BM/src/rlt-kf-001c/rlt/requirements.json --title RLT-KF-001C, derivatives and optimal envelope of the Normal Form -> exit 0
+$ rlt-rv -w WORK/rv import submission WORK/stage/implementer.zip --reviewer kf-001c-implementer -> exit 0
+$ rlt-rv -w WORK/rv import checks WORK/stage/checks.json -> exit 0
+$ rlt-rv -w WORK/rv validate -> exit 0
+$ rlt-rv -w WORK/rv reconcile --allow-exec -> exit 0
+$ rlt-rv -w WORK/rv report -> exit 0
+requirement	mandatory	claim:kf-001c-implementer	integrity	semantic	independent	consolidated	rule
+KC-R01	yes	PASS	PASS	NOT_CHECKED	PASS	VERIFIED_PASS	I3/D3
+KC-R02	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R03	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R04	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R05	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R06	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R07	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R08	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+KC-R09	yes	PASS	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	CLAIMED_PASS	S2/D8
+KC-R10	no	NOT_RUN	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	UNRESOLVED	S2/D12
+KC-R11	no	NOT_RUN	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	UNRESOLVED	S2/D12
+
+RESULT PASS

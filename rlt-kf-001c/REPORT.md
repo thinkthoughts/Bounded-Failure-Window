@@ -4,7 +4,7 @@
 
 **Result.** On the accepted 001B definitions, the two partial derivatives of section 3.2 hold as printed; on ν > 0, q ≥ 0, ∂𝒱/∂q vanishes exactly at q⋆ = 2/(1 + √(1 + ν)); 𝒱(ν, q⋆) = q⋆; q⋆ is the unique minimiser of the section over q ≥ 0, which strictly decreases on [0, q⋆] and strictly increases on [q⋆, ∞); 0 < q⋆ < 1, q⋆ strictly decreasing with limits 1 and 0; and the algebraic parts of Proposition 3.5 and Lemma 3.6 hold. Lean's kernel accepts all 57 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 22 altered statements are refuted. An independent exact check, sharing no code with Lean or upstream, agrees.
 
-**Status.** Candidate. Developer run complete; **stopped at the independent VPS acceptance gate.** No author reading of 001C yet ([questions](AUTHOR_QUESTIONS.md)).
+**Status.** Independent VPS reproduction PASS: 26/26 stages from clean commit `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`. Operator: Dan Hawkley. [Sealed VPS acceptance evidence](evidence/vps-acceptance/). No author reading of 001C yet ([questions](AUTHOR_QUESTIONS.md)).
 
 **Boundary.** Proposition 3.1, the covariance reading of the Riccati equation and Kalman–Bucy optimality over all estimators are premises. The proofs mention no stochastic process. E-ORTH and E-POS are registered as reported from an external audit that was not available and was not reviewed. No physical claim follows.
 

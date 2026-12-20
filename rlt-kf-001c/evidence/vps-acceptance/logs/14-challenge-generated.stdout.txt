@@ -1,0 +1,1 @@
+wrote ChallengeC.lean with 57 statements
