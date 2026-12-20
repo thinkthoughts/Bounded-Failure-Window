@@ -1,0 +1,178 @@
+{
+ "format": "rlt-kf-001c/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, CC BY 4.0",
+ "repository": "https://github.com/thinkthoughts/Bounded-Failure-Window",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "fe9c1f04d77353424c83ce28f28cf061ddfd6a3f",
+ "inherits": "rlt-kf-001/sources/sources.json (S-3.1 to S-3.3, S-5.1), unchanged",
+ "files": [
+  {
+   "path": "thesis/Thesis_Draft_full.md",
+   "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+  },
+  {
+   "path": "classification/t14/t14_partG.py",
+   "sha256": "e831bb4404c146dc349af8584e59d532ba595cd11fbb5152889060592c301cf7"
+  },
+  {
+   "path": "classification/t8_symbolic.py",
+   "sha256": "f98fdef460ac4d4eea3b61799db98e95a76d15026a987cf6aaa02652a32f8724"
+  }
+ ],
+ "passages": [
+  {
+   "id": "S-1.2-OPT",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    27,
+    27
+   ],
+   "what": "section 1.2, optimal gain bound announced",
+   "contains": "The optimal gain never exceeds FΠ",
+   "sha256": "a1057f3916f2bf3f269cc16bdca0f3310e648c9dc90816bb87fb7d744cbf80da"
+  },
+  {
+   "id": "S-3.2-DERIV",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    338,
+    344
+   ],
+   "what": "section 3.2, the two partial derivatives of the surface",
+   "contains": "Two partial derivatives are used throughout",
+   "sha256": "492ca49dc2482c01f728f25436645f85f38a489bf47cc5e99a9119133fd86a74"
+  },
+  {
+   "id": "S-3.4-ROOT",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    372,
+    378
+   ],
+   "what": "section 3.4, stationary condition, q⋆ and 𝒱⋆ = q⋆",
+   "contains": "which has one positive root",
+   "sha256": "ddc7d341b2b3c892411f476c1f3217b48be3a0a6f45b9df07e68732b5ba6aa38"
+  },
+  {
+   "id": "S-3.4-ENV",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    380,
+    380
+   ],
+   "what": "section 3.4, argument for 𝒱⋆ = q⋆ and the dimensional reading G⋆ = σ⋆²Π",
+   "contains": "νq⋆²/4 = 1 − q⋆",
+   "sha256": "6539e156cad0d7a8d05583f3bdae19407b783e94ca7b117e8b9c84afd1d38c91"
+  },
+  {
+   "id": "S-3.5",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    382,
+    390
+   ],
+   "what": "Proposition 3.5, Riccati root, G⋆, σ⋆², minimality and bounds",
+   "contains": "Proposition 3.5 (optimal gain)",
+   "sha256": "10c659fa6d41179ad4cb03f1a5e2319b9ed680fac17b42a91a049d8814131799"
+  },
+  {
+   "id": "S-3.6",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    392,
+    392
+   ],
+   "what": "Lemma 3.6, single minimum in G",
+   "contains": "Lemma 3.6 (single minimum in the gain)",
+   "sha256": "c53ac5e7d61049929abb962cca0d3eceafc64a5ca43b215f54875654b76834c5"
+  },
+  {
+   "id": "S-3.5-PF",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    394,
+    394
+   ],
+   "what": "proof: ∂σ²/∂G, positive zero, limit F, q⋆ = 2(√(1+ν) − 1)/ν",
+   "contains": "Proof of Proposition 3.5 and Lemma 3.6",
+   "sha256": "9e6a82dbc1924b56f96f25e6400e213f4c088a4815491bceb24222106c373496"
+  },
+  {
+   "id": "S-3.5-VER",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    396,
+    396
+   ],
+   "what": "verification status printed for 3.5 and 3.6",
+   "contains": "Verification status: Proposition 3.5",
+   "sha256": "150ab1f3c2c08652609a59dc56d1d4de0341b6e9966714b79ae4ec1f4c4b3c69"
+  },
+  {
+   "id": "S-3.4-CONS",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    398,
+    402
+   ],
+   "what": "the three consequences: unimodal section, q⋆ < 1, 𝒱⋆ from 1 to 0",
+   "contains": "Three consequences follow at once",
+   "sha256": "31ad6d475a62c31e6fab0d99c298ef93f7acdc62f68a55d30ce0cbdd9a712ddc"
+  },
+  {
+   "id": "S-3.4-NU",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    404,
+    404
+   ],
+   "what": "constant-q paths rise with ν when q > 2 and fall when q < 2",
+   "contains": "From ∂𝒱/∂ν",
+   "sha256": "0036aa37a1a818196ae23e662ab0934d20de999bf8c9d80d5615b1eaeb319945"
+  },
+  {
+   "id": "S-4.1-SECTION",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    511,
+    515
+   ],
+   "what": "section 4.1, properties of the section q ↦ 𝒱(ν, q)",
+   "contains": "By Lemma 3.6 the section",
+   "sha256": "4b4c7b69ed7334d2e359d18cd97d16cd8fc19f5edffb53438a3165a7dd5baeb2"
+  },
+  {
+   "id": "U-G2",
+   "file": "classification/t14/t14_partG.py",
+   "lines": [
+    28,
+    29
+   ],
+   "what": "Task 14 Part G, the derivative rows (Task 14 form)",
+   "contains": "G2 dV/dq",
+   "sha256": "ddf7a4e5ac3cf0db51113ee7e07a9b88eacf35eb266919fdcc40a0f22e77ffd1"
+  },
+  {
+   "id": "U-G4",
+   "file": "classification/t14/t14_partG.py",
+   "lines": [
+    34,
+    38
+   ],
+   "what": "Task 14 Part G, the q⋆ rows (form 2(√(1+ν) − 1)/ν, positive symbols)",
+   "contains": "G4 V(q*) = q*",
+   "sha256": "71c75f9738fdb64093321a784690da7e709554ddf9f9c9883e8a599ff3117f82"
+  },
+  {
+   "id": "U-T8.1",
+   "file": "classification/t8_symbolic.py",
+   "lines": [
+    1,
+    1
+   ],
+   "what": "Task 8 T8.1, cited by the thesis for Lemma 3.6",
+   "contains": "T8.1: analytic checks",
+   "sha256": "0463efbe132cb40a6a80d1bd4504b08d0bae211e46d27a6144502f01227b0f17"
+  }
+ ]
+}
