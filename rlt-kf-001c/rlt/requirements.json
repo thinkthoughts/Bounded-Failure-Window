@@ -1,0 +1,14 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KC-R01", "title": "The registered source is the thesis text at 99ff3d16, byte for byte", "mandatory": true,
+   "verification": "integrity", "artifacts": ["requirements/assets/Thesis_Draft_full.md"]},
+  {"id": "KC-R02", "title": "Derivatives, root, envelope and Proposition 3.5 algebra hold under an independent exact check", "mandatory": true},
+  {"id": "KC-R03", "title": "The two partial derivatives of section 3.2, thesis and Task 14 forms", "mandatory": true},
+  {"id": "KC-R04", "title": "The stationary point: one admissible zero of dV/dq, at q*, with its printed forms and sign", "mandatory": true},
+  {"id": "KC-R05", "title": "The envelope identity V(nu, q*) = q* and the unique admissible minimum", "mandatory": true},
+  {"id": "KC-R06", "title": "Monotonicity in q on both sides of q*, and in nu at constant q", "mandatory": true},
+  {"id": "KC-R07", "title": "Envelope bounds and boundary behaviour: 0 < q* < 1, limits, slope at q = 0, growth", "mandatory": true},
+  {"id": "KC-R08", "title": "Proposition 3.5 and Lemma 3.6 as algebra about the printed formulas, over constant gains", "mandatory": true},
+  {"id": "KC-R09", "title": "ChallengeC.lean states what the registered passages state (a reading)", "mandatory": true},
+  {"id": "KC-R10", "title": "Proposition 3.1 and the Kalman-Bucy optimality of Proposition 3.5 as statements about the stochastic relay", "mandatory": false},
+  {"id": "KC-R11", "title": "External-audit scope items E-ORTH and E-POS, reviewed against the audit itself", "mandatory": false}]}

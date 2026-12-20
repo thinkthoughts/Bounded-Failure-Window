@@ -1,0 +1,42 @@
+/-
+RLT-KF-001C axiom audit. `#kf_audit_c` visits every constant declared in a module `RltKf001C.*` or in the
+file that runs it. It refuses any declared axiom and any dependence on an axiom outside the three standard
+ones (`sorryAx` included), and prints one line per stated theorem. Dependencies are followed through the
+imported 001B definitions and Mathlib, so they are audited too. An error makes the build fail.
+-/
+import RltKf001C.Envelope
+import RltKf001C.NegativeControls
+
+open Lean Elab Command
+
+/-- The axioms of Lean's standard classical logic. Nothing else is admissible. -/
+def RLT.auditPermittedC : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+
+elab "#kf_audit_c" : command => do
+  let env ← getEnv
+  let ours (n : Name) : Bool := match env.getModuleIdxFor? n with
+    | none => true
+    | some i => (`RltKf001C).isPrefixOf env.header.moduleNames[i.toNat]!
+  let names := env.constants.fold (init := #[]) fun acc n _ => if ours n then acc.push n else acc
+  let mut theorems := 0
+  let mut bad := 0
+  for n in names.qsort (fun a b => a.toString < b.toString) do
+    let some c := env.find? n | continue
+    if c matches .axiomInfo _ then
+      bad := bad + 1
+      logError m!"AUDIT FAIL: {n} is a declared axiom"
+    let axs := (← collectAxioms n).qsort (fun a b => a.toString < b.toString)
+    for a in axs do
+      unless RLT.auditPermittedC.contains a do
+        bad := bad + 1
+        logError m!"AUDIT FAIL: {n} depends on {a}"
+    if c matches .thmInfo _ then
+      unless n.isInternal || isReservedName env n do
+        theorems := theorems + 1
+        IO.println s!"THEOREM {n} AXIOMS {axs.toList}"
+  if theorems == 0 then
+    logError "AUDIT FAIL: no theorem found"
+  else if bad == 0 then
+    IO.println s!"AUDIT PASS: {names.size} constants, {theorems} theorems, permitted axioms only"
+
+#kf_audit_c

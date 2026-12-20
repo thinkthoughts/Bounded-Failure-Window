@@ -1,0 +1,25 @@
+name = "rltkf001c"
+version = "0.1.0"
+defaultTargets = ["RltKf001C"]
+allowNonModules = true
+
+# The same Mathlib commit as the accepted 001A/B package.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+# The accepted 001A/B definitions, reused by path and never copied.
+[[require]]
+name = "rltkf001"
+path = "../../rlt-kf-001/lean"
+
+[[lean_lib]]
+name = "RltKf001C"
+
+# Statements only, admitted on purpose. Not a default target, never imported by RltKf001C.
+[[lean_lib]]
+name = "ChallengeC"
+
+[[lean_lib]]
+name = "ChallengeCWrong"

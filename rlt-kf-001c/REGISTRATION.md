@@ -138,4 +138,4 @@ Lean kernel and axiom audit; `leanchecker`; independent exact arithmetic (standa
 
 ## Changes after registration
 
-(none yet)
+1. **KF-CK7x added (derived).** `sigStar_le_variance_of_den_pos`: σ⋆² ≤ σ²(G) for every gain with λ + G > 0, negative gains included. Reason: S-3.5 says "for every gain", and the 001A/B author reading left open whether that means G ≥ 0 or every stationary gain; the extension follows from 001B's `floor_lt_variance_iff_of_den_pos` and settles both readings. No registered target or control was changed or removed.
