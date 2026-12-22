@@ -5,8 +5,8 @@ Needs: git, uv (or PYTHON_T14 = an interpreter with rlt-kf-001/symbolic/requirem
 --core leaves out the RLT steps. Without it they need RLT_SDK_PYTHON (the interpreter of an installed rlt-sdk
 0.1.0.dev3), RLT_SDK_OXILEAN_VERIFY and RLT_SDK_NANODA_PERDECL.
 
-Step outcomes: PASS, FAIL, TIMEOUT, NOT_RUN. Overall: FAIL if a step failed; INCONCLUSIVE if one timed out or did
-not run; else PASS. With --core the overall line names the smaller scope. Exit status 0, 1 or 3.
+Step outcomes: PASS, FAIL, TIMEOUT, KILLED (ended by a signal, e.g. out of memory: no verdict), NOT_RUN. Overall: FAIL if a step failed; INCONCLUSIVE if one timed out, was
+killed or did not run; else PASS. With --core the overall line names the smaller scope. Exit status 0, 1 or 3.
 """
 import hashlib
 import json
@@ -53,6 +53,8 @@ def step(name, argv, cwd=ROOT, timeout=3600, expect=None, env=None, skip=None):
             text = (cp.stdout + cp.stderr).decode("utf-8", "replace")
             missing = [e for e in expect or [] if not re.search(e, text, re.M)]
             row.update(outcome="PASS" if cp.returncode == 0 and not missing else "FAIL", exit=cp.returncode)
+            if cp.returncode < 0 or cp.returncode == 137:      # ended by a signal, e.g. out of memory: no verdict
+                row["outcome"] = "KILLED"
             if missing:
                 row["expected_text_missing"] = missing
             (LOGS / f"{name}.stdout.txt").write_bytes(cp.stdout)
@@ -111,7 +113,9 @@ step("10-print-axioms", ["lake", "env", "lean", "../controls/PrintAxioms.lean"],
 step("11-failing-scripts", [PY, "-I", KT / "scripts/run_controls.py"], cwd=LEAN, expect=[r"^RESULT PASS$"])
 prefix = subprocess.run(["lake", "env", "lean", "--print-prefix"], cwd=LEAN, capture_output=True, text=True).stdout.strip() \
     if shutil.which("lake") else ""
-step("12-leanchecker", ["lake", "env", f"{prefix}/bin/leanchecker", "RltKf002.MatchedVariance", "RltKf002.NegativeControls"], cwd=LEAN)
+# One module at a time: together they need about 3.7 GiB, singly 2.9 GiB.
+step("12a-leanchecker-proofs", ["lake", "env", f"{prefix}/bin/leanchecker", "RltKf002.MatchedVariance"], cwd=LEAN)
+step("12b-leanchecker-controls", ["lake", "env", f"{prefix}/bin/leanchecker", "RltKf002.NegativeControls"], cwd=LEAN)
 step("13-challenge-build", ["lake", "build", "ChallengeT", "ChallengeTWrong"], cwd=LEAN,
      expect=[r"declaration uses `sorry`", r"^Build completed successfully"])
 step("14a-challenge-generated", [PY, "-I", KT / "scripts/make_challenge.py"], expect=[rf"wrote ChallengeT\.lean with {len(TARGETS)} statements"])
