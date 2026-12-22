@@ -1,0 +1,13 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "K2-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "K2-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/matched_variance_independent.py"]},
+  {"requirement": "K2-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R08", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/MatchedVariance.lean"]},
+  {"requirement": "K2-R09", "status": "PASS", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "K2-R10", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "K2-R11", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]}]}

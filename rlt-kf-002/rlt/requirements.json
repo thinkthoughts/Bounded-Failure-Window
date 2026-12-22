@@ -1,0 +1,13 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "K2-R01", "title": "The registered source is the thesis text at 99ff3d16, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Thesis_Draft_full.md"]},
+  {"id": "K2-R02", "title": "Proposition 6.10 and Counterexample 6.11 hold under an independent exact and high-precision check", "mandatory": true},
+  {"id": "K2-R03", "title": "The variance equation: algebra from the printed Riccati equation, existence, uniqueness, positivity and closed form of the root, A = 0 included", "mandatory": true},
+  {"id": "K2-R04", "title": "P strictly decreasing in A, strictly unimodal in tau, unique maximum at 1/lambda with the printed value", "mandatory": true},
+  {"id": "K2-R05", "title": "The reciprocal transformation and the symmetry in log tau", "mandatory": true},
+  {"id": "K2-R06", "title": "Both printed asymptotic relations as ratio limits, and the ordinary limits separately", "mandatory": true},
+  {"id": "K2-R07", "title": "The failure window: boundaries, order, positivity, product; empty failure sets at and above the maximum", "mandatory": true},
+  {"id": "K2-R08", "title": "Counterexample 6.11 in its algebraic scope", "mandatory": true},
+  {"id": "K2-R09", "title": "ChallengeT.lean states what the registered passages state (a reading)", "mandatory": true},
+  {"id": "K2-R10", "title": "The stochastic Riccati derivation and optimality over all estimators", "mandatory": false},
+  {"id": "K2-R11", "title": "Physical validity of the noise model and of the predicted window", "mandatory": false}]}

@@ -145,4 +145,7 @@ RLT-RV expectations fixed now: source, independent check and formal rows VERIFIE
 
 ## Changes after registration
 
-None.
+No target, hypothesis or control was added, removed or altered.
+
+1. **Export opening (section 7, item 4).** The compared exports list the eleven definitions and the 64 library constants of the registered statements before the statements (`OPENING` in `scripts/targets.py`). Reason: with the statements alone, 36 of 46 statement digests differed between proof and challenge exports although the terms were the same up to binder names; see REPORT.md, "Found along the way". The change concerns the order of records in the files, made before any SDK workspace or RLT-RV run.
+2. **Independent check, premise part (section 7, item 2).** Added to the Wiener value: the exact Gaussian conditional variance of the state given finitely many samples of the observation. Supporting evidence for the premise only.
