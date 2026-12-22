@@ -1,0 +1,233 @@
+{
+ "format": "rlt-kf-002/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, CC BY 4.0",
+ "repository": "https://github.com/thinkthoughts/Bounded-Failure-Window",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "4fb4059d841d407cb30bd7236c014f88cf1580a2",
+ "files": [
+  {
+   "path": "thesis/Thesis_Draft_full.md",
+   "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+  },
+  {
+   "path": "classification/t10/t10_symbolic.py",
+   "sha256": "439653457b5d6f95783c2c12552a4b089f90fc64d320017ce58cb88da0545d24"
+  },
+  {
+   "path": "classification/t10/t10_tau.py",
+   "sha256": "33d1d82d33ae82c35d89e796ab8742698a3be056876ae0268012945d681b683a"
+  },
+  {
+   "path": "classification/t10/t10_tau_diag.py",
+   "sha256": "a395afe54e2f0c18c40b6ad1fe9e8e6e6cadf93977e8f7762051910ad6257d47"
+  },
+  {
+   "path": "classification/PREREG_t10.md",
+   "sha256": "01817ffa1951bf3a2c755f84c8fe180f7a9ce2eb65b301004c10061fe8cfdb9f"
+  },
+  {
+   "path": "classification/t13/t13_audit_classes.py",
+   "sha256": "d316d8f0094c4d68901e62a13346170d6fb9f41d7e38d59799f3be09554c5d8c"
+  }
+ ],
+ "passages": [
+  {
+   "id": "S-2.1-CONV",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    122,
+    130
+   ],
+   "what": "section 2.1, C1 to C5: open sweep domain, strict failure set, classes",
+   "contains": "the failure set is open",
+   "sha256": "7066087c9fcd8cbf46b1d5b79f3ed187b9829a06cbce437fe02ab25309311566"
+  },
+  {
+   "id": "S-1.5-ROW",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    71,
+    71
+   ],
+   "what": "section 1.5, results table row for matched-variance τ",
+   "contains": "Correlation time τ, matched variance",
+   "sha256": "08947658c8141583daac5d0cbf953c110d8d910dd9c6a8d08b1d4c4c425bc346"
+  },
+  {
+   "id": "S-6.4-RIC",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    855,
+    870
+   ],
+   "what": "Proposition 6.4 with proof: measurement differencing and the correlated-noise Riccati equation",
+   "contains": "Proposition 6.4 (optimal stationary error)",
+   "sha256": "7e3c3ff86525c8efc5c821eb7f27c73e332e6e9b09fe46bac431ce8d8fddc9cb"
+  },
+  {
+   "id": "S-6.2-NOISE",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    919,
+    925
+   ],
+   "what": "section 6.2, the matched-variance noise model",
+   "contains": "Fix the noise variance v",
+   "sha256": "a0fc845afd470ef64abb3a26b9b87682116cbade5654a5120a182eafda081590"
+  },
+  {
+   "id": "S-6.10-ROOT",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    927,
+    935
+   ],
+   "what": "Proposition 6.10, variance equation, coefficients and closed form",
+   "contains": "Proposition 6.10 (optimal filter at matched variance)",
+   "sha256": "64dbcca41f31eae00a2a8f5fd092564a81e67c23610e0de1325d35acc43bf789"
+  },
+  {
+   "id": "S-6.10-1",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    937,
+    937
+   ],
+   "what": "item 1: monotone in A, unimodal in τ, position and value of the maximum",
+   "contains": "P is strictly decreasing in A",
+   "sha256": "f8b581d93947b718fd0bf345a497f703ee8c1009ab205b267921670f5ba1cc45"
+  },
+  {
+   "id": "S-6.10-2",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    938,
+    938
+   ],
+   "what": "item 2: reciprocal symmetry",
+   "contains": "symmetric in log τ",
+   "sha256": "ee20ca387b080d5bb0073a384b6c595c4029a17f2a7f7bcc7aefc340abe8f171"
+  },
+  {
+   "id": "S-6.10-3",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    939,
+    939
+   ],
+   "what": "item 3: the two asymptotic relations",
+   "contains": "as τ → ∞",
+   "sha256": "f29ae4b2d1935808dac9529d63399aa47a53e91a358e36786753fa1a89c20efd"
+  },
+  {
+   "id": "S-6.10-4",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    940,
+    948
+   ],
+   "what": "item 4: window, Empty, boundaries, product",
+   "contains": "the failure set is the window",
+   "sha256": "d25c97ffa0cfcc0b956332ba47b4c1836679e02d34b8e77bb43ac0731407f1d2"
+  },
+  {
+   "id": "S-6.10-PF",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    950,
+    950
+   ],
+   "what": "proof of Proposition 6.10",
+   "contains": "multiplying by −τR\\_v gives the quadratic",
+   "sha256": "05083e283936840494025f5f8d7431dafabb16f47b7948ffca498064ae481505"
+  },
+  {
+   "id": "S-6.11",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    954,
+    954
+   ],
+   "what": "Counterexample 6.11",
+   "contains": "Counterexample 6.11 (the optimal filter can window)",
+   "sha256": "40af0da026c141bb7994cb4bd5be4f55b7898c51183e4d34fe053c4cca70147d"
+  },
+  {
+   "id": "S-6.10-VER",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    976,
+    977
+   ],
+   "what": "verification status printed for 6.10 to 6.12",
+   "contains": "Proposition 6.10: three routes agree",
+   "sha256": "6b4c702b71ec883276876dfadf35e3f5a545a17cd3af37d71d2bf67477907b93"
+  },
+  {
+   "id": "S-A-REG",
+   "file": "thesis/Thesis_Draft_full.md",
+   "lines": [
+    1561,
+    1562
+   ],
+   "what": "Appendix A register rows 6.10 and 6.11",
+   "contains": "matched-variance-optimal",
+   "sha256": "82c30081b90c1cd306e72e20cab2f52a3f24b28821fb0e22ad7512ad6f8a4747"
+  },
+  {
+   "id": "U-T10.1h",
+   "file": "classification/t10/t10_symbolic.py",
+   "lines": [
+    102,
+    122
+   ],
+   "what": "Task 10 T10.1, block (h): symbolic rows for matched variance",
+   "contains": "(h) matched variance",
+   "sha256": "85be051c6f215f3c81c65fa5316ee6948647c5b90e73b10ce10cc08e94b81336"
+  },
+  {
+   "id": "U-T10.6-P",
+   "file": "classification/t10/t10_tau.py",
+   "lines": [
+    13,
+    24
+   ],
+   "what": "Task 10 T10.6, the closed form as upstream evaluates it",
+   "contains": "def P_rat(tau, lam, Sig, v)",
+   "sha256": "38c3bcc7fa1796af4b0d18df89cad7798cfd64b5de2685d58899917794c3ffc7"
+  },
+  {
+   "id": "U-T10.6-DIAG",
+   "file": "classification/t10/t10_tau_diag.py",
+   "lines": [
+    1,
+    3
+   ],
+   "what": "Task 10 T10.6 diagnosis of the failed zero-limit criterion",
+   "contains": "zero-limit criterion",
+   "sha256": "4c6ae7cfb1bfe6f4311b53fbda25df3a16ce759b9ad640e5640d8672275f007f"
+  },
+  {
+   "id": "U-P10-T10.6",
+   "file": "classification/PREREG_t10.md",
+   "lines": [
+    154,
+    182
+   ],
+   "what": "Task 10 pre-registration of T10.6",
+   "contains": "T10.6",
+   "sha256": "01bbcab2b77911af8722a65f6ed864e757dbc611260f603d0149837a6d3e1652"
+  },
+  {
+   "id": "U-T13-ROW16",
+   "file": "classification/t13/t13_audit_classes.py",
+   "lines": [
+    42,
+    43
+   ],
+   "what": "Task 13 C2, stated class set of row 16 (matched-variance optimal: window, Empty)",
+   "contains": "tau var optimal",
+   "sha256": "c3b920fd11e4d15cb2697ecc8ef171b98c23f721005bf92abd799d4f69f8479e"
+  }
+ ]
+}
