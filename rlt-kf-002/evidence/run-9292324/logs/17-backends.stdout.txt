@@ -1,0 +1,8 @@
+PASS  rlt-sdk 0.1.0.dev3: 0.1.0.dev3
+PASS  rlt-rv 0.4.0: 0.4.0
+PASS  oxilean-verify 0.1.7, NDJSON format 3.1.0: oxilean-verify 0.1.7
+PASS  nanoda is not the patched candidate: variant pinned
+NOTE  rlt-rv source commit e3d413b0bd4d4abbc72105933d422541c6f5386c
+NOTE  oxilean executable 3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f, provenance file recorded
+NOTE  nanoda executable 693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef, provenance file recorded
+RESULT PASS

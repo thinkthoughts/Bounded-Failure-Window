@@ -6,6 +6,16 @@ Registration, made before the proofs: [`REGISTRATION.md`](REGISTRATION.md). Stat
 
 That the printed Riccati equation governs the steady-state error covariance, and that its positive root is optimal over all estimators, are premises. No physical claim is made.
 
+## Independent VPS acceptance
+
+One command. It needs git, uv, elan and the accepted 001C backends, about 15 GB of free disk and 4 GB of free memory; allow roughly an hour (the developer run took 38 minutes, and the 001C workspace step took twice as long on the VPS as on the development machine). The backend paths default to those of the 001C acceptance; export the variables first if they moved. It runs in a subshell, so a failure leaves the terminal open.
+
+```sh
+( set -euo pipefail; export RLT_SDK_PYTHON="${RLT_SDK_PYTHON:-$HOME/.local/share/rlt-sdk-dev3/venv/bin/python}" RLT_SDK_OXILEAN_VERIFY="${RLT_SDK_OXILEAN_VERIFY:-$HOME/.local/share/rlt-backends/oxilean/oxilean-verify}" RLT_SDK_NANODA_PERDECL="${RLT_SDK_NANODA_PERDECL:-$HOME/rlt-sdk-003-acceptance.Oedt2K/nanoda-pinned/rlt-oxi-nanoda-perdecl}"; for f in "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL"; do test -x "$f" || { echo "missing backend: $f"; exit 2; }; done; W=$(mktemp -d "$HOME/kf002-acceptance.XXXXXX"); cd "$W"; git clone -q --branch rlt-kf-002 https://github.com/thinkthoughts/Bounded-Failure-Window src; git -C src -c advice.detachedHead=false checkout -q --detach 9292324dcc1c9cbdf42241bf0fadca625a6b3a94; git -C src rev-parse HEAD > source-commit.txt; date -u > timestamp-utc.txt; uname -a > environment.txt; sha256sum "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL" > backend-sha256.txt; rc=0; python3 src/rlt-kf-002/scripts/reproduce.py "$W/run" 2>&1 | tee run.log || rc=$?; find source-commit.txt timestamp-utc.txt environment.txt backend-sha256.txt run.log run/summary.json run/backends.json run/engines.json run/logs run/rlt/replay.json run/rlt/ws/reports run/rlt/ws/freeze run/rv/rv/reports -type f 2>/dev/null | sort | xargs sha256sum > SHA256SUMS || true; echo "exit $rc; source $(cat source-commit.txt); evidence in $W"; exit $rc )
+```
+
+Accept when the last `REPRODUCTION` line reads `REPRODUCTION PASS (scope full, commit 9292324dcc1c, 0 local changes)` with 32 steps PASS, and the closing line begins `exit 0`. `REPRODUCTION INCONCLUSIVE` means that a step timed out, was killed or did not run: no verdict. The files named in `SHA256SUMS` are the evidence to seal. Commits after `9292324` on this branch add only this section, `REPORT.md` and `evidence/`.
+
 ## Reproduce without the RLT steps
 
 ```sh

@@ -1,0 +1,3 @@
+row 15 tau var relay          PASS classes {'upper ray': 34840, 'All': 32570, 'Empty': 32590} missing [] out [] flagged 0 persisting 0 limit_fail 0 tp {'none': 1000} 20s
+row 16 tau var optimal        PASS classes {'Empty': 54805, 'window': 45195} missing [] out [] flagged 0 persisting 0 limit_fail 0 tp {'max': 1000} 46s
+C2: PASS (2/2 rows), 200,000 classifications

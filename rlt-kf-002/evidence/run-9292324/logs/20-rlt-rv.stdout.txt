@@ -1,0 +1,20 @@
+$ rlt-rv init WORK/rv --requirements /home/claude/kf/clean/src/rlt-kf-002/rlt/requirements.json --title RLT-KF-002, correlation time at matched variance -> exit 0
+$ rlt-rv -w WORK/rv import submission WORK/stage/implementer.zip --reviewer kf-002-implementer -> exit 0
+$ rlt-rv -w WORK/rv import checks WORK/stage/checks.json -> exit 0
+$ rlt-rv -w WORK/rv validate -> exit 0
+$ rlt-rv -w WORK/rv reconcile --allow-exec -> exit 0
+$ rlt-rv -w WORK/rv report -> exit 0
+requirement	mandatory	claim:kf-002-implementer	integrity	semantic	independent	consolidated	rule
+K2-R01	yes	PASS	PASS	NOT_CHECKED	PASS	VERIFIED_PASS	I3/D3
+K2-R02	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R03	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R04	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R05	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R06	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R07	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R08	yes	PASS	NOT_CHECKED	PASS	PASS	VERIFIED_PASS	S5/D3
+K2-R09	yes	PASS	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	CLAIMED_PASS	S2/D8
+K2-R10	no	NOT_RUN	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	UNRESOLVED	S2/D12
+K2-R11	no	NOT_RUN	NOT_CHECKED	NOT_CHECKED	NOT_CHECKED	UNRESOLVED	S2/D12
+
+RESULT PASS

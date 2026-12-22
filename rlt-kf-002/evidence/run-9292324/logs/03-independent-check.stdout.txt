@@ -1,0 +1,52 @@
+PASS  KT-Q1 Riccati right-hand side times -tau R_v is the quadratic  [0 failures, 4000 random rational sets]
+PASS  KT-R1 closed form is a positive root  [0 failures, 4000 random rational sets]
+PASS  KT-R2 coefficient signs that force one positive root  [0 failures, 4000 random rational sets]
+PASS  KT-R3 A = 0: P = C/B, only at tau = 1/lam; A > 0: textbook form  [0 failures, 4000 random rational sets]
+PASS  KT-M1 larger A gives a smaller P  [0 failures, 4000 random rational sets]
+PASS  KT-U1 A falls to 1/lam, then rises  [0 failures, 4000 random rational sets]
+PASS  KT-U2 P rises to 1/lam, then falls  [0 failures, 4000 random rational sets]
+PASS  KT-U3 P <= P_max, equality only at 1/lam  [0 failures, 4000 random rational sets]
+PASS  KT-P1 P(1/lam) = P_max  [0 failures, 4000 random rational sets]
+PASS  KT-P2 P_max = Fv/(F+v) < min(F, v)  [0 failures, 4000 random rational sets]
+PASS  KT-S1 A(1/(lam^2 tau)) = A(tau)  [0 failures, 4000 random rational sets]
+PASS  KT-S3 equal P only at equal or reciprocal tau  [0 failures, 4000 random rational sets]
+PASS  KT-W1 A_R > 0 iff R^2 < P_max  [0 failures, 4000 random rational sets]
+PASS  KT-W2 0 < tau- < 1/lam < tau+  [0 failures, 4000 random rational sets]
+PASS  KT-W3 tau- tau+ = 1/lam^2  [0 failures, 4000 random rational sets]
+PASS  KT-W4 tau-+ solve the tau-quadratic and give P = R^2  [0 failures, 4000 random rational sets]
+PASS  KT-W5 P(tau) > R^2 iff tau in (tau-, tau+)  [0 failures, 4000 random rational sets]
+PASS  KT-E1 no failure at R^2 >= P_max  [0 failures, 4000 random rational sets]
+PASS  KT-X4 P < F = Sig/lam  [0 failures, 4000 random rational sets]
+PASS  KT-W5 coverage  [10100 membership decisions]
+PASS  KT-X2 lam = Sig = v = 1, R^2 = 4/9: window (1/4, 4)
+PASS  KT-A1 P/(2 sqrt(Sig v tau)) -> 1, at lam tau = 1e-40  [max |ratio - 1| 3.27e-18]
+PASS  KT-A1 P/((2/lam) sqrt(Sig v/tau)) -> 1, at lam tau = 1e40  [max |ratio - 1| 3.27e-18]
+PASS  KT-A3 ordinary limits: P itself -> 0 at both ends  [max P 1.43e-17]
+PASS        rate: 1 - ratio ~ (Sig + lam v)/sqrt(lam Sig v) * sqrt(lam tau)  [numerical, not a registered target]
+PASS        T10.6 criterion: P/P_max at lam tau = 1e-12, lam = Sig = v = 1  [3.999992000012e-6: above 1e-6, and just below 4e-6]
+PASS  NC-T01 B = 2(Sig + lam v)  (refuted as registered)
+PASS  NC-T02 C = 2 Sig v  (refuted as registered)
+PASS  NC-T03 discriminant B^2 + AC  (refuted as registered)
+PASS  NC-T04 conjugate root solves the equation but is negative  (refuted as registered)
+PASS  NC-T06 -4 is a second real root  (refuted as registered)
+PASS  NC-T07 A = -1: roots 1 and 2  (refuted as registered)
+PASS  NC-T09 lam = -1: P_max = 2 would need A = 0, but A >= 4  (refuted as registered)
+PASS  NC-T11 A = (1 - lam tau)/tau  (refuted as registered)
+PASS  NC-T12 A = (1 - lam tau)^2  (refuted as registered)
+PASS  NC-T13 partner 1/(lam tau)  (refuted as registered)
+PASS  NC-T14 linear symmetry  (refuted as registered)
+PASS  NC-T16 maximum at 1/lam^2  (refuted as registered)
+PASS  NC-T17 P_max = Sig v/(Sig + v)  (refuted as registered)
+PASS  NC-T18 P ~ sqrt(Sig v tau): ratio 2  (refuted as registered)
+PASS  NC-T20 factor 1/lam dropped: ratio 1/lam  (refuted as registered)
+PASS  NC-T21 A_R with R^2 for R^4  (refuted as registered)
+PASS  NC-T22 radicand A_R(2 lam + A_R)  (refuted as registered)
+PASS  NC-T23 product 1/lam  (refuted as registered)
+PASS  NC-T24 endpoint is not a failure  (refuted as registered)
+PASS  NC-T25 weak convention at P_max  (refuted as registered)
+PASS  NC-T26 R^2 = 3/4 < F = 1, no failure at the maximum  (refuted as registered)
+PASS  PREMISE (supporting): causal Wiener error equals the root  [2000 sets, max rel. difference 5.4e-114]
+PASS  PREMISE (supporting): conditional variance given samples of y, lam = Sig = v = 1, tau = 4.0  [excess over the root at 100, 200, 400 samples: 1.48e-04, 3.70e-05, 9.26e-06]
+PASS  PREMISE (supporting): conditional variance given samples of y, lam = Sig = v = 1, tau = 0.25  [excess over the root at 100, 200, 400 samples: 2.29e-03, 5.88e-04, 1.48e-04]
+PASS  PREMISE (supporting): conditional variance given samples of y, lam = Sig = v = 1, tau = 1.0  [excess over the root at 100, 200, 400 samples: 1.11e-16, 1.11e-16, 1.11e-16]
+RESULT PASS

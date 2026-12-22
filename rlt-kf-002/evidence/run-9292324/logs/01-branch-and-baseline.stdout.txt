@@ -1,0 +1,5 @@
+PASS  against 99ff3d16c88d: 339 files added or changed, 0 outside ('RLT-KF-001.md', 'rlt-kf-001/', 'rlt-kf-001c/', 'rlt-kf-002/')
+PASS  against 4fb4059d841d: 43 files added or changed, 0 outside ('rlt-kf-002/',)
+PASS  registration commit 6b2210cfabcc: 5 files, 0 proofs, checks or evidence
+PASS  REGISTRATION.md unchanged above its change list
+RESULT PASS

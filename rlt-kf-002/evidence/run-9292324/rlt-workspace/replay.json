@@ -1,0 +1,171 @@
+{
+ "boundary": "REPRODUCED means that the reviewer's own run gave the same stable fields. It repeats a contradicted or negative outcome as readily as a positive one, and shares the toolchain's and the registration's assumptions",
+ "developer": {
+  "overall": "OBLIGATIONS_SATISFIED",
+  "role": "developer"
+ },
+ "exit": 0,
+ "format": "rlt-ws/replay/1",
+ "host_differences": [],
+ "id": "RLT-KF-002",
+ "package": {
+  "expected_manifest_sha256": "6838524de42317227d0b5b373967c31784473f119ed2862d4482a1f5b615ee28",
+  "freeze_manifest_sha256": "6838524de42317227d0b5b373967c31784473f119ed2862d4482a1f5b615ee28",
+  "sha256": "136c46d9ee0a8e12d8e7d7f6d5da824cbd58b1c6b4d0a2ff12756f6911ab1807"
+ },
+ "reviewer": {
+  "freeze_manifest_sha256": "0c9471019373be21ae1ca8ca96e12a1d67e56419f571f8669f38638b53de0ab7",
+  "operator": null,
+  "overall": "OBLIGATIONS_SATISFIED",
+  "role": "reviewer"
+ },
+ "rows": [
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "VERIFIED_PASS",
+    "stable_sha256": "edd69c039fd991cae6f357b0e59e7ba1a44e43beb2901550650991cc9ed90dbf",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "MV-VERIFY",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "VERIFIED_PASS",
+    "stable_sha256": "edd69c039fd991cae6f357b0e59e7ba1a44e43beb2901550650991cc9ed90dbf",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "CORRESPONDS",
+    "stable_sha256": "cc21af9ce2acf34eea6f7d3d46233eb0ca7567993784120474c25cc31693ade8",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "MV-DEFINITIONS",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "CORRESPONDS",
+    "stable_sha256": "cc21af9ce2acf34eea6f7d3d46233eb0ca7567993784120474c25cc31693ade8",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "COMPARED",
+    "stable_sha256": "6216353a633aa611683b7bad866376943eaeb66e5f01bc83eb7d532c65cc6ae4",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "MV-ENGINES",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "COMPARED",
+    "stable_sha256": "6216353a633aa611683b7bad866376943eaeb66e5f01bc83eb7d532c65cc6ae4",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "COMPARED",
+    "stable_sha256": "47793c35aaf8e071e6993aa5cba1da33fe60d462c0845b9caafc457fe3a366cd",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "NC-ENGINES",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "COMPARED",
+    "stable_sha256": "47793c35aaf8e071e6993aa5cba1da33fe60d462c0845b9caafc457fe3a366cd",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "NOT_ESTABLISHED",
+    "stable_sha256": "0d18a2d6db26712bd4fb47703d7c7a8ed9b1bf645811a4ad4b1ce219403de0e1",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "CT-MAXIMUM",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "NOT_ESTABLISHED",
+    "stable_sha256": "0d18a2d6db26712bd4fb47703d7c7a8ed9b1bf645811a4ad4b1ce219403de0e1",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "NOT_ESTABLISHED",
+    "stable_sha256": "f56ec5a9d2e208424130ef14cf644ea78a5726a2227598df093be37274744f67",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "CT-ADMITTED",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "NOT_ESTABLISHED",
+    "stable_sha256": "f56ec5a9d2e208424130ef14cf644ea78a5726a2227598df093be37274744f67",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  },
+  {
+   "developer": {
+    "execution": "COMPLETED",
+    "native": "INVENTORY_COMPLETE",
+    "stable_sha256": "8896b79e203b222904b509e749d35d1d9ab934714acb68551158a879a83b9564",
+    "test_obligation": "SATISFIED"
+   },
+   "differences": [],
+   "id": "EV-INVENTORY",
+   "reason": null,
+   "required": true,
+   "reviewer": {
+    "execution": "COMPLETED",
+    "native": "INVENTORY_COMPLETE",
+    "stable_sha256": "8896b79e203b222904b509e749d35d1d9ab934714acb68551158a879a83b9564",
+    "test_obligation": "SATISFIED"
+   },
+   "status": "REPRODUCED"
+  }
+ ],
+ "scope": {
+  "complete": true,
+  "not_selected": [],
+  "selected": [
+   "MV-VERIFY",
+   "MV-DEFINITIONS",
+   "MV-ENGINES",
+   "NC-ENGINES",
+   "CT-MAXIMUM",
+   "CT-ADMITTED",
+   "EV-INVENTORY"
+  ]
+ },
+ "status": "REPRODUCED"
+}
