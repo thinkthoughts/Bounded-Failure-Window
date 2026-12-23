@@ -14,7 +14,7 @@ CONTROLS = Path(__file__).resolve().parents[1] / "controls"
 EXPECT = {
     "FS01_true_statement_failed_script.lean": ("true (GL-L2)", r"Application type mismatch", False),
     "FS02_false_statement_rejected.lean": ("false (NC-G06)", r"Application type mismatch", False),
-    "FS03_missing_hypothesis_rejected.lean": ("false (NC-G01)", r"Invalid field `prodMk`", False),
+    "FS03_missing_hypothesis_rejected.lean": ("false (NC-G01)", r"Application type mismatch: The argument\s+h1\b", False),
     "AX01_sorry.lean": ("false (NC-G06)", r"AUDIT FAIL: RLT\.KF003\.ax01 depends on sorryAx", True),
     "AX02_new_axiom.lean": ("false (NC-G06)", r"AUDIT FAIL: RLT\.KF003\.wrong_direction is a declared axiom", True),
 }
@@ -26,7 +26,7 @@ if not ok:
 for name, (truth, pattern, audit) in EXPECT.items():
     cp = subprocess.run(["lake", "env", "lean", str(CONTROLS / name)], capture_output=True, text=True, timeout=1200)
     out = cp.stdout + cp.stderr
-    errors = re.findall(r"error: (.*)", out)
+    errors = re.findall(r"error(?:\([^)]*\))?: (.*)", out)
     good = cp.returncode != 0 and bool(re.search(pattern, out)) and bool(errors)
     if audit:
         good &= all(e.startswith("AUDIT FAIL") for e in errors)
