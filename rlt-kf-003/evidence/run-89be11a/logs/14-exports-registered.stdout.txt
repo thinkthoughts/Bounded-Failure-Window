@@ -1,0 +1,5 @@
+PASS  challenge-wrong.ndjson 74a21a64eaa32ec461ab405c281afe222ee6276c6d06e6ab77c7cb2773fd00b9
+PASS  challenge.ndjson 950b8c1ae4133fc10b520012f4624dbf0fd7d91fe4946a26d4ce1846380086c6
+PASS  controls.ndjson 14fe27f7f7db0c61e3543e021474797bb2dacaff99cefc568bfc51cdcde76a8d
+PASS  solution.ndjson a3936e9ac05d915b23fa4089d4f12a51496e6a9a5322d893e12990dcc02a8d19
+RESULT PASS

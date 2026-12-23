@@ -1,0 +1,1 @@
+wrote ChallengeG.lean with 21 statements, and ChallengeGWrong.lean

@@ -1,0 +1,211 @@
+{
+ "format": "rlt-kf-003/reproduction/1",
+ "overall": "PASS",
+ "scope": "engines",
+ "commit": "89be11ad5d4b17fe51409fb045e474d93a852b68",
+ "working_tree_changes": [],
+ "host": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "steps": [
+  {
+   "step": "01-branch-and-baseline",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/scripts/check_upstream.py",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "8f99fcbe148abf4dad088c1f2f1e778148225ea83802b70ad8680e7f1758caa4",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.3
+  },
+  {
+   "step": "02-sources",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/sources/check_sources.py",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "9d46f3ae7b432367fb2566e8412006d6ed02cfcd9db1975cd776a7287550fa3c",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.2
+  },
+  {
+   "step": "03-independent-check",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/symbolic/garbling_independent.py",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "bd1953ff813601a15479a643caf7ea3af7d39a88a3e84033094c790950faf370",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 2.1
+  },
+  {
+   "step": "04-lean-version",
+   "command": "lake env lean --version",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "aebecd68edaaa8cf646cc8d10c1c2b39fb577894aa6acea3ea7b9f3fe6178986",
+   "stderr_sha256": "cd549ac509616e8d870a6517792946543519da9011b4ec83a79febe3545155ad",
+   "seconds": 22.3
+  },
+  {
+   "step": "05-mathlib-cache",
+   "command": "lake exe cache get",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "8669b60fa4541229eca35ad38d3a6706b195cc067448be2c923303f9ad69b937",
+   "stderr_sha256": "efe3066f25129656f91a76967725d95a2e6e5c2cc1f9da56474162cece1243bb",
+   "seconds": 49.6
+  },
+  {
+   "step": "06a-manifest-unchanged",
+   "command": "git diff --exit-code -- rlt-kf-003/lean/lake-manifest.json",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.0
+  },
+  {
+   "step": "06b-manifest-matches-001b",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/scripts/check_manifest.py",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "59c01b68a516a806c3d661e0c616cfec8f7d816af1185ce8e41396084bd4c10d",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.0
+  },
+  {
+   "step": "07-lean-build",
+   "command": "lake build RltKf003",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "071e748fef7a39f31415cdd4978af85d5951dd1e544e3cdad185fc1a5c48414b",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 45.2
+  },
+  {
+   "step": "08-print-axioms",
+   "command": "lake env lean ../controls/PrintAxioms.lean",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "d35d3a77a1d4581207f803f26220b591508330ea55c1e93d2a47e1ffa11cf23b",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 4.7
+  },
+  {
+   "step": "09-failing-scripts",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/scripts/run_controls.py",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "78abcc81afcb9bf5a1efcfa9db90dd8de65ef6efa0fdeafda39088a37abe93d9",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 39.7
+  },
+  {
+   "step": "10a-leanchecker-proofs",
+   "command": "lake env /root/.elan/toolchains/leanprover--lean4---v4.37.0/bin/leanchecker RltKf003.Garbling",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 9.3
+  },
+  {
+   "step": "10b-leanchecker-controls",
+   "command": "lake env /root/.elan/toolchains/leanprover--lean4---v4.37.0/bin/leanchecker RltKf003.Controls",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 4.4
+  },
+  {
+   "step": "11-challenge-build",
+   "command": "lake build ChallengeG ChallengeGWrong ChallengeGCarriers",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "fa08a710043901108f5fa4f73c7474046a2a9cb6d6d00c2300c13de409f94755",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 12.9
+  },
+  {
+   "step": "12a-challenge-generated",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/scripts/make_challenge.py",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "100c66c8d31500c48c6168af454a76896ee3428a428c587e03d4d0521e1dbf3f",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.0
+  },
+  {
+   "step": "12b-challenge-unchanged",
+   "command": "git diff --exit-code -- rlt-kf-003/lean",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.2
+  },
+  {
+   "step": "13-exports",
+   "command": "/usr/local/bin/python3 REPO/rlt-kf-003/scripts/export.py OUT/exports",
+   "cwd": "REPO/rlt-kf-003/lean",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "869860d6303fa6bfc46d333109643341a18013f789898fe8266acbf2212b452c",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 103.2
+  },
+  {
+   "step": "14-exports-registered",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/scripts/check_exports.py OUT/exports",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "46f6bc115c1828c69999f4111f5ec29c6e7346f45ca864a59dcca59d11a2a600",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 1.0
+  },
+  {
+   "step": "15-backends",
+   "command": "/home/claude/be/sdk/venv/bin/python REPO/rlt-kf-003/rlt/record_backends.py OUT/backends.json",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "a50db0b1d166680736f8110e0d7c49c5f00bb16b16d75ee08cf018b693a88779",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 0.1
+  },
+  {
+   "step": "16-engine-replay",
+   "command": "/usr/local/bin/python3 -I REPO/rlt-kf-003/rlt/engine_replay.py OUT/exports OUT/engine-replay.json",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "d9d1a1140a029ae74139fcc85220d741b865d59328f2e91414fe5313b551a98f",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 273.9
+  },
+  {
+   "step": "17-statement-digests-challenge",
+   "command": "/home/claude/be/sdk/venv/bin/python REPO/rlt-kf-003/rlt/statement_digests.py OUT/exports --check challenge",
+   "cwd": "REPO",
+   "outcome": "PASS",
+   "exit": 0,
+   "stdout_sha256": "797bfb6b2cec82b3a4ce475c5968285b6e4e45a4986a81f7bf54236115a57796",
+   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "seconds": 39.9
+  }
+ ]
+}
