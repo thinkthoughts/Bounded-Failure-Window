@@ -4,7 +4,7 @@
 
 **Result.** On the accepted 001B definitions, the two partial derivatives of section 3.2 hold as printed; on ν > 0, q ≥ 0, ∂𝒱/∂q vanishes exactly at q⋆ = 2/(1 + √(1 + ν)); 𝒱(ν, q⋆) = q⋆; q⋆ is the unique minimiser of the section over q ≥ 0, which strictly decreases on [0, q⋆] and strictly increases on [q⋆, ∞); 0 < q⋆ < 1, q⋆ strictly decreasing with limits 1 and 0; and the algebraic parts of Proposition 3.5 and Lemma 3.6 hold. Lean's kernel accepts all 57 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 22 altered statements are refuted. An independent exact check, sharing no code with Lean or upstream, agrees.
 
-**Status.** Independent VPS reproduction PASS: 26/26 stages from clean commit `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`. Operator: Dan Hawkley. [Sealed VPS acceptance evidence](evidence/vps-acceptance/). John Holder confirmed all eight [author questions](AUTHOR_QUESTIONS.md) on December 20, 2026; see [recipient-relayed author reading](AUTHOR_READING.md). Separate RV import/reconciliation is pending; the frozen VPS matrix is unchanged.
+**Status.** Independent VPS reproduction PASS: 26/26 stages from clean commit `b76bd4f1fdbb69728a0cde52720f0dd143ff89ef`. Operator: Dan Hawkley. [Sealed VPS acceptance evidence](evidence/vps-acceptance/). John Holder confirmed all eight [author questions](AUTHOR_QUESTIONS.md) on December 20, 2026; see [recipient-relayed author reading](AUTHOR_READING.md). Separate RV import/reconciliation passed on the VPS with both author and implementer readings recorded; the frozen VPS matrix is unchanged.
 
 **Boundary.** Proposition 3.1, the covariance reading of the Riccati equation and Kalman–Bucy optimality over all estimators are premises. The proofs mention no stochastic process. E-ORTH and E-POS were registered as reported during the developer run. The first audit was subsequently received and registered separately; Holder confirmed Π > 0 as part of the standing assumptions λ, Σ, Π > 0, G ≥ 0. The later [thesis audit round 2](EXTERNAL_AUDIT_ROUND_2.md) is separate from this formalization. No physical claim follows.
 
@@ -24,7 +24,7 @@
 | Export replay | OxiLean and Nanoda on 17,483 records (proofs) and 17,602 (refutations) | agree on every record; 0 unsupported, 0 rejected | two other kernels, one shared export |
 | Definition reuse | closure digests of the five 001B definitions in the accepted `Challenge.lean`, `ChallengeC.lean` and the proof export; Lake manifest revisions | identical | no competing definitions |
 | Statement correspondence | 57 statement-closure digests from `ChallengeC.lean`; SDK ENV-VERIFY, ENV-DEFINITIONS | equal; VERIFIED_PASS, CORRESPONDS | the kernel accepted exactly the registered statements |
-| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | separate author import pending; human correspondence |
+| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | author import and reconciliation passed; human correspondence |
 | Stochastic model, Kalman–Bucy optimality | none | NOT_RUN | |
 | External audit items | [separate register](EXTERNAL_AUDIT_ROUND_2.md) | NOT_RUN in this replay | audit received, not independently replayed |
 | Physical correspondence | none | NOT ESTABLISHED | |
@@ -92,3 +92,14 @@ All eight readings are accepted; the original computational evidence remains sea
 ## AI disclosure
 
 Claude (Anthropic) wrote the original registration, Lean files, scripts, register and report, and ran the developer commands at the direction of Dan Hawkley. Dan operated the independent VPS replay; ChatGPT prepared the author-reading record, separate audit register and reconciliation procedure.
+
+## Published author reconciliation
+
+[Sealed reconciliation evidence](evidence/author-reconciliation/).
+
+Manifest SHA-256:
+`9fdfe1be816d4f39669f49c085061a5cb7f577cd741180734be98d59aa821fac`.
+
+KC-R09 contains both author and implementer PASS readings.
+Its consolidated status remains CLAIMED_PASS.
+The overall machine verdict remains INCOMPLETE.

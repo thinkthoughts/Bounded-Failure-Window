@@ -1,0 +1,26 @@
+imported john-holder-author-reading-relayed-by-dan: adapter generic, 1 claim(s), 3 file(s), archive sha256 1f24023cc1212f3bc0e718bcdce294270aaec571d561148fb1fd4d02248e95fe
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R01
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R02
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R03
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R04
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R05
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R06
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R07
+WARNING MISSING_CLAIM              submission:john-holder-author-reading-relayed-by-dan no claim for mandatory requirement KC-R08
+validation: 0 error(s), 8 warning(s)
+KC-R01       PASS         VERIFIED_PASS
+KC-R02       PASS         VERIFIED_PASS
+KC-R03       PASS         VERIFIED_PASS
+KC-R04       PASS         VERIFIED_PASS
+KC-R05       PASS         VERIFIED_PASS
+KC-R06       PASS         VERIFIED_PASS
+KC-R07       PASS         VERIFIED_PASS
+KC-R08       PASS         VERIFIED_PASS
+KC-R09       NOT_CHECKED  CLAIMED_PASS
+KC-R10       NOT_CHECKED  UNRESOLVED
+KC-R11       NOT_CHECKED  UNRESOLVED
+reconciled 11 requirement(s) across 2 reviewer(s): VERIFIED_PASS 8, CLAIMED_PASS 1, UNRESOLVED 2
+overall: INCOMPLETE — 8 of 9 mandatory requirements independently established as PASS; open gates G3, G4
+wrote reports/reconciliation.json, matrix.tsv, matrix.md
+overall: INCOMPLETE — 8 of 9 mandatory requirements independently established as PASS; open gates G3, G4
+wrote reports/assessment.md, assessment.json
