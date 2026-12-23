@@ -76,8 +76,8 @@
    "id": "REGISTRATION-DOC",
    "role": "source",
    "path": "inputs/source/REGISTRATION.md",
-   "sha256": "29fb32d4773880c019e6d7de2007d44e78e44073b0611743d5d6eb227a638ad8",
-   "bytes": 16252,
+   "sha256": "3fbc6184a4d20c292fcf3c496175afa712d389c97b131431d615ff54ccc39ce9",
+   "bytes": 16695,
    "required": true
   },
   {

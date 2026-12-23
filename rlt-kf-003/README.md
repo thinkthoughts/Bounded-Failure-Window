@@ -16,8 +16,8 @@ python3 Bounded-Failure-Window/rlt-kf-003/scripts/reproduce.py /tmp/kf003 --engi
 | Scope | Content | Needs |
 |---|---|---|
 | `--core` | sources, independent check, Lean build, axiom audit, controls, `leanchecker`, exports | git, elan, about 4 GB of free memory |
-| `--engines` | the same, and the direct replay by OxiLean and Nanoda with RLT's statement digests | the accepted 002 backends, about 7 GB |
-| none | the same, and the RLT SDK workspace and RLT-RV reconciliation | about 14 GB (estimate); **these two steps have so far no completed run** |
+| `--engines` | the same, the direct replay by OxiLean and Nanoda, OxiLean's statement comparison, RLT's statement digests of the challenge | the accepted 002 backends, about 6 GB |
+| none | the same, RLT's statement digests of the proof export, the RLT SDK workspace and RLT-RV reconciliation | about 14 GB (estimate); **no completed clean run so far** |
 
 Allow about 15 GB of disk. The last two scopes read `RLT_SDK_PYTHON`, `RLT_SDK_OXILEAN_VERIFY` and `RLT_SDK_NANODA_PERDECL`, as in 002; the backends are built as described in [`../rlt-kf-001/README.md`](../rlt-kf-001/README.md). A step that is killed, times out or is not run makes the overall line `INCONCLUSIVE`: no verdict.
 

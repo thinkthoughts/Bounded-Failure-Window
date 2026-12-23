@@ -3,8 +3,9 @@
 Usage (from anywhere):  python3 rlt-kf-003/scripts/reproduce.py OUT_DIR [--core | --engines]
 Needs git and elan on PATH. Scopes:
   --core     sources, independent check, Lean, axioms, controls, exports.
-  --engines  the same, and the direct replay by OxiLean and Nanoda with RLT's statement digests. Needs about 7 GB of free memory.
-  (none)     the same, and the RLT SDK workspace and RLT-RV reconciliation. Those hold two parsed exports; they are started only
+  --engines  the same, and the direct replay by OxiLean and Nanoda, OxiLean's statement comparison, and RLT's statement
+             digests of the challenge. Needs about 6 GB of free memory.
+  (none)     the same, and RLT's digests of the proof export, the RLT SDK workspace and RLT-RV reconciliation; started only
              when at least 14 GB are available, and are NOT_RUN otherwise.
 The last two need RLT_SDK_PYTHON (rlt-sdk 0.1.0.dev3), RLT_SDK_OXILEAN_VERIFY and RLT_SDK_NANODA_PERDECL.
 
@@ -108,13 +109,14 @@ if not CORE:
     step("15-backends", [rpy, KT / "rlt/record_backends.py", OUT / "backends.json"], skip=why, expect=[r"^RESULT PASS$"])
     step("16-engine-replay", [PY, "-I", KT / "rlt/engine_replay.py", EXPORTS, OUT / "engine-replay.json"], skip=why, timeout=7200,
          expect=[r"^RESULT PASS$"])
-    for i, side in (("17a", "challenge"), ("17b", "solution")):
-        step(f"{i}-statement-digests-{side}", [rpy, KT / "rlt/statement_digests.py", EXPORTS, "--check", side], skip=why,
-             expect=[r"^RESULT PASS$"])
+    step("17-statement-digests-challenge", [rpy, KT / "rlt/statement_digests.py", EXPORTS, "--check", "challenge"], skip=why,
+         expect=[r"^RESULT PASS$"])
 if not CORE and not ENGINES:
     free = int(re.search(r"MemAvailable:\s+(\d+)", Path("/proc/meminfo").read_text())[1]) / 2**20
     if not why and free < 14:
         why = f"{free:.1f} GB of memory available, 14 GB needed"
+    step("17b-statement-digests-solution", [rpy, KT / "rlt/statement_digests.py", EXPORTS, "--check", "solution"], skip=why,
+         expect=[r"^RESULT PASS$"])
     step("18-rlt-workspace", [rpy, KT / "rlt/run_workspace.py", EXPORTS, OUT / "rlt"], skip=why, timeout=10800,
          expect=[r"^replay REPRODUCED$", r"^RESULT PASS$"])
     step("18b-engine-tally", [PY, "-I", KT / "rlt/engine_tally.py", OUT / "rlt", OUT / "engines.json"], skip=why, expect=[r"^RESULT PASS$"])
