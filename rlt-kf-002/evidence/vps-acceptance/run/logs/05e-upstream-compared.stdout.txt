@@ -1,0 +1,14 @@
+PASS  T10.1 every symbolic row  identical to the record
+PASS  T10.6 routes: verdict  pass
+PASS  T10.6 shape: verdict  FAIL, as recorded
+PASS  T10.6 classes: verdict  pass
+PASS  T10.6 relay: verdict  pass
+PASS  T10.6 mc: verdict  pass
+PASS  T10.6 regression: verdict  pass
+PASS  T10.6 overall verdict  FAIL, as recorded (zero-limit criterion only)
+PASS  T10.6 zero-limit criterion  0 of 1000 literal, 1000 of 1000 supplementary
+PASS  T10.6 counts  equal
+PASS  T10.6 largest route difference  1.01e-14 (recorded 1.01e-14)
+PASS  T13 C2 row 15 tau var relay  recomputed, equal: {'upper ray': 34840, 'All': 32570, 'Empty': 32590}, flagged 0, persisting 0
+PASS  T13 C2 row 16 tau var optimal  recomputed, equal: {'Empty': 54805, 'window': 45195}, flagged 0, persisting 0
+RESULT PASS

@@ -1,0 +1,25 @@
+PASS  thesis/Thesis_Draft_full.md sha256 f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1
+PASS  classification/t10/t10_symbolic.py sha256 439653457b5d6f95783c2c12552a4b089f90fc64d320017ce58cb88da0545d24
+PASS  classification/t10/t10_tau.py sha256 33d1d82d33ae82c35d89e796ab8742698a3be056876ae0268012945d681b683a
+PASS  classification/t10/t10_tau_diag.py sha256 a395afe54e2f0c18c40b6ad1fe9e8e6e6cadf93977e8f7762051910ad6257d47
+PASS  classification/PREREG_t10.md sha256 01817ffa1951bf3a2c755f84c8fe180f7a9ce2eb65b301004c10061fe8cfdb9f
+PASS  classification/t13/t13_audit_classes.py sha256 d316d8f0094c4d68901e62a13346170d6fb9f41d7e38d59799f3be09554c5d8c
+PASS  S-2.1-CONV thesis/Thesis_Draft_full.md:122-130  section 2.1, C1 to C5: open sweep domain, strict failure set, classes
+PASS  S-1.5-ROW thesis/Thesis_Draft_full.md:71-71  section 1.5, results table row for matched-variance τ
+PASS  S-6.4-RIC thesis/Thesis_Draft_full.md:855-870  Proposition 6.4 with proof: measurement differencing and the correlated-noise Riccati equation
+PASS  S-6.2-NOISE thesis/Thesis_Draft_full.md:919-925  section 6.2, the matched-variance noise model
+PASS  S-6.10-ROOT thesis/Thesis_Draft_full.md:927-935  Proposition 6.10, variance equation, coefficients and closed form
+PASS  S-6.10-1 thesis/Thesis_Draft_full.md:937-937  item 1: monotone in A, unimodal in τ, position and value of the maximum
+PASS  S-6.10-2 thesis/Thesis_Draft_full.md:938-938  item 2: reciprocal symmetry
+PASS  S-6.10-3 thesis/Thesis_Draft_full.md:939-939  item 3: the two asymptotic relations
+PASS  S-6.10-4 thesis/Thesis_Draft_full.md:940-948  item 4: window, Empty, boundaries, product
+PASS  S-6.10-PF thesis/Thesis_Draft_full.md:950-950  proof of Proposition 6.10
+PASS  S-6.11 thesis/Thesis_Draft_full.md:954-954  Counterexample 6.11
+PASS  S-6.10-VER thesis/Thesis_Draft_full.md:976-977  verification status printed for 6.10 to 6.12
+PASS  S-A-REG thesis/Thesis_Draft_full.md:1561-1562  Appendix A register rows 6.10 and 6.11
+PASS  U-T10.1h classification/t10/t10_symbolic.py:102-122  Task 10 T10.1, block (h): symbolic rows for matched variance
+PASS  U-T10.6-P classification/t10/t10_tau.py:13-24  Task 10 T10.6, the closed form as upstream evaluates it
+PASS  U-T10.6-DIAG classification/t10/t10_tau_diag.py:1-3  Task 10 T10.6 diagnosis of the failed zero-limit criterion
+PASS  U-P10-T10.6 classification/PREREG_t10.md:154-182  Task 10 pre-registration of T10.6
+PASS  U-T13-ROW16 classification/t13/t13_audit_classes.py:42-43  Task 13 C2, stated class set of row 16 (matched-variance optimal: window, Empty)
+RESULT PASS

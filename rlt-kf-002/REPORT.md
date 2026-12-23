@@ -4,7 +4,7 @@
 
 **Result.** Proposition 6.10, as statements about the printed formulas, holds as printed for λ, Σ, v, τ > 0. The variance equation has exactly one positive root, the printed closed form, the degenerate case A = 0 included. P strictly decreases in A, strictly rises on (0, 1/λ], strictly falls on [1/λ, ∞), and takes its maximum Σv/(Σ + λv) only at 1/λ. It is symmetric in log τ, and both "~" relations hold as ratio limits. For 0 < R² < P_max the failure set is exactly (τ₋, τ₊) with 0 < τ₋ < 1/λ < τ₊ and τ₋τ₊ = 1/λ²; it is empty exactly when R² ≥ P_max. Counterexample 6.11 follows in this scope. Lean's kernel accepts all 46 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 27 altered statements are refuted.
 
-**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: pending (Dan Hawkley).** Author reading: pending ([ten questions](AUTHOR_QUESTIONS.md)).
+**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: 32/32 PASS (Dan Hawkley).** Author reading: pending ([ten questions](AUTHOR_QUESTIONS.md)).
 
 **Boundary.** The proofs mention no stochastic process. The intensities of the differenced observation, the Riccati equation as a statement about the error covariance, and optimality over all estimators are premises. No physical claim follows.
 
@@ -101,3 +101,17 @@ The single command is in [`README.md`](README.md). Work stops here until Dan Haw
 ## AI disclosure
 
 Claude (Anthropic) wrote the registration, Lean files, scripts, registers and this report, and ran the developer commands at the direction of Dan Hawkley.
+
+## Independent VPS acceptance evidence
+
+Clean pinned source: `9292324dcc1c9cbdf42241bf0fadca625a6b3a94`.
+
+32/32 stages PASS; zero local changes; exit 0.
+
+[Sealed VPS acceptance evidence](evidence/vps-acceptance/).
+
+Manifest SHA-256:
+`b6f81815587cd81b999b1f3610ba4003e1e91c8577a3deb918764ab05c586f7f`.
+
+Eight requirements VERIFIED_PASS; K2-R09 CLAIMED_PASS
+pending author reading. Overall RLT-RV remains INCOMPLETE.

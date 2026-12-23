@@ -1,0 +1,13 @@
+PASS  FS01_true_statement_failed_script.lean: exit 1, Lean rejection, statement true (KT-P1)
+        error: unsolved goals
+PASS  FS02_false_statement_rejected.lean: exit 1, Lean rejection, statement false (NC-T17)
+        error: Type mismatch
+PASS  FS03_missing_hypothesis_rejected.lean: exit 1, Lean rejection, statement false (NC-T06)
+        error: failed to prove positivity/nonnegativity/nonzeroness
+PASS  AX01_sorry.lean: exit 1, audit refusal, statement false (NC-T17)
+        error: AUDIT FAIL: RLT.KF002.axt01 depends on sorryAx
+PASS  AX02_new_axiom.lean: exit 1, audit refusal, statement false (NC-T17)
+        error: AUDIT FAIL: RLT.KF002.axt02 depends on RLT.KF002.wrong_peak
+        error: AUDIT FAIL: RLT.KF002.wrong_peak is a declared axiom
+        error: AUDIT FAIL: RLT.KF002.wrong_peak depends on RLT.KF002.wrong_peak
+RESULT PASS
