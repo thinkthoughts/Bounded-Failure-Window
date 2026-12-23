@@ -1,0 +1,14 @@
+{
+  "schema": "rlt-rv/compliance/v1",
+  "claims": [
+    {
+      "requirement": "K2-R09",
+      "status": "PASS",
+      "basis": "READ",
+      "evidence": [
+        "evidence/author-reading.md"
+      ],
+      "notes": "Author response relayed by Dan Hawkley; not a direct author submission."
+    }
+  ]
+}

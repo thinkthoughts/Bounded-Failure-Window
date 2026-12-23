@@ -4,7 +4,7 @@
 
 **Result.** Proposition 6.10, as statements about the printed formulas, holds as printed for λ, Σ, v, τ > 0. The variance equation has exactly one positive root, the printed closed form, the degenerate case A = 0 included. P strictly decreases in A, strictly rises on (0, 1/λ], strictly falls on [1/λ, ∞), and takes its maximum Σv/(Σ + λv) only at 1/λ. It is symmetric in log τ, and both "~" relations hold as ratio limits. For 0 < R² < P_max the failure set is exactly (τ₋, τ₊) with 0 < τ₋ < 1/λ < τ₊ and τ₋τ₊ = 1/λ²; it is empty exactly when R² ≥ P_max. Counterexample 6.11 follows in this scope. Lean's kernel accepts all 46 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 27 altered statements are refuted.
 
-**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: 32/32 PASS (Dan Hawkley).** Author reading: all ten [questions](AUTHOR_QUESTIONS.md) accepted; [recipient-relayed response](AUTHOR_READING.md) recorded. Separate RV import/reconciliation is pending; the frozen VPS matrix is unchanged.
+**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: 32/32 PASS (Dan Hawkley).** Author reading: all ten [questions](AUTHOR_QUESTIONS.md) accepted; [recipient-relayed response](AUTHOR_READING.md) recorded. Separate RV import/reconciliation passed on the VPS; the frozen VPS matrix is unchanged.
 
 **Boundary.** The proofs mention no stochastic process. The intensities of the differenced observation, the Riccati equation as a statement about the error covariance, and optimality over all estimators are premises. No physical claim follows.
 
@@ -26,7 +26,7 @@
 | Kernel replay | `leanchecker` on both modules | PASS | Lean's kernel again |
 | Export replay | OxiLean and Nanoda: 18,157 records (proofs), 16,485 (refutations) | every record verified by both (Nanoda reports per declaration: 19,444 and 17,705); 0 rejected, 0 unsupported, 0 engine errors | two other kernels, one shared export |
 | Statement correspondence | 46 closure digests; SDK MV-VERIFY, MV-DEFINITIONS | equal; VERIFIED_PASS, CORRESPONDS | the kernel accepted exactly the statements of `ChallengeT.lean` |
-| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | separate author import pending; human correspondence |
+| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | author reconciliation passed; human correspondence |
 | Stochastic derivation, optimality | none | NOT_RUN | |
 | Physical correspondence | none | NOT ESTABLISHED | |
 
@@ -120,4 +120,14 @@ Manifest SHA-256:
 `b6f81815587cd81b999b1f3610ba4003e1e91c8577a3deb918764ab05c586f7f`.
 
 Eight requirements VERIFIED_PASS; K2-R09 CLAIMED_PASS
-in the original sealed matrix. The author now confirms all ten readings; separate RV import/reconciliation pending. Overall RLT-RV remains INCOMPLETE.
+in the original sealed matrix. The author now confirms all ten readings; separate RV import/reconciliation passed. Overall RLT-RV remains INCOMPLETE.
+
+## Published author reconciliation
+
+[Sealed evidence](evidence/author-reconciliation/).
+
+Manifest SHA-256: `856348cc35f6b6191343836cc58c9e41fb3a793afaf1e82580b2a960e189e641`.
+
+All ten author readings accepted. K2-R09 records both
+author and implementer PASS readings; consolidated
+CLAIMED_PASS. Machine status remains INCOMPLETE.
