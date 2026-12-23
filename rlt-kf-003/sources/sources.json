@@ -1,0 +1,24 @@
+{
+ "format": "rlt-kf-003/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, version 1.1, CC BY 4.0",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "fb53e7c0a341c19e9a718b2013a1443e26978c8a",
+ "files": [
+  {"path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf", "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea",
+   "md5": "c20e110573047ecbb64b8d0bf6c2f659", "bytes": 1496856, "zenodo": {"record": 23755886, "file": "Final-1.1.pdf", "md5": "c20e110573047ecbb64b8d0bf6c2f659", "read": "2026-12-23"}},
+  {"path": "thesis/Thesis_Draft_full.md", "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1", "absent": ["7.6a"]}
+ ],
+ "history": [{"commit": "94371a3e8adb043e15718cd9726612f38035b07a", "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "3484684841e0bc089f4396b47c98cd5f46826cffbe0a3f17a0576c42e58cfcec", "note": "published v1.0, doi:10.5281/zenodo.23439075"}],
+ "pdf_passages": [
+  {"id": "S-7.1-DEF", "page": 54, "printed": 44, "text": ["Definition 7.1 (causal garbling).", "has the same joint law as"]},
+  {"id": "S-7.2-PF", "page": 54, "printed": 44, "text": ["Equality of joint laws gives", "conditioning on the larger σ-field cannot increase the mean-square error"]},
+  {"id": "S-7.6a", "page": 55, "printed": 45, "text": ["Lemma 7.6a (two-sided ordering). Suppose Y′ is measurable with respect to", "square-integrable Z measurable with respect to s,", "𝔼[(𝑍 − 𝔼[𝑍 ∣ 𝑌 ′ ])2 ] ≥ 𝔼[(𝑍 − 𝔼[𝑍 ∣ 𝑌𝜃2 ])2 ]"]},
+  {"id": "S-7.6a-PF", "page": 56, "printed": 46, "text": ["The left side is therefore at least the right side.", "gives the causal version used in the proof of Theorem 7.2."]},
+  {"id": "S-7.6-USE", "page": 56, "printed": 46, "text": ["Lemma 7.6a, applied with the whole-path σ-field, gives the two-sided inequality for every such Z: the smoothing error of Z given Yθ1 is at least that given Yθ2 ."]},
+  {"id": "S-7.6-LEVY", "page": 56, "printed": 46, "text": ["(i) ⇒ (ii) follows in the same way.", "by Lévy’s upward theorem both sides converge to the two-sided errors"]},
+  {"id": "S-7.6a-STATUS", "page": 58, "printed": 48, "text": ["postdates the referee pass, and its argument has not been reviewed independently."]},
+  {"id": "S-8-OPEN", "page": 65, "printed": 55, "text": ["postdate Task 19 and the referee pass, and neither examined them."]}
+ ],
+ "register": {"path": "classification/Appendix_A_Register.md", "contains": "| 7.6a | Lemma | Whole-path garbling (step (iv) ⇒ (ii) of Theorem 7.6) | `whole-path-garbling` | — | to-verify |"}
+}
