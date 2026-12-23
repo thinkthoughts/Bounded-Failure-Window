@@ -1,0 +1,546 @@
+{
+ "format": "rlt-ws/registration/1",
+ "id": "RLT-KF-003",
+ "title": "Lemma 7.6a: the garbling inequality for conditional expectations, printed and transferred forms",
+ "question": "Do the Lean proofs establish the registered statements on conditional expectation as an L2 projection, the role of independence, Lemma 7.6a as printed, its transfer by equality of joint laws, and the causal version?",
+ "parent": null,
+ "pins": {
+  "rlt_commit": "06763c72114953a9b1f2251b8e7d993aae9674a6",
+  "outcome_spec": {
+   "version": "1.0.0",
+   "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c"
+  }
+ },
+ "budget": {
+  "obligation_timeout_seconds": 3600,
+  "max_artifact_bytes": 268435456
+ },
+ "artifacts": [
+  {
+   "id": "SOLUTION",
+   "role": "lean-export",
+   "path": "inputs/lean/solution.ndjson",
+   "sha256": "a3936e9ac05d915b23fa4089d4f12a51496e6a9a5322d893e12990dcc02a8d19",
+   "bytes": 238855396,
+   "required": true
+  },
+  {
+   "id": "CONTROLS",
+   "role": "lean-export",
+   "path": "inputs/lean/controls.ndjson",
+   "sha256": "14fe27f7f7db0c61e3543e021474797bb2dacaff99cefc568bfc51cdcde76a8d",
+   "bytes": 210332517,
+   "required": true
+  },
+  {
+   "id": "ADMITTED",
+   "role": "lean-export",
+   "path": "inputs/lean/challenge-as-export.ndjson",
+   "sha256": "950b8c1ae4133fc10b520012f4624dbf0fd7d91fe4946a26d4ce1846380086c6",
+   "bytes": 185827513,
+   "required": true
+  },
+  {
+   "id": "CHALLENGE",
+   "role": "lean-challenge",
+   "path": "inputs/lean/challenge.ndjson",
+   "sha256": "950b8c1ae4133fc10b520012f4624dbf0fd7d91fe4946a26d4ce1846380086c6",
+   "bytes": 185827513,
+   "required": true
+  },
+  {
+   "id": "CHALLENGE-WRONG",
+   "role": "lean-challenge",
+   "path": "inputs/lean/challenge-wrong.ndjson",
+   "sha256": "74a21a64eaa32ec461ab405c281afe222ee6276c6d06e6ab77c7cb2773fd00b9",
+   "bytes": 185640284,
+   "required": true
+  },
+  {
+   "id": "THESIS",
+   "role": "source",
+   "path": "inputs/source/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea",
+   "bytes": 1496856,
+   "required": true
+  },
+  {
+   "id": "SOURCES",
+   "role": "source",
+   "path": "inputs/source/sources.json",
+   "sha256": "f4901c8810a1490c0e6f41f278e526b521defc6d67a5e6d3a0d2af2f82127da9",
+   "bytes": 2670,
+   "required": true
+  },
+  {
+   "id": "REGISTRATION-DOC",
+   "role": "source",
+   "path": "inputs/source/REGISTRATION.md",
+   "sha256": "7808b26f05576e7d1670bb34cd100bd46432617aad1bf44d700b3bc4ae954ed8",
+   "bytes": 15890,
+   "required": true
+  },
+  {
+   "id": "LEAN-PROOFS",
+   "role": "other",
+   "path": "inputs/lean/Garbling.lean",
+   "sha256": "671b850d262ff1f1dc388a7fed348c0a9119a22ef6ccf9559da53d2aeb81c35c",
+   "bytes": 32027,
+   "required": true
+  },
+  {
+   "id": "LEAN-CHALLENGE",
+   "role": "other",
+   "path": "inputs/lean/ChallengeG.lean",
+   "sha256": "c0ba710d75ba300422eccac23c038fd21e3ad175807b4a7cf3158acdd4451a23",
+   "bytes": 11244,
+   "required": true
+  },
+  {
+   "id": "LEAN-MANIFEST",
+   "role": "other",
+   "path": "inputs/lean/lake-manifest.json",
+   "sha256": "72562285a48a528a30eefa9357bdb0d0affe16e5c10aef8523e0ae2b5663a6be",
+   "bytes": 3155,
+   "required": true
+  }
+ ],
+ "obligations": [
+  {
+   "id": "GB-VERIFY",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Does the export replay for the statements of ChallengeG.lean, under the three standard axioms?",
+   "spec": {
+    "action": "verify",
+    "export": "SOLUTION",
+    "challenge": "CHALLENGE",
+    "targets": [
+     "RLT.KF003.residual_orthogonal",
+     "RLT.KF003.mse_pythagoras",
+     "RLT.KF003.mse_le_of_measurable",
+     "RLT.KF003.mse_eq_iff",
+     "RLT.KF003.condExp_eq_projection",
+     "RLT.KF003.mse_gap",
+     "RLT.KF003.mse_antitone",
+     "RLT.KF003.condExp_sup_of_indep",
+     "RLT.KF003.condExp_obs_noise",
+     "RLT.KF003.condIndep_of_indep",
+     "RLT.KF003.markov_mse_le",
+     "RLT.KF003.lemma76a_printed",
+     "RLT.KF003.lemma76a_core",
+     "RLT.KF003.mse_eq_of_law",
+     "RLT.KF003.lemma76a_transferred",
+     "RLT.KF003.lemma76a_ae",
+     "RLT.KF003.causal_mse_le",
+     "RLT.KF003.causal_transferred",
+     "RLT.KF003.CausalGarbling.toGarbling",
+     "RLT.KF003.causal_two_sided",
+     "RLT.KF003.obsField_univ"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "VERIFIED_PASS",
+    "fields": {
+     "outcome:RLT.KF003.residual_orthogonal": "PASS",
+     "closure:RLT.KF003.residual_orthogonal": "PASS",
+     "outcome:RLT.KF003.mse_pythagoras": "PASS",
+     "closure:RLT.KF003.mse_pythagoras": "PASS",
+     "outcome:RLT.KF003.mse_le_of_measurable": "PASS",
+     "closure:RLT.KF003.mse_le_of_measurable": "PASS",
+     "outcome:RLT.KF003.mse_eq_iff": "PASS",
+     "closure:RLT.KF003.mse_eq_iff": "PASS",
+     "outcome:RLT.KF003.condExp_eq_projection": "PASS",
+     "closure:RLT.KF003.condExp_eq_projection": "PASS",
+     "outcome:RLT.KF003.mse_gap": "PASS",
+     "closure:RLT.KF003.mse_gap": "PASS",
+     "outcome:RLT.KF003.mse_antitone": "PASS",
+     "closure:RLT.KF003.mse_antitone": "PASS",
+     "outcome:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "closure:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "outcome:RLT.KF003.condExp_obs_noise": "PASS",
+     "closure:RLT.KF003.condExp_obs_noise": "PASS",
+     "outcome:RLT.KF003.condIndep_of_indep": "PASS",
+     "closure:RLT.KF003.condIndep_of_indep": "PASS",
+     "outcome:RLT.KF003.markov_mse_le": "PASS",
+     "closure:RLT.KF003.markov_mse_le": "PASS",
+     "outcome:RLT.KF003.lemma76a_printed": "PASS",
+     "closure:RLT.KF003.lemma76a_printed": "PASS",
+     "outcome:RLT.KF003.lemma76a_core": "PASS",
+     "closure:RLT.KF003.lemma76a_core": "PASS",
+     "outcome:RLT.KF003.mse_eq_of_law": "PASS",
+     "closure:RLT.KF003.mse_eq_of_law": "PASS",
+     "outcome:RLT.KF003.lemma76a_transferred": "PASS",
+     "closure:RLT.KF003.lemma76a_transferred": "PASS",
+     "outcome:RLT.KF003.lemma76a_ae": "PASS",
+     "closure:RLT.KF003.lemma76a_ae": "PASS",
+     "outcome:RLT.KF003.causal_mse_le": "PASS",
+     "closure:RLT.KF003.causal_mse_le": "PASS",
+     "outcome:RLT.KF003.causal_transferred": "PASS",
+     "closure:RLT.KF003.causal_transferred": "PASS",
+     "outcome:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "closure:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "outcome:RLT.KF003.causal_two_sided": "PASS",
+     "closure:RLT.KF003.causal_two_sided": "PASS",
+     "outcome:RLT.KF003.obsField_univ": "PASS",
+     "closure:RLT.KF003.obsField_univ": "PASS"
+    }
+   }
+  },
+  {
+   "id": "GB-DEFINITIONS",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Are the six definitions of the proof export those of ChallengeG.lean?",
+   "spec": {
+    "action": "correspond",
+    "left": "CHALLENGE",
+    "right": "SOLUTION",
+    "profile": "kernel",
+    "targets": [
+     "RLT.KF003.mse",
+     "RLT.KF003.sig",
+     "RLT.KF003.obsField",
+     "RLT.KF003.path",
+     "RLT.KF003.Garbling",
+     "RLT.KF003.CausalGarbling"
+    ]
+   },
+   "expect": {
+    "native": "CORRESPONDS"
+   }
+  },
+  {
+   "id": "GB-ENGINES",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Do OxiLean and the pinned Nanoda build replay the export alike?",
+   "spec": {
+    "action": "compare",
+    "export": "SOLUTION",
+    "targets": [
+     "RLT.KF003.residual_orthogonal",
+     "RLT.KF003.mse_pythagoras",
+     "RLT.KF003.mse_le_of_measurable",
+     "RLT.KF003.mse_eq_iff",
+     "RLT.KF003.condExp_eq_projection",
+     "RLT.KF003.mse_gap",
+     "RLT.KF003.mse_antitone",
+     "RLT.KF003.condExp_sup_of_indep",
+     "RLT.KF003.condExp_obs_noise",
+     "RLT.KF003.condIndep_of_indep",
+     "RLT.KF003.markov_mse_le",
+     "RLT.KF003.lemma76a_printed",
+     "RLT.KF003.lemma76a_core",
+     "RLT.KF003.mse_eq_of_law",
+     "RLT.KF003.lemma76a_transferred",
+     "RLT.KF003.lemma76a_ae",
+     "RLT.KF003.causal_mse_le",
+     "RLT.KF003.causal_transferred",
+     "RLT.KF003.CausalGarbling.toGarbling",
+     "RLT.KF003.causal_two_sided",
+     "RLT.KF003.obsField_univ"
+    ],
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ]
+   },
+   "expect": {
+    "native": "COMPARED",
+    "fields": {
+     "outcome:oxilean:RLT.KF003.residual_orthogonal": "PASS",
+     "closure:oxilean:RLT.KF003.residual_orthogonal": "PASS",
+     "outcome:nanoda:RLT.KF003.residual_orthogonal": "PASS",
+     "closure:nanoda:RLT.KF003.residual_orthogonal": "PASS",
+     "export_replay_class:RLT.KF003.residual_orthogonal": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_pythagoras": "PASS",
+     "closure:oxilean:RLT.KF003.mse_pythagoras": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_pythagoras": "PASS",
+     "closure:nanoda:RLT.KF003.mse_pythagoras": "PASS",
+     "export_replay_class:RLT.KF003.mse_pythagoras": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_le_of_measurable": "PASS",
+     "closure:oxilean:RLT.KF003.mse_le_of_measurable": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_le_of_measurable": "PASS",
+     "closure:nanoda:RLT.KF003.mse_le_of_measurable": "PASS",
+     "export_replay_class:RLT.KF003.mse_le_of_measurable": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_eq_iff": "PASS",
+     "closure:oxilean:RLT.KF003.mse_eq_iff": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_eq_iff": "PASS",
+     "closure:nanoda:RLT.KF003.mse_eq_iff": "PASS",
+     "export_replay_class:RLT.KF003.mse_eq_iff": "agree_pass",
+     "outcome:oxilean:RLT.KF003.condExp_eq_projection": "PASS",
+     "closure:oxilean:RLT.KF003.condExp_eq_projection": "PASS",
+     "outcome:nanoda:RLT.KF003.condExp_eq_projection": "PASS",
+     "closure:nanoda:RLT.KF003.condExp_eq_projection": "PASS",
+     "export_replay_class:RLT.KF003.condExp_eq_projection": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_gap": "PASS",
+     "closure:oxilean:RLT.KF003.mse_gap": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_gap": "PASS",
+     "closure:nanoda:RLT.KF003.mse_gap": "PASS",
+     "export_replay_class:RLT.KF003.mse_gap": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_antitone": "PASS",
+     "closure:oxilean:RLT.KF003.mse_antitone": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_antitone": "PASS",
+     "closure:nanoda:RLT.KF003.mse_antitone": "PASS",
+     "export_replay_class:RLT.KF003.mse_antitone": "agree_pass",
+     "outcome:oxilean:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "closure:oxilean:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "outcome:nanoda:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "closure:nanoda:RLT.KF003.condExp_sup_of_indep": "PASS",
+     "export_replay_class:RLT.KF003.condExp_sup_of_indep": "agree_pass",
+     "outcome:oxilean:RLT.KF003.condExp_obs_noise": "PASS",
+     "closure:oxilean:RLT.KF003.condExp_obs_noise": "PASS",
+     "outcome:nanoda:RLT.KF003.condExp_obs_noise": "PASS",
+     "closure:nanoda:RLT.KF003.condExp_obs_noise": "PASS",
+     "export_replay_class:RLT.KF003.condExp_obs_noise": "agree_pass",
+     "outcome:oxilean:RLT.KF003.condIndep_of_indep": "PASS",
+     "closure:oxilean:RLT.KF003.condIndep_of_indep": "PASS",
+     "outcome:nanoda:RLT.KF003.condIndep_of_indep": "PASS",
+     "closure:nanoda:RLT.KF003.condIndep_of_indep": "PASS",
+     "export_replay_class:RLT.KF003.condIndep_of_indep": "agree_pass",
+     "outcome:oxilean:RLT.KF003.markov_mse_le": "PASS",
+     "closure:oxilean:RLT.KF003.markov_mse_le": "PASS",
+     "outcome:nanoda:RLT.KF003.markov_mse_le": "PASS",
+     "closure:nanoda:RLT.KF003.markov_mse_le": "PASS",
+     "export_replay_class:RLT.KF003.markov_mse_le": "agree_pass",
+     "outcome:oxilean:RLT.KF003.lemma76a_printed": "PASS",
+     "closure:oxilean:RLT.KF003.lemma76a_printed": "PASS",
+     "outcome:nanoda:RLT.KF003.lemma76a_printed": "PASS",
+     "closure:nanoda:RLT.KF003.lemma76a_printed": "PASS",
+     "export_replay_class:RLT.KF003.lemma76a_printed": "agree_pass",
+     "outcome:oxilean:RLT.KF003.lemma76a_core": "PASS",
+     "closure:oxilean:RLT.KF003.lemma76a_core": "PASS",
+     "outcome:nanoda:RLT.KF003.lemma76a_core": "PASS",
+     "closure:nanoda:RLT.KF003.lemma76a_core": "PASS",
+     "export_replay_class:RLT.KF003.lemma76a_core": "agree_pass",
+     "outcome:oxilean:RLT.KF003.mse_eq_of_law": "PASS",
+     "closure:oxilean:RLT.KF003.mse_eq_of_law": "PASS",
+     "outcome:nanoda:RLT.KF003.mse_eq_of_law": "PASS",
+     "closure:nanoda:RLT.KF003.mse_eq_of_law": "PASS",
+     "export_replay_class:RLT.KF003.mse_eq_of_law": "agree_pass",
+     "outcome:oxilean:RLT.KF003.lemma76a_transferred": "PASS",
+     "closure:oxilean:RLT.KF003.lemma76a_transferred": "PASS",
+     "outcome:nanoda:RLT.KF003.lemma76a_transferred": "PASS",
+     "closure:nanoda:RLT.KF003.lemma76a_transferred": "PASS",
+     "export_replay_class:RLT.KF003.lemma76a_transferred": "agree_pass",
+     "outcome:oxilean:RLT.KF003.lemma76a_ae": "PASS",
+     "closure:oxilean:RLT.KF003.lemma76a_ae": "PASS",
+     "outcome:nanoda:RLT.KF003.lemma76a_ae": "PASS",
+     "closure:nanoda:RLT.KF003.lemma76a_ae": "PASS",
+     "export_replay_class:RLT.KF003.lemma76a_ae": "agree_pass",
+     "outcome:oxilean:RLT.KF003.causal_mse_le": "PASS",
+     "closure:oxilean:RLT.KF003.causal_mse_le": "PASS",
+     "outcome:nanoda:RLT.KF003.causal_mse_le": "PASS",
+     "closure:nanoda:RLT.KF003.causal_mse_le": "PASS",
+     "export_replay_class:RLT.KF003.causal_mse_le": "agree_pass",
+     "outcome:oxilean:RLT.KF003.causal_transferred": "PASS",
+     "closure:oxilean:RLT.KF003.causal_transferred": "PASS",
+     "outcome:nanoda:RLT.KF003.causal_transferred": "PASS",
+     "closure:nanoda:RLT.KF003.causal_transferred": "PASS",
+     "export_replay_class:RLT.KF003.causal_transferred": "agree_pass",
+     "outcome:oxilean:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "closure:oxilean:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "outcome:nanoda:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "closure:nanoda:RLT.KF003.CausalGarbling.toGarbling": "PASS",
+     "export_replay_class:RLT.KF003.CausalGarbling.toGarbling": "agree_pass",
+     "outcome:oxilean:RLT.KF003.causal_two_sided": "PASS",
+     "closure:oxilean:RLT.KF003.causal_two_sided": "PASS",
+     "outcome:nanoda:RLT.KF003.causal_two_sided": "PASS",
+     "closure:nanoda:RLT.KF003.causal_two_sided": "PASS",
+     "export_replay_class:RLT.KF003.causal_two_sided": "agree_pass",
+     "outcome:oxilean:RLT.KF003.obsField_univ": "PASS",
+     "closure:oxilean:RLT.KF003.obsField_univ": "PASS",
+     "outcome:nanoda:RLT.KF003.obsField_univ": "PASS",
+     "closure:nanoda:RLT.KF003.obsField_univ": "PASS",
+     "export_replay_class:RLT.KF003.obsField_univ": "agree_pass"
+    }
+   }
+  },
+  {
+   "id": "NC-ENGINES",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Do both engines replay the refutations of the altered statements?",
+   "spec": {
+    "action": "compare",
+    "export": "CONTROLS",
+    "targets": [
+     "RLT.KF003.Controls.ncG01_pairwise_independence",
+     "RLT.KF003.Controls.ncG02_pairwise_condExp",
+     "RLT.KF003.Controls.ncG03_measurability",
+     "RLT.KF003.Controls.ncG04_marginal_laws",
+     "RLT.KF003.Controls.ncG05_single_time_laws",
+     "RLT.KF003.Controls.ncG06_direction",
+     "RLT.KF003.Controls.ncG07_strict",
+     "RLT.KF003.Controls.ncG08_target",
+     "RLT.KF003.Controls.ncG09_causality",
+     "RLT.KF003.Controls.ncG10_estimator",
+     "RLT.KF003.Controls.pcG1_strict_garbling"
+    ],
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ]
+   },
+   "expect": {
+    "native": "COMPARED",
+    "fields": {
+     "outcome:oxilean:RLT.KF003.Controls.ncG01_pairwise_independence": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG01_pairwise_independence": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG01_pairwise_independence": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG01_pairwise_independence": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG01_pairwise_independence": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG02_pairwise_condExp": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG02_pairwise_condExp": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG02_pairwise_condExp": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG02_pairwise_condExp": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG02_pairwise_condExp": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG03_measurability": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG03_measurability": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG03_measurability": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG03_measurability": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG03_measurability": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG04_marginal_laws": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG04_marginal_laws": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG04_marginal_laws": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG04_marginal_laws": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG04_marginal_laws": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG05_single_time_laws": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG05_single_time_laws": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG05_single_time_laws": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG05_single_time_laws": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG05_single_time_laws": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG06_direction": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG06_direction": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG06_direction": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG06_direction": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG06_direction": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG07_strict": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG07_strict": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG07_strict": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG07_strict": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG07_strict": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG08_target": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG08_target": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG08_target": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG08_target": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG08_target": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG09_causality": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG09_causality": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG09_causality": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG09_causality": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG09_causality": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.ncG10_estimator": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.ncG10_estimator": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.ncG10_estimator": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.ncG10_estimator": "PASS",
+     "export_replay_class:RLT.KF003.Controls.ncG10_estimator": "agree_pass",
+     "outcome:oxilean:RLT.KF003.Controls.pcG1_strict_garbling": "PASS",
+     "closure:oxilean:RLT.KF003.Controls.pcG1_strict_garbling": "PASS",
+     "outcome:nanoda:RLT.KF003.Controls.pcG1_strict_garbling": "PASS",
+     "closure:nanoda:RLT.KF003.Controls.pcG1_strict_garbling": "PASS",
+     "export_replay_class:RLT.KF003.Controls.pcG1_strict_garbling": "agree_pass"
+    }
+   },
+   "note": "Replay only: the statements of the refutations are read in Controls.lean."
+  },
+  {
+   "id": "CT-DIRECTION",
+   "workflow": "RLT-OP-003",
+   "role": "control",
+   "required": true,
+   "question": "Is the proof of the transferred inequality refused as a proof of the reversed inequality?",
+   "spec": {
+    "action": "verify",
+    "export": "SOLUTION",
+    "challenge": "CHALLENGE-WRONG",
+    "targets": [
+     "RLT.KF003.lemma76a_transferred"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "NOT_ESTABLISHED",
+    "fields": {
+     "outcome:RLT.KF003.lemma76a_transferred": "PASS",
+     "requirement:RLT.KF003.lemma76a_transferred:statement_correspondence": "FAILED"
+    }
+   }
+  },
+  {
+   "id": "CT-ADMITTED",
+   "workflow": "RLT-OP-003",
+   "role": "control",
+   "required": true,
+   "question": "Is an admitted proof of the right statement refused by the axiom policy?",
+   "spec": {
+    "action": "verify",
+    "export": "ADMITTED",
+    "challenge": "CHALLENGE",
+    "targets": [
+     "RLT.KF003.lemma76a_transferred"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "NOT_ESTABLISHED",
+    "fields": {
+     "requirement:RLT.KF003.lemma76a_transferred:axiom_policy": "FAILED"
+    }
+   }
+  },
+  {
+   "id": "EV-INVENTORY",
+   "workflow": "RLT-OP-005",
+   "role": "claim",
+   "required": true,
+   "question": "Are the thesis, the source register, the registration, the Lean files and the manifest the registered bytes?",
+   "spec": {
+    "artifacts": [
+     "THESIS",
+     "SOURCES",
+     "REGISTRATION-DOC",
+     "LEAN-PROOFS",
+     "LEAN-CHALLENGE",
+     "LEAN-MANIFEST"
+    ]
+   },
+   "expect": {
+    "native": "INVENTORY_COMPLETE"
+   }
+  }
+ ],
+ "physical_records": [
+  {
+   "id": "PH-MODEL",
+   "artifact": "THESIS",
+   "statement": "The studied observation sweeps satisfy the garbling hypotheses (Propositions 7.5 and 7.7), the signal and noises are the stationary Gaussian processes of section 7.2, and the smoothing-error formula and spectral conclusion of Theorem 7.6 hold. Premises, recorded as stated."
+  }
+ ],
+ "limitations": [
+  "The Lean statements concern arbitrary random elements on probability spaces. None mentions a Gaussian law, a spectrum or a filter.",
+  "Theorem 7.6 is not verified: only the step that it takes from Lemma 7.6a, and that a causal garbling is a whole-path garbling.",
+  "ChallengeG.lean is extracted mechanically from the statement lines of Garbling.lean; that it says what the thesis says is a reading, recorded in CORRESPONDENCE.md and open to review.",
+  "The RLT kernel checks arithmetic of the natural numbers. It has no measure theory, so it establishes nothing here.",
+  "Both engines read one export written by one exporter.",
+  "The obligations follow the accepted 002 registration; their expected outcomes were fixed before the RLT-KF-003 workspace ran."
+ ]
+}

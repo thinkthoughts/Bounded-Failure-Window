@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "K3-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "K3-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/garbling_independent.py"]},
+  {"requirement": "K3-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Garbling.lean"]},
+  {"requirement": "K3-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Garbling.lean"]},
+  {"requirement": "K3-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Garbling.lean"]},
+  {"requirement": "K3-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Garbling.lean"]},
+  {"requirement": "K3-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Garbling.lean"]},
+  {"requirement": "K3-R08", "status": "PASS", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "K3-R09", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "K3-R10", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]}]}

@@ -1,0 +1,27 @@
+{
+ "format": "rlt-kf-003/statement-digests/1",
+ "from": "lean/ChallengeG.lean",
+ "digests": {
+  "RLT.KF003.residual_orthogonal": "00de5204990b677f079a21027deea5d95170b26adcf90ac0ad516e1d55b3c66a",
+  "RLT.KF003.mse_pythagoras": "9cb5954b58fdcaf3685ca4f34cb096400dbffb86aefa1bb03a4e79b72274f25a",
+  "RLT.KF003.mse_le_of_measurable": "e33d4c33d49c0b2cd967dcda46b3a1abe56b98c3000c83baaf27b3b347ac34f6",
+  "RLT.KF003.mse_eq_iff": "defa1df16de7af21dcf905433f2eacfad1d57b5a2f169777c0ef0b294092be88",
+  "RLT.KF003.condExp_eq_projection": "7844d3271f84eb71d81bad52ad7343702592966751d1b1a96a35db7ba0e3ef55",
+  "RLT.KF003.mse_gap": "e8c19ebe42951cf24b3c4a961634cd500f3fcaab6cc0eb1f935fefcc88fb3876",
+  "RLT.KF003.mse_antitone": "17cb89f86b04696507884a7f0ebcb74023620c92829f15d5e07411f00ff25918",
+  "RLT.KF003.condExp_sup_of_indep": "187e19212acab0864b46b27f62cad31a99c57a4a7e91172732cf0e385563117a",
+  "RLT.KF003.condExp_obs_noise": "a672a0e063eef49a01cb1f4eb7fd462dbaf036fb2fce89fcc01040523a0a03c8",
+  "RLT.KF003.condIndep_of_indep": "d8e25f3edec45626a65bd759cd4a0d183c3d9b5eb85234570bc5370e041520ba",
+  "RLT.KF003.markov_mse_le": "dafeb1c33716dbc0654742abbce758443f450ada8d0430b12a2e6abe92bd8933",
+  "RLT.KF003.lemma76a_printed": "27387abfe8365d3f44c60e1d729192cd184186a73b03ddaa486359de98b76d11",
+  "RLT.KF003.lemma76a_core": "74e103a47a8e4b829233ac972c5a8d25dbb374f095cf379e6c0ed97c5f82347d",
+  "RLT.KF003.mse_eq_of_law": "e9c95bf6fb3eb8191f4c8c953912f0d67ef0e1f404aaa985756e3259960c6ab5",
+  "RLT.KF003.lemma76a_transferred": "caf9809a4afdd2a5a97c164e928b23a3d50d871fcf6062a1cb24c72b4324f4d3",
+  "RLT.KF003.lemma76a_ae": "d9bd678566b5b8ea1fad8d859bc15b807ad8b1ddefe11239b529c8c0f0817ec3",
+  "RLT.KF003.causal_mse_le": "bead814196f75f09a61f7a524c616c378fb1ed4811bb96cfa025ab4e36877edb",
+  "RLT.KF003.causal_transferred": "90f306ed644109ceea659e9ea119687cab69e9f5b0b428282858a7219d39c531",
+  "RLT.KF003.CausalGarbling.toGarbling": "b44b137e48b6b518eb6b4e70ef36e90ea441eea6f3dd2a792bfcbbbf81d4fa04",
+  "RLT.KF003.causal_two_sided": "7f8adc043a7f2281a934e76423507b4160c73c904cab67e4d960acc56a7a966f",
+  "RLT.KF003.obsField_univ": "380157f0996dd77637d5b0f25e6196ee91bcfa9d5f0fc303510a8320b7f1240f"
+ }
+}

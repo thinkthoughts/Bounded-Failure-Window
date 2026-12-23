@@ -145,4 +145,9 @@ Scripts that must fail (`controls/`): FS01 a true target with a failing script; 
 
 ## Changes after registration
 
-None at registration.
+No target, hypothesis, claim or control was added, removed or weakened.
+
+1. **Binder names and carriers (section 9, items 3 and 4).** RLT's statement digest covers binder names. Anonymous instance arguments get names that contain the module name, so proof and challenge digests differed although the statements were the same terms. Instance arguments and one binder of `obsField` are now named, and the 21 statements are exported once more as definitions (`Carrier.*`) before any proof, so that proof terms cannot rename their binders. A carrier proves nothing. The compared exports also open with the definitions and library constants of the statements, as in 002.
+2. **NC-G05 in Lean** uses one bit repeated (Y′(0) = Y′(1) = b) for "two bits independent of s", which keeps the witness on the two-bit space. The independent program checks this form and the registered three-bit form.
+3. **Independent program**: three rows beyond section 9, item 2: an enumeration of all triples of bit functions on two fair bits (joint against separate independence); a pair of Gaussian noises with equal variance that no ordering relates, as an illustration; a wrong conditional expectation that the program must detect.
+4. **Engine replay (section 9, items 3 and 4).** The exports have about 240 MB, three times those of 002, because the closure of the conditional expectation contains Mathlib's L² theory. RLT's reader needs about 6 GB for one of them and the SDK workspace holds two. In the first trial, on an 8 GB machine, the workspace step was **killed for lack of memory: no verdict**. The replay is therefore registered as a direct run of both engines, with the arguments of the SDK adapters, over every record (`rlt/engine_replay.py`), with OxiLean's statement comparison and RLT's statement digests. The SDK workspace and RLT-RV steps keep their registration and expected outcomes as a separate scope for a machine with 14 GB available.

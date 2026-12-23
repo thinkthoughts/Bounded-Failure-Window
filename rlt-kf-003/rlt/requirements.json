@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "K3-R01", "title": "The registered source is the published v1.1 PDF, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Holder_2026_Shape_Classification_of_Failure-Sets.pdf"]},
+  {"id": "K3-R02", "title": "The registered statements and controls hold under an independent exact computation on finite spaces and finite Gaussian vectors", "mandatory": true},
+  {"id": "K3-R03", "title": "Conditional expectation as an L2 projection, and monotonicity of the mean-square error in the sigma-field", "mandatory": true},
+  {"id": "K3-R04", "title": "Independence of the garbling noise from the pair (signal, observation): the conditional expectation is unchanged; the Markov form", "mandatory": true},
+  {"id": "K3-R05", "title": "Lemma 7.6a as printed, and without its idle hypothesis", "mandatory": true},
+  {"id": "K3-R06", "title": "Transfer by equality of joint laws: the inequality for the intended observation", "mandatory": true},
+  {"id": "K3-R07", "title": "The causal version at each time, and its relation to whole-path garblings", "mandatory": true},
+  {"id": "K3-R08", "title": "ChallengeG.lean states what the registered passages state (a reading)", "mandatory": true},
+  {"id": "K3-R09", "title": "The studied sweeps satisfy the garbling hypotheses in the Gaussian model", "mandatory": false},
+  {"id": "K3-R10", "title": "The remainder of Theorem 7.6: smoothing-error formula, frequency localisation, spectral conclusion", "mandatory": false}]}

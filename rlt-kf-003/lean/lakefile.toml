@@ -1,0 +1,24 @@
+name = "rltkf003"
+version = "0.1.0"
+defaultTargets = ["RltKf003"]
+allowNonModules = true
+
+# The same Mathlib commit as the accepted 001A/B, 001C and 002 packages.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "RltKf003"
+
+# Statements only, admitted on purpose. Not a default target, never imported by RltKf003.
+[[lean_lib]]
+name = "ChallengeG"
+
+[[lean_lib]]
+name = "ChallengeGWrong"
+
+# ChallengeG with its statements repeated as definitions, for the exports only.
+[[lean_lib]]
+name = "ChallengeGCarriers"
