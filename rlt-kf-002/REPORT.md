@@ -4,7 +4,7 @@
 
 **Result.** Proposition 6.10, as statements about the printed formulas, holds as printed for λ, Σ, v, τ > 0. The variance equation has exactly one positive root, the printed closed form, the degenerate case A = 0 included. P strictly decreases in A, strictly rises on (0, 1/λ], strictly falls on [1/λ, ∞), and takes its maximum Σv/(Σ + λv) only at 1/λ. It is symmetric in log τ, and both "~" relations hold as ratio limits. For 0 < R² < P_max the failure set is exactly (τ₋, τ₊) with 0 < τ₋ < 1/λ < τ₊ and τ₋τ₊ = 1/λ²; it is empty exactly when R² ≥ P_max. Counterexample 6.11 follows in this scope. Lean's kernel accepts all 46 registered statements from its three standard axioms; OxiLean and Nanoda accept the same export. 27 altered statements are refuted.
 
-**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: 32/32 PASS (Dan Hawkley).** Author reading: pending ([ten questions](AUTHOR_QUESTIONS.md)).
+**Status.** Developer-side replay complete, 32 of 32 steps PASS from a clean clone of `9292324`. **Independent VPS acceptance: 32/32 PASS (Dan Hawkley).** Author reading: all ten [questions](AUTHOR_QUESTIONS.md) accepted; [recipient-relayed response](AUTHOR_READING.md) recorded. Separate RV import/reconciliation is pending; the frozen VPS matrix is unchanged.
 
 **Boundary.** The proofs mention no stochastic process. The intensities of the differenced observation, the Riccati equation as a statement about the error covariance, and optimality over all estimators are premises. No physical claim follows.
 
@@ -26,7 +26,7 @@
 | Kernel replay | `leanchecker` on both modules | PASS | Lean's kernel again |
 | Export replay | OxiLean and Nanoda: 18,157 records (proofs), 16,485 (refutations) | every record verified by both (Nanoda reports per declaration: 19,444 and 17,705); 0 rejected, 0 unsupported, 0 engine errors | two other kernels, one shared export |
 | Statement correspondence | 46 closure digests; SDK MV-VERIFY, MV-DEFINITIONS | equal; VERIFIED_PASS, CORRESPONDS | the kernel accepted exactly the statements of `ChallengeT.lean` |
-| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | CLAIMED_PASS | open to the author |
+| Source fidelity | reading, [`CORRESPONDENCE.md`](CORRESPONDENCE.md) | Author reading accepted; frozen RV CLAIMED_PASS | separate author import pending; human correspondence |
 | Stochastic derivation, optimality | none | NOT_RUN | |
 | Physical correspondence | none | NOT ESTABLISHED | |
 
@@ -83,7 +83,7 @@ Freeze manifest of the recorded run: `6838524de42317227d0b5b373967c31784473f119e
 
 ## Limits
 
-- `ChallengeT.lean` is extracted from the statement lines of the proof file. That it says what the thesis says is a reading by the party that wrote the proofs (Claude), and is open to the author.
+- `ChallengeT.lean` is extracted from the statement lines of the proof file. That it says what the thesis says is a reading by the party that wrote the proofs (Claude), and is now confirmed by the author in a recipient-relayed reading.
 - The expected outcomes follow the accepted 001C registration and were fixed before the SDK workspace ran. An exploratory workspace and RV run in the same session preceded the recorded run, with the same outcomes.
 - All engines read one export from one exporter; Mathlib came from its public cache.
 - OxiLean and Nanoda were built in this session from the pinned sources. Their executable digests differ from those of the VPS installation, which establishes neither identity nor difference of behaviour.
@@ -96,11 +96,17 @@ Freeze manifest of the recorded run: `6838524de42317227d0b5b373967c31784473f119e
 
 ## Independent VPS acceptance
 
-The single command is in [`README.md`](README.md). Work stops here until Dan Hawkley has run it.
+The single command is in [`README.md`](README.md). Dan Hawkley completed the independent VPS replay; see the published evidence below.
+
+## Author response and follow-up
+
+Holder accepted all ten readings, confirmed the omitted v > 0 scope phrase for the journal version and agreed the Task 10 criterion wording needs correction without changing the frozen preregistration. He welcomes the derived remark and clarified that the below-floor conclusion applies only to the optimal filter, not the relay. He also supplied a Gaussian-process argument for single-observation optimality and no smoother improvement at matched correlation time; see [separate follow-up](MATCHED_VARIANCE_REMARK.md). This argument is not included in the accepted 46 Lean statements; no stochastic or physical requirement is upgraded. The next agreed task remains Lemma 7.6a.
+
+The [reconciliation helper](scripts/reconcile_author_reading.py) uses the accepted VPS exports and adds a separate human reading. It does not rebuild Lean or regenerate exports.
 
 ## AI disclosure
 
-Claude (Anthropic) wrote the registration, Lean files, scripts, registers and this report, and ran the developer commands at the direction of Dan Hawkley.
+Claude (Anthropic) wrote the registration, Lean files, scripts, registers and this report, and ran the developer commands at the direction of Dan Hawkley. Dan operated the independent VPS replay; ChatGPT prepared the author-reading summary, follow-up note and reconciliation helper.
 
 ## Independent VPS acceptance evidence
 
@@ -114,4 +120,4 @@ Manifest SHA-256:
 `b6f81815587cd81b999b1f3610ba4003e1e91c8577a3deb918764ab05c586f7f`.
 
 Eight requirements VERIFIED_PASS; K2-R09 CLAIMED_PASS
-pending author reading. Overall RLT-RV remains INCOMPLETE.
+in the original sealed matrix. The author now confirms all ten readings; separate RV import/reconciliation pending. Overall RLT-RV remains INCOMPLETE.
