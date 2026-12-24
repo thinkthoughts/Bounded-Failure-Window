@@ -1,0 +1,74 @@
+{
+ "format": "rlt-kf-001d/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, version 1.1, CC BY 4.0",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "d2e68b4b247b2fd615e78ebad6392014fa357502",
+ "files": [
+  {
+   "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea"
+  },
+  {
+   "path": "thesis/Thesis_Draft_full.md",
+   "sha256": "f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1"
+  }
+ ],
+ "markdown": [
+  {
+   "id": "S-3.1",
+   "line": 314,
+   "text": [
+    "**Proposition 3.1 (stationary variance).** Here ξ\\_s is white noise of intensity 1/Π and ξ\\_sim white noise of intensity 2Σ",
+    "The equation is exactly the error equation of a constant-gain filter for a hidden Ornstein–Uhlenbeck state"
+   ]
+  }
+ ],
+ "pdf_passages": [
+  {
+   "id": "S-3.1-EQ",
+   "page": 24,
+   "printed": 14,
+   "text": [
+    "𝑥̇ = −(𝜆 + 𝐺) 𝑥 + 𝐺 𝜉𝑠 + 𝜉sim ,"
+   ]
+  },
+  {
+   "id": "S-3.1",
+   "page": 24,
+   "printed": 14,
+   "text": [
+    "Proposition 3.1 (stationary variance). Here ξs is white noise of intensity 1/Π, and ξsim is white noise of intensity 2Σ.",
+    "tends to the high-precision limit H = Σ/(λ + G∞ ) < F."
+   ]
+  },
+  {
+   "id": "S-3.1-OU",
+   "page": 24,
+   "printed": 14,
+   "text": [
+    "dx = −λx dt + √(2Σ) dW, whose stationary variance is the floor F = Σ/λ.",
+    "of a constant-gain filter for a hidden Ornstein–Uhlenbeck state."
+   ]
+  },
+  {
+   "id": "S-3.1-PF",
+   "page": 24,
+   "printed": 14,
+   "text": [
+    "intensity D = G2 /Π + 2Σ. Its stationary variance is D/(2λG ), which is the formula above."
+   ]
+  }
+ ],
+ "register": {
+  "path": "classification/Appendix_A_Register.md",
+  "contains": "| 3.1 | Proposition | Stationary variance; constant-gain filter equivalence | `stationary-variance` | T1, T2 | proved |"
+ },
+ "requirement": {
+  "path": "rlt-kf-001/rlt/requirements.json",
+  "contains": "{\"id\": \"KF-R09\", \"title\": \"Proposition 3.1 as a statement about the stochastic relay\", \"mandatory\": false}"
+ },
+ "author_reading": {
+  "path": "rlt-kf-003/AUTHOR_READING.md",
+  "contains": "Integrated observation is intended"
+ }
+}
