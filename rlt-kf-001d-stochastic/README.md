@@ -13,7 +13,7 @@ The command is added with the recorded run.
 | Scope | Content | Time | Memory | Disk |
 |---|---|---|---|---|
 | `--core` | sources, independent check, Lean build, axiom audit, controls, `leanchecker`, exports | added with the recorded run | about 4 GB | about 12 GB |
-| none | the same, and the direct replay by OxiLean and Nanoda, one export per process | added with the recorded run | about 4 GB; engines peak near 1.5 GB | about 12 GB |
+| none | the same, and the direct replay by OxiLean and Nanoda, one export per process | added with the recorded run | about 4 GB; engines peak near 1.8 GB | about 12 GB |
 
 Times are from a two-core machine and include the Mathlib cache download. The engines run under a 4 GiB address-space limit each. The memory-heavy steps of 003 (RLT's own export reader) are left out: full SDK and RLT-RV integration is deferred by agreement, and `rlt/` holds the prepared registration, requirements and claims. A step that is killed, times out or is not run makes the overall line `INCONCLUSIVE`: no verdict.
 

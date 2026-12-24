@@ -88,8 +88,9 @@ step("08-print-axioms", ["lake", "env", "lean", "../controls/PrintAxioms.lean"],
 step("09-failing-scripts", [PY, "-I", KT / "scripts/run_controls.py"], cwd=LEAN, expect=[r"^RESULT PASS$"])
 prefix = subprocess.run(["lake", "env", "lean", "--print-prefix"], cwd=LEAN, capture_output=True, text=True).stdout.strip() \
     if shutil.which("lake") else ""
-step("10-leanchecker", ["lake", "env", f"{prefix}/bin/leanchecker", *(f"RltKf001D.{m}" for m in (
-    "Pathwise", "Moments", "Law", "Relay", "Existence", "Controls"))], cwd=LEAN)
+# One module per process: all six in one process peaked near 5.7 GB and were killed on an 8 GB machine.
+for letter, m in zip("abcdef", ("Pathwise", "Moments", "Law", "Relay", "Existence", "Controls")):
+    step(f"10{letter}-leanchecker-{m.lower()}", ["lake", "env", f"{prefix}/bin/leanchecker", f"RltKf001D.{m}"], cwd=LEAN)
 step("11-challenge-build", ["lake", "build", "ChallengeD", "ChallengeDWrong", "ChallengeDCarriers"], cwd=LEAN,
      expect=[r"declaration uses `sorry`", r"^Build completed successfully"])
 step("12a-challenge-generated", [PY, "-I", KT / "scripts/make_challenge.py"], expect=[rf"wrote ChallengeD\.lean with {len(TARGETS)} statements"])

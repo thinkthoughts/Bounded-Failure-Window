@@ -1,0 +1,21 @@
+source commit 28af375e2cdfa7c68a0bd25007b3ddb71433377e; stopped by hand after step 12b because step 10 had been killed
+PASS     01-branch-and-baseline (0.4 s)
+PASS     02-sources (0.2 s)
+PASS     03-independent-check (14.2 s)
+PASS     04-lean-version (28.2 s)
+PASS     05-mathlib-cache (87.5 s)
+PASS     06a-manifest-unchanged (0.1 s)
+PASS     06b-manifest-matches-001b (0.1 s)
+PASS     07-lean-build (97.2 s)
+PASS     08-print-axioms (6.7 s)
+PASS     09-failing-scripts (72.8 s)
+KILLED   10-leanchecker (40.9 s)
+PASS     11-challenge-build (37.7 s)
+PASS     12a-challenge-generated (0.1 s)
+PASS     12b-challenge-unchanged (0.3 s)
+
+used-MB largest-process-RSS-kB name (last samples of the peak)
+4666 4557624 leanchecker
+5326 5146828 leanchecker
+6290 5389992 leanchecker
+6907 5721764 leanchecker
