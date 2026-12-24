@@ -21,6 +21,8 @@ It passes with 23 steps PASS and a closing line that begins `exit 0`. It keeps l
 | `--core` | sources, independent check, Lean build, axiom audit, controls, `leanchecker`, exports | about 11 min | about 5 GB | about 12 GB |
 | none | the same, and the direct replay by OxiLean and Nanoda, one export per process | about 33 min | about 5 GB for Lean; engines peak near 1.8 GB | about 12 GB |
 
+**Python 3.10 or later** is needed for every script; 3.10.12 and 3.13.18 are tested (finding KF-001D-F01, [`r1/`](r1/)).
+
 Times are from a two-core machine and include the Mathlib cache download. The engines run under a 4 GiB address-space limit each. The memory-heavy steps of 003 (RLT's own export reader) are left out: full SDK and RLT-RV integration is deferred by agreement, and `rlt/` holds the prepared registration, requirements and claims. A step that is killed, times out or is not run makes the overall line `INCONCLUSIVE`: no verdict.
 
 Lean alone: `cd rlt-kf-001d-stochastic/lean && lake exe cache get && lake build RltKf001D`.

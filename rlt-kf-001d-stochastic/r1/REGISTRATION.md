@@ -60,3 +60,6 @@ Mathematical statements and proofs, the SDK workspace, RLT-RV, `main`, Theorem 7
 ## Changes after registration
 
 None at registration.
+
+1. **R1-C4** also covers an export registered twice, through the exact comparison of names in the script; it has no control of its own.
+2. **Original script under Python 3.13**: the call exists there, so the reproduction of the finding is asserted under 3.10 only.

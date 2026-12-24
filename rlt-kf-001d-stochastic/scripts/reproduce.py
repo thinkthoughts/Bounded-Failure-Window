@@ -1,7 +1,7 @@
 """RLT-KF-001D: reproduce every step from a clean clone and write one log per step.
 
 Usage (from anywhere):  python3 rlt-kf-001d-stochastic/scripts/reproduce.py OUT_DIR [--core]
-Needs git and elan on PATH. With --core: sources, independent check, Lean, axioms, controls, exports. Without it, also the
+Needs Python 3.10 or later, and git and elan on PATH. With --core: sources, independent check, Lean, axioms, controls, exports. Without it, also the
 direct replay by OxiLean and Nanoda, one export in one process at a time; that needs RLT_SDK_PYTHON (rlt-sdk 0.1.0.dev3),
 RLT_SDK_OXILEAN_VERIFY and RLT_SDK_NANODA_PERDECL. The RLT SDK workspace and RLT-RV are deferred by agreement and have no step here.
 
@@ -70,7 +70,11 @@ def step(name, argv, cwd=ROOT, timeout=3600, expect=None, env=None, skip=None):
 
 
 PY = sys.executable
+if sys.version_info < (3, 10):
+    sys.exit("Python 3.10 or later is needed")
+print(f"Python {platform.python_version()}", flush=True)
 step("01-branch-and-baseline", [PY, "-I", KT / "scripts/check_upstream.py"], expect=[r"^RESULT PASS$"])
+step("01r-seals-unchanged", [PY, "-I", KT / "r1/check_seals.py"], expect=[r"^RESULT PASS$"])
 step("02-sources", [PY, "-I", KT / "sources/check_sources.py"], expect=[r"^RESULT PASS$"])
 step("03-independent-check", [PY, "-I", KT / "symbolic/relay_independent.py"], expect=[r"^RESULT PASS$"])
 
@@ -97,6 +101,8 @@ step("12a-challenge-generated", [PY, "-I", KT / "scripts/make_challenge.py"], ex
 step("12b-challenge-unchanged", ["git", "diff", "--exit-code", "--", "rlt-kf-001d-stochastic/lean"])
 step("13-exports", [PY, KT / "scripts/export.py", EXPORTS], cwd=LEAN)
 step("14-exports-registered", [PY, "-I", KT / "scripts/check_exports.py", EXPORTS], expect=[r"^RESULT PASS$"])
+step("14r-export-check-regression", [PY, "-I", KT / "r1/regression.py", EXPORTS],
+     expect=[r"^PASS  R1-C5b", r"^RESULT PASS$"])
 
 if not CORE:
     need = ("RLT_SDK_PYTHON", "RLT_SDK_OXILEAN_VERIFY", "RLT_SDK_NANODA_PERDECL")
