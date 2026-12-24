@@ -14,7 +14,7 @@
 | Causal version at each t (Theorem 7.2's inequality, for a target f(s)) | PROVED, for Y′ and for Y_θ₁ |
 | **Theorem 7.6** | **unverified**: one arrow of its proof and (i) ⇒ (iv) are established |
 
-The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. Awaiting: John Holder's reading ([`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md)) and Dan Hawkley's independent VPS acceptance.
+The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. Pending: John Holder's reading ([`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md)) Dan Hawkley's independent VPS acceptance has passed all 20 registered engine-scope stages.
 
 ## Answers to the seven questions
 
@@ -69,3 +69,17 @@ One command, 15 to 40 minutes, about 15 GB of disk and 6 GB of free memory: more
 ```
 
 Accept when the last `REPRODUCTION` line reads `REPRODUCTION PASS (scope engines, commit 89be11ad5d4b, 0 local changes)` with 20 steps PASS and the closing line begins `exit 0`. On a machine with 14 GB available, leave out `--engines` to add the SDK workspace and RLT-RV. Commits after `89be11a` add only this report and `evidence/`.
+
+## Published independent VPS acceptance
+
+Clean source: `89be11ad5d4b17fe51409fb045e474d93a852b68`.
+
+Engine scope: 20/20 PASS, zero local changes, exit 0.
+
+[Sealed VPS evidence](evidence/vps-acceptance/).
+
+Manifest SHA-256:
+`992a3b77826e31b97f11a6af83208cc5711e142b707621f638604e1b9741c5af`.
+
+Full RLT SDK workspace, RLT-RV reconciliation and author
+reading remain outstanding. Theorem 7.6 remains unverified.

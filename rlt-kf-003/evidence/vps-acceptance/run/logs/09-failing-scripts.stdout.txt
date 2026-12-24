@@ -1,0 +1,13 @@
+PASS  FS01_true_statement_failed_script.lean: exit 1, Lean rejection, statement true (GL-L2)
+        error: Application type mismatch: The argument
+PASS  FS02_false_statement_rejected.lean: exit 1, Lean rejection, statement false (NC-G06)
+        error: Application type mismatch: The argument
+PASS  FS03_missing_hypothesis_rejected.lean: exit 1, Lean rejection, statement false (NC-G01)
+        error: Application type mismatch: The argument
+PASS  AX01_sorry.lean: exit 1, audit refusal, statement false (NC-G06)
+        error: AUDIT FAIL: RLT.KF003.ax01 depends on sorryAx
+PASS  AX02_new_axiom.lean: exit 1, audit refusal, statement false (NC-G06)
+        error: AUDIT FAIL: RLT.KF003.ax02 depends on RLT.KF003.wrong_direction
+        error: AUDIT FAIL: RLT.KF003.wrong_direction is a declared axiom
+        error: AUDIT FAIL: RLT.KF003.wrong_direction depends on RLT.KF003.wrong_direction
+RESULT PASS

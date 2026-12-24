@@ -1,0 +1,15 @@
+PASS  thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf sha256 d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea
+PASS  MD5 and size equal the values recorded from Zenodo record 23755886
+PASS  thesis/Thesis_Draft_full.md sha256 f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1
+PASS  thesis/Thesis_Draft_full.md does not contain '7.6a'
+PASS  published v1.0, doi:10.5281/zenodo.23439075: sha256 3484684841e0bc089f4396b47c98cd5f46826cffbe0a3f17a0576c42e58cfcec
+PASS  repository register row 7.6a: to-verify
+PASS  S-7.1-DEF PDF page 54 (printed 44)
+PASS  S-7.2-PF PDF page 54 (printed 44)
+PASS  S-7.6a PDF page 55 (printed 45)
+PASS  S-7.6a-PF PDF page 56 (printed 46)
+PASS  S-7.6-USE PDF page 56 (printed 46)
+PASS  S-7.6-LEVY PDF page 56 (printed 46)
+PASS  S-7.6a-STATUS PDF page 58 (printed 48)
+PASS  S-8-OPEN PDF page 65 (printed 55)
+RESULT PASS

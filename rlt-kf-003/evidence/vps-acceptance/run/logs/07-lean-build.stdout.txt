@@ -1,0 +1,96 @@
+✔ [18447/18459] Built RltKf003.CarrierCmd (9.9s)
+⚠ [18449/18459] Built RltKf003.Garbling (45s)
+warning: RltKf003/Garbling.lean:222:39: Variable name `iΩ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _iΩ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RltKf003/Garbling.lean:222:84: Variable name `hμ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18451/18459] Built RltKf003.Carriers (6.8s)
+✔ [18453/18459] Built RltKf003.Controls (8.2s)
+ℹ [18455/18459] Built RltKf003.Audit (34s)
+info: RltKf003/Audit.lean:42:0: THEOREM RLT.KF003.CausalGarbling.garbled AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.le_sup AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.noise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.obs AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.restrict AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.signal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.CausalGarbling.toGarbling AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.fair_apply AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.half_fst AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.half_snd AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.half_xor AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.indep_fst_snd AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.indep_nil AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.indep_of_table AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.indep_xor_fst AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.indep_xor_snd AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.instIsProbabilityMeasureProdBoolFair AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.integral_fair AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.known AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.le_all AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.meas AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.memLp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.mse_determined AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.mse_known AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.mse_unknown AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG01_pairwise_independence AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG02_pairwise_condExp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG03_measurability AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG04_marginal_laws AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG05_single_time_laws AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG06_direction AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG07_strict AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG08_target AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG09_causality AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.ncG10_estimator AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.not_ge AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.pcG1_strict_garbling AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.quarter AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Controls.sig_comp_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.garbled AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.le_sup AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.noise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.obs AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.Garbling.signal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.causal_mse_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.causal_transferred AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.causal_two_sided AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_comp_map AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_eq_projection AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_obs_noise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_sup_eq_of_inter AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_sup_of_condIndep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condExp_sup_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.condIndep_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.inter_indicator AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.lemma76a_ae AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.lemma76a_core AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.lemma76a_printed AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.lemma76a_transferred AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.markov_mse_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.measurable_path AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_antitone AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_comp_map AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_eq_iff AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_eq_of_law AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_gap AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_le_of_measurable AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.mse_pythagoras AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.obsField_univ AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.residual_orthogonal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.setIntegral_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.sig_path AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.sig_prodMk AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF003.sig_restrict AXIOMS [Classical.choice, Quot.sound, propext]
+AUDIT PASS: 142 constants, 76 theorems, permitted axioms only
+✔ [18457/18459] Built RltKf003 (4.9s)
+Build completed successfully (18459 jobs).
