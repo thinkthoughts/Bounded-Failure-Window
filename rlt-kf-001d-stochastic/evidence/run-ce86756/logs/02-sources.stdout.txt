@@ -1,0 +1,11 @@
+PASS  thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf sha256 d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea
+PASS  thesis/Thesis_Draft_full.md sha256 f8d0b94a632b3b91ac04579d925b1409abcb694772fdf63b95ce0cabc52111d1
+PASS  S-3.1 Markdown line 314
+PASS  register: classification/Appendix_A_Register.md
+PASS  requirement: rlt-kf-001/rlt/requirements.json
+PASS  author_reading: rlt-kf-003/AUTHOR_READING.md
+PASS  S-3.1-EQ PDF page 24 (printed 14)
+PASS  S-3.1 PDF page 24 (printed 14)
+PASS  S-3.1-OU PDF page 24 (printed 14)
+PASS  S-3.1-PF PDF page 24 (printed 14)
+RESULT PASS

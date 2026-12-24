@@ -1,0 +1,13 @@
+PASS  FS01_true_statement_failed_script.lean: exit 1, Lean rejection, statement true (KD-F1)
+        error: unsolved goals
+PASS  FS02_missing_independence_rejected.lean: exit 1, Lean rejection, statement false (NC-D01)
+        error: Application type mismatch: The argument
+PASS  FS03_missing_stability_rejected.lean: exit 1, Lean rejection, statement unproved in this form
+        error: Application type mismatch: The argument
+PASS  AX01_sorry.lean: exit 1, audit refusal, statement false (NC-D02)
+        error: AUDIT FAIL: RLT.KF001D.ax01 depends on sorryAx
+PASS  AX02_new_axiom.lean: exit 1, audit refusal, statement false (NC-D02)
+        error: AUDIT FAIL: RLT.KF001D.ax02 depends on RLT.KF001D.wrong_formula
+        error: AUDIT FAIL: RLT.KF001D.wrong_formula is a declared axiom
+        error: AUDIT FAIL: RLT.KF001D.wrong_formula depends on RLT.KF001D.wrong_formula
+RESULT PASS
