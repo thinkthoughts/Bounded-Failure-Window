@@ -1,0 +1,11 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KD-R01", "title": "The registered source is the published v1.1 PDF, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Holder_2026_Shape_Classification_of_Failure-Sets.pdf"]},
+  {"id": "KD-R02", "title": "The error equation of the constant-gain filter follows from the hidden state and the integrated observation", "mandatory": true},
+  {"id": "KD-R03", "title": "Finite-time mean, variance and law of the error from two independent Brownian motions", "mandatory": true},
+  {"id": "KD-R04", "title": "Existence and uniqueness of the stationary law; its variance is the printed formula (Proposition 3.1; addresses KF-R09)", "mandatory": true},
+  {"id": "KD-R05", "title": "The two printed limits and the uncorrected floor", "mandatory": true},
+  {"id": "KD-R06", "title": "The model exists for all parameters", "mandatory": true},
+  {"id": "KD-R07", "title": "The registered statements and controls hold under an independent computation", "mandatory": true},
+  {"id": "KD-R08", "title": "The model file and ChallengeD.lean state what section 3.1 states (a reading)", "mandatory": true},
+  {"id": "KD-R09", "title": "A physical sensor or filter follows the relay equation", "mandatory": false}]}

@@ -104,3 +104,13 @@ Lean 4.37.0, Mathlib `b19a33db`; axiom audit; `leanchecker`; admitted challenge 
 ## Changes after registration
 
 None at registration.
+
+No target, premise, classification rule or control was removed or weakened.
+
+1. **Statements per row.** The 22 rows are 28 Lean statements: some rows are stated for a general noise and again for the filter. `error_variance` and `tendsto_error_variance` need only λ + G ≠ 0 or > 0, so they also cover −λ < G < 0.
+2. **NC-D04** is stated for every initial law and every a ≤ 0 (`no_stationary`, in `Law.lean`), with the bound D·t on the variance from the noise (`le_noiseVar`).
+3. **NC-D02, NC-D03** are stated as "f is the stationary variance of every admissible filter" (`IsStationaryVariance`), which the printed formula satisfies and the altered ones fail.
+4. **Independent program.** For NC-D07 and NC-D08 it checks the arithmetic of the argument, which is all a finite computation can do there. It adds three partial correlations for KD-N1.
+5. **Exports** have about 450 MB, twice those of 003. Statement correspondence rests on OxiLean's comparison. RLT's own statement digests are NOT_RUN: its reader needed 6 GB for 240 MB in 003.
+6. **RLT-RV files.** The SDK registration, requirements and claims are prepared. The runners are left to the integration stage, where they can be tested.
+7. **First engine trial: one step failed.** OxiLean found 27 of 28 statements and 52,825 of 52,828 supporting records identical to the challenge file. The differences were names only: an anonymous binder in `tendsto_law`, whose hidden name contains the module name, and the generated lemma for the numeral 2 inside `errorNoise`, named after the first definition of its file that uses it. The binder is now named, and `errorNoise` stands beside `ouVar`. Log: `evidence/failed-runs/engine-trial-1.log`.

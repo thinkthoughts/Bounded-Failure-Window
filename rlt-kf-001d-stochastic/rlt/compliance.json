@@ -1,0 +1,11 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "KD-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "KD-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Relay.lean"]},
+  {"requirement": "KD-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Law.lean"]},
+  {"requirement": "KD-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Relay.lean"]},
+  {"requirement": "KD-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Relay.lean"]},
+  {"requirement": "KD-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Existence.lean"]},
+  {"requirement": "KD-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/relay_independent.py"]},
+  {"requirement": "KD-R08", "status": "PASS", "basis": "READ", "evidence": ["evidence/MODEL_CORRESPONDENCE.md"]},
+  {"requirement": "KD-R09", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/MODEL_CORRESPONDENCE.md"]}]}
