@@ -14,7 +14,7 @@
 | Causal version at each t (Theorem 7.2's inequality, for a target f(s)) | PROVED, for Y′ and for Y_θ₁ |
 | **Theorem 7.6** | **unverified**: one arrow of its proof and (i) ⇒ (iv) are established |
 
-The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. Pending: John Holder's reading ([`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md)) Dan Hawkley's independent VPS acceptance has passed all 20 registered engine-scope stages.
+The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. Pending: John Holder's reading ([`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md)). Dan Hawkley's independent VPS acceptance has passed all 20 registered engine-scope stages.
 
 ## Answers to the seven questions
 
