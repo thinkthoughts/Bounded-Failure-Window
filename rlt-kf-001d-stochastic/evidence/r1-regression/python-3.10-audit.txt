@@ -1,0 +1,20 @@
+vermin 1.9.3, target 3.10 and later, python files of the package at 09b70521d095ba5209a862dad1d1571f3184f81c
+Detecting python files..
+Analyzing 15 files using 2 processes..
+!2, 3.8      /home/claude/cc/src/rlt-kf-001d-stochastic/r1/check_seals.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/r1/regression.py
+!2, 3.8      /home/claude/cc/src/rlt-kf-001d-stochastic/rlt/engine_replay.py
+!2, 3.6      /home/claude/cc/src/rlt-kf-001d-stochastic/rlt/make_registration.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/rlt/record_backends.py
+!2, 3.8      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/check_exports.py
+!2, 3.6      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/check_manifest.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/check_upstream.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/export.py
+!2, 3.8      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/make_challenge.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/reproduce.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/run_controls.py
+~2, ~3       /home/claude/cc/src/rlt-kf-001d-stochastic/scripts/targets.py
+!2, 3.7      /home/claude/cc/src/rlt-kf-001d-stochastic/sources/check_sources.py
+!2, 3.6      /home/claude/cc/src/rlt-kf-001d-stochastic/symbolic/relay_independent.py
+Minimum required versions: 3.8
+Incompatible versions:     2.x

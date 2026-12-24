@@ -1,0 +1,21 @@
+PASS  R1-C1 correct exports accepted
+PASS  R1-C2 one byte changed: 4 of 4 rejected, the file named
+PASS  R1-C2 one byte appended: 4 of 4 rejected, the file named
+PASS  R1-C2 truncated: 4 of 4 rejected, the file named
+PASS  R1-C3 missing export: 4 of 4 rejected, the file named
+PASS  R1-C4 registered digest too short: 4 of 4 rejected
+PASS  R1-C4 registered digest too long: 4 of 4 rejected
+PASS  R1-C4 registered digest non-hexadecimal: 4 of 4 rejected
+PASS  R1-C4 registered digest uppercase: 4 of 4 rejected
+PASS  R1-C4 registered digest empty: 4 of 4 rejected
+PASS  R1-C4 registered digest null: 4 of 4 rejected
+PASS  R1-C4 registered digest surrounding space: 4 of 4 rejected
+PASS  R1-C4 registered digest trailing newline: 4 of 4 rejected
+PASS  R1-C4 export left out of the register: 4 of 4 rejected
+PASS  R1-C4 empty register rejected
+PASS  R1-C5 the independent implementation reproduces 3 published vectors
+PASS  R1-C5a streaming digest = FIPS 180-4 implementation: 14 of 14 sizes, 0 to 1048577 bytes
+INFO  the original script at 76c22b9: exit 0; this Python has hashlib.file_digest, so the finding is invisible here
+PASS  R1-C5b streaming digest = coreutils sha256sum: 4 of 4 real exports
+R1-C6 executed under Python 3.13.18 (CPython)
+RESULT PASS

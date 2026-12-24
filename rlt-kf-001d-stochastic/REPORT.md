@@ -2,6 +2,8 @@
 
 24 December 2026. Implementer: Claude, for Dan Hawkley. Source commit of the recorded run: `ce86756ec8dd26fa246c61ebdeeb20c68a42332b`. Registration commit, before any proof: `f0d3f899d9314918c1aaed74a954698866637f18`.
 
+> **Added in R1, 24 December 2026.** This report describes the developer run at `ce86756`, on Python 3.13. The independent VPS run at `ce86756` ended **FAIL, 22 of 23**, for a Python 3.10 incompatibility in one checking script (KF-001D-F01); a **separate** supplementary digest check passed 4 of 4. The correction and the current acceptance command are in [`r1/REPORT.md`](r1/REPORT.md); the command at the end of this page is kept as the record of the first run.
+
 ## Result
 
 **KF-R09: PROVED, for the stated model.** From a hidden Ornstein–Uhlenbeck state, its integrated noisy observation and a constant-gain filter, all driven by two independent Brownian motions, Lean derives the error equation, its finite-time law, its one stationary law N(0, σ²), and

@@ -1,0 +1,20 @@
+PASS  against 76c22b9ed40d: 6 files added or changed, 0 of them frozen
+PASS  git object of lean: 85fe8bb060062b605580bf65594f1c6d03a595e4
+PASS  git object of rlt/registration.json: ba23a8b98b61d9c1e31a5f11af9b5cc957d4fe5f
+PASS  git object of REGISTRATION.md: f8d8befa1d7c8b9016967d151f876721b810a8cf
+PASS  git object of evidence/vps-acceptance: 0a3b24feb28905d146156d48920d8ab05afaf4fa
+PASS  git object of evidence/run-ce86756: f8cb013dbee047fbb8046545a2be686e7877c256
+PASS  rlt-kf-001/evidence/author-reconciliation/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-001/evidence/run-838505c/SHA256SUMS: 57 of 57 files verify
+PASS  rlt-kf-001/evidence/vps-acceptance/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-001c/evidence/run-72a5c93/SHA256SUMS: 66 of 66 files verify
+PASS  rlt-kf-001c/evidence/vps-acceptance/SHA256SUMS: 62 of 62 files verify
+PASS  rlt-kf-001d-stochastic/evidence/run-ce86756/SHA256SUMS: 52 of 52 files verify
+PASS  rlt-kf-001d-stochastic/evidence/vps-acceptance/SHA256SUMS: 57 of 57 files verify
+PASS  rlt-kf-002/evidence/author-reconciliation/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-002/evidence/run-9292324/SHA256SUMS: 78 of 78 files verify
+PASS  rlt-kf-002/evidence/vps-acceptance/SHA256SUMS: 82 of 82 files verify
+PASS  rlt-kf-003/evidence/run-89be11a/SHA256SUMS: 46 of 46 files verify
+PASS  rlt-kf-003/evidence/vps-acceptance/SHA256SUMS: 48 of 48 files verify
+PASS  manifest of the original VPS evidence: 7c9301e51ada2016fbdc5d570a045322ce6d71d4e7c1e4141dce0518100b45f2
+RESULT PASS
