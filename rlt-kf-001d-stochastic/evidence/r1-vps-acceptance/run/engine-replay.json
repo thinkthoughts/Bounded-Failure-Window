@@ -1,0 +1,109 @@
+{
+ "format": "rlt-kf-001d/engine-replay/1",
+ "scope": "direct engine runs, not an RLT SDK result",
+ "runs": {
+  "oxilean solution": {
+   "exit": 0,
+   "sha256": "1146eab5a22d8976978c885453de694332b8574dc4b04491e227e8731ad14765",
+   "verdicts": {
+    "verified": 60060
+   },
+   "totals": {
+    "verified": 60060,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 185023
+   },
+   "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+   }
+  },
+  "nanoda solution": {
+   "exit": 0,
+   "sha256": "1146eab5a22d8976978c885453de694332b8574dc4b04491e227e8731ad14765",
+   "verdicts": {
+    "verified": 62320
+   },
+   "disagreements": [],
+   "only_oxilean": 0
+  },
+  "oxilean controls": {
+   "exit": 0,
+   "sha256": "84d6726e6169e1ecafbb279543a0a2139b563280c3fea47f1724f12deb2c7a15",
+   "verdicts": {
+    "verified": 58698
+   },
+   "totals": {
+    "verified": 58698,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 168854
+   },
+   "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+   }
+  },
+  "nanoda controls": {
+   "exit": 0,
+   "sha256": "84d6726e6169e1ecafbb279543a0a2139b563280c3fea47f1724f12deb2c7a15",
+   "verdicts": {
+    "verified": 60942
+   },
+   "disagreements": [],
+   "only_oxilean": 0
+  },
+  "compare solution with challenge": {
+   "exit": 0,
+   "established": true,
+   "statements": {
+    "identical": 28
+   },
+   "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "forbidden_axioms": [],
+   "challenge_declarations": 52828,
+   "challenge_identical": 52827,
+   "closure_size": 60032
+  },
+  "compare solution with challenge-wrong": {
+   "exit": 3,
+   "established": false,
+   "statements": {
+    "differs": 1
+   },
+   "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "forbidden_axioms": [],
+   "challenge_declarations": 52773,
+   "challenge_identical": 52772,
+   "closure_size": 58059
+  },
+  "compare challenge with challenge": {
+   "exit": 3,
+   "established": false,
+   "statements": {
+    "identical": 28
+   },
+   "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+   ],
+   "forbidden_axioms": [
+    "sorryAx"
+   ],
+   "challenge_declarations": 52828,
+   "challenge_identical": 52828,
+   "closure_size": 52798
+  }
+ }
+}

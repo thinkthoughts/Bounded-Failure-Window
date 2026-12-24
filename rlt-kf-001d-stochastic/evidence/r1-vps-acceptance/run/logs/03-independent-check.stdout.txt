@@ -1,0 +1,23 @@
+PASS  1. Lyapunov equation of (s, r): Var(r - s) equals the printed formula in 108 of 108 exact cases
+PASS  1. the hidden state alone has stationary variance Σ/λ
+PASS  2. finite-time variance of KD-V2, 12 cases, largest difference 1.3e-29
+PASS  2. convergence to the formula, by the factor e^{-2(λ+G)} per unit of time
+PASS  3. discretised mild formula converges to D(1 - e^(-2at))/(2a) at first order: 5.0e-03, 2.5e-03, 1.3e-03, 6.3e-04
+PASS  4. simulation, 20000 paths, t = 0.5: mean 0.3635 (KD-V1 0.3679), variance 0.5506 (KD-V2 0.5404)
+PASS  4. simulation, 20000 paths, t = 1.0: mean 0.1444 (KD-V1 0.1353), variance 0.6137 (KD-V2 0.6136)
+PASS  4. simulation, 20000 paths, t = 3.0: mean 0.0070 (KD-V1 0.0025), variance 0.6202 (KD-V2 0.6250)
+PASS  NC-D01 one noise in both places: variance 0, formula 1/2
+PASS  KD-N1 correlation -1: variance 1
+PASS  KD-N1 correlation -1/2: variance 3/4
+PASS  KD-N1 correlation 1/2: variance 1/4
+PASS  NC-D02 D/a gives 2, the pair gives 1
+PASS  NC-D02 intensity Σ gives 1/2, the pair gives 1
+PASS  NC-D03 G/Π gives 2/3, the pair gives 1
+PASS  NC-D03 G²Π gives 1, the pair gives 5/8
+PASS  NC-D04 λ + G = -1/2: variance 3.9, 14.4, 120.6 at t = 1, 2, 4, at least D·t
+PASS  NC-D05 variance at t = 1: 0.8647 from x0 = 0, 1.0000 from variance 1
+PASS  NC-D06 x0 = W(1): variance 1.0328 at t = 1, KD-V2 would give 0.5677
+PASS  NC-D07 mean square of (W(t+h) - W(t))/h is 1/h
+PASS  NC-D08 C·h² < h at h = 1/(2(C+1)): no bounded second moment suffices
+PASS  an altered formula is rejected
+RESULT PASS

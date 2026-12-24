@@ -1,0 +1,7 @@
+Linux srv838187 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+Python 3.10.12
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       795Mi       2.2Gi       0.0Ki        12Gi        14Gi
+Swap:          8.0Gi       304Mi       7.7Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  171G   24G  89% /

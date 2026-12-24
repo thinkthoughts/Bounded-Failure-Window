@@ -1,0 +1,202 @@
+✔ [18451/18477] Built RltKf001D.CarrierCmd (7.6s)
+✔ [18453/18477] Built RltKf001.NormalForm (8.2s)
+✔ [18455/18477] Built RltKf001.NegativeControls (3.4s)
+✔ [18457/18477] Built RltKf001D.Pathwise (13s)
+✔ [18459/18477] Built RltKf001C.Envelope (7.0s)
+✔ [18461/18477] Built RltKf001D.Moments (10s)
+⚠ [18463/18477] Built RltKf001D.Law (10s)
+warning: RltKf001D/Law.lean:69:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:91:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: RltKf001D/Law.lean:194:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:195:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:247:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:258:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:269:81: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:315:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18465/18477] Built RltKf001D.Relay (5.8s)
+⚠ [18467/18477] Built RltKf001D.Existence (6.7s)
+warning: RltKf001D/Existence.lean:242:47: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:278:80: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:314:18: Variable name `mΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18469/18477] Built RltKf001D.Carriers (5.4s)
+✔ [18471/18477] Built RltKf001D.Controls (7.5s)
+ℹ [18473/18477] Built RltKf001D.Audit (18s)
+info: RltKf001D/Audit.lean:43:0: THEOREM RLT.KF001D.Controls.ncD01_correlated AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD02_factor_two AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD02_process_intensity AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD03_gain AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD03_precision AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD05_initial_dropped AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD05_not_yet_stationary AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD06_correlated_start AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD07_no_pointwise_value AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.ncD08_ordinary_noise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.not_stationaryVariance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.pcD1_printed AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.pcD2_stationary_exists AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.quotient_sq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Controls.variance_zero_fun AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Driving.cont AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Driving.cov AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Driving.mean AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Driving.memLp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Driving.version AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.IsBrownianReal.comp_preserving AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.IsSol.cont AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.IsSol.eq_mild AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.IsSol.eqn AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.IsSol.sub_eq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Relay.filter AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Relay.observation AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Relay.processNoise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Relay.sensoryNoise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.Relay.state AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.SmallCells.exists_limit AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.ae_eq_mild AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.aemeasurable_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.bdd_kernel AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.brownian_cov AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.brownian_memLp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.charFun_add_limit AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.charFun_gaussian_centred AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.charFun_map AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.charFun_map_mul AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.charFun_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.cint_mild AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.cint_sub AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.close_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.continuous_cint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.continuous_mild AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.continuous_wint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.cross_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.driving_errorNoise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.driving_of_cross AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.dyad_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.error_equation AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.error_equation_printed AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.error_variance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exists_approx AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exists_brownian AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exists_brownian_version AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exists_continuous_version AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exists_relay AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.exp_neg_mul_exp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.filter_causal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.floor_lt_of_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.fourth_nonneg AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.gaussian_errorNoise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.gaussian_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.gaussian_of_tendsto AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.grid_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.half_ratio_eq_variance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.hasDerivAt_exp_mul AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.hasDerivAt_primitive AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.indep_errorNoise AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integrable_fourth AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_exp_kernel AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_fourth AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_kernel_min AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_kernel_sq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_mul_noisePart AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_mul_noisePart_eq_zero AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_mul_wint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_noisePart AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_noisePart_sq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_noisePart_sq' AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_noisePart_sq_zero AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_noise_mul_noisePart AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.integral_split AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.law_noisePart AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.law_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.le_grid AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.le_noiseVar AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.lincomb_gaussian AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.mean_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.measurable_grid AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.measurable_joint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.memLp_joint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.memLp_joint_kernel AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.memLp_noisePart AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.memLp_wint AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.mild_congr AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.mild_eq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.mild_isSol AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.no_stationary AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.noisePart_ae AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.noiseVar_nonneg AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.proposition_3_1 AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.small_cells_ae AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.sq_integral_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.stationary_exists AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.stationary_unique AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.stationary_variance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.stationary_variance_gStar AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.stationary_variance_normal_form AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.step_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.sub_dyad_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tail_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_charFun_map AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_charFun_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_error_variance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_exp_neg AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_grid AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_law AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_mean AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_ouVar AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_variance AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_variance_floor AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.tendsto_variance_high AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.uncorrected_floor AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.variance_solution AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.wint_eq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF001D.wint_eq_setIntegral AXIOMS [Classical.choice, Quot.sound, propext]
+AUDIT PASS: 244 constants, 129 theorems, permitted axioms only
+✔ [18475/18477] Built RltKf001D (4.7s)
+Build completed successfully (18477 jobs).
