@@ -4,6 +4,8 @@
 
 > **Added in R1, 24 December 2026.** This report describes the developer run at `ce86756`, on Python 3.13. The independent VPS run at `ce86756` ended **FAIL, 22 of 23**, for a Python 3.10 incompatibility in one checking script (KF-001D-F01); a **separate** supplementary digest check passed 4 of 4. The correction and the current acceptance command are in [`r1/REPORT.md`](r1/REPORT.md); the command at the end of this page is kept as the record of the first run.
 
+> **Corrected independent VPS acceptance (24 December 2026): PASS, 25/25 stages (engine scope).** The clean replay of `09b70521d095ba5209a862dad1d1571f3184f81c` used Python 3.10.12; no local changes. Lean, leanchecker, direct OxiLean and pinned Nanoda replay passed, including export-registration and regression checks. [Sealed VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/835c0b337d1aea51b33b380bcdbadb93bf812fff/rlt-kf-001d-stochastic/evidence/r1-vps-acceptance) at publication commit `835c0b337d1aea51b33b380bcdbadb93bf812fff`; [SHA256SUMS](https://github.com/thinkthoughts/Bounded-Failure-Window/blob/835c0b337d1aea51b33b380bcdbadb93bf812fff/rlt-kf-001d-stochastic/evidence/r1-vps-acceptance/SHA256SUMS) (58/58 published artifact hashes independently matched, manifest SHA-256 `922cfd26f6bddb0260e35cb0ad6792601d946b001c4796bb79ab2343e9024aec`). This artifact check is not another computational replay. The original [22/23 FAIL record](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/76c22b9ed40dcb89e796600d86cd87ac2100e85d/rlt-kf-001d-stochastic/evidence/vps-acceptance) and separate 4/4 supplementary digest PASS remain unchanged. Author correspondence is pending (ten questions); full SDK workspace, RLT statement digests and RLT-RV are deferred/NOT_RUN. The original KF-R09 requirements matrix remains UNRESOLVED pending reconciliation; the separate mathematical classification is proved for the registered M1–M7 model, with stationary law at a single time. Theorem 7.6 and physical correspondence are not established.
+
 ## Result
 
 **KF-R09: PROVED, for the stated model.** From a hidden Ornstein–Uhlenbeck state, its integrated noisy observation and a constant-gain filter, all driven by two independent Brownian motions, Lean derives the error equation, its finite-time law, its one stationary law N(0, σ²), and
@@ -43,7 +45,7 @@ Write a = λ + G and D = G²/Π + 2Σ. Here x = ŝ − s.
 
 ## Verification
 
-Clean clone of `ce86756`: **23 of 23 steps PASS** ([`evidence/run-ce86756`](evidence/run-ce86756)).
+Developer clean clone of `ce86756`: **23 of 23 steps PASS** ([`evidence/run-ce86756`](evidence/run-ce86756)).
 
 | Check | Outcome |
 |---|---|
@@ -71,7 +73,9 @@ Finite computations support the statements; the proofs establish them. All check
 - **Outside**: optimality of G⋆ among filters, gains varying in time, coloured noise, joint laws in time, and the spectral steps of Theorem 7.6, which stays unverified.
 - Every earlier file on the branch is unchanged (step 01).
 
-## Independent VPS acceptance
+## Original VPS acceptance command (historical)
+
+For the corrected replay, use [`r1/REPORT.md`](r1/REPORT.md). The original run failed stage 14 under Python 3.10; its record is preserved above.
 
 One command, about 35 minutes on two cores, about 12 GB of disk and 6 GB of free memory. The backend paths default to those of the earlier acceptances.
 
