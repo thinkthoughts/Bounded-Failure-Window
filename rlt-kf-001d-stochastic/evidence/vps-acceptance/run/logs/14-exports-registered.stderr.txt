@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/dan/kf001d-acceptance.dalCy8/src/rlt-kf-001d-stochastic/scripts/check_exports.py", line 13, in <module>
+    got = hashlib.file_digest(open(Path(sys.argv[1]) / name, "rb"), "sha256").hexdigest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'

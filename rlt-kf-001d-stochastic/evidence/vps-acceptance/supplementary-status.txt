@@ -1,0 +1,7 @@
+Original reproduction: FAIL (22/23).
+Stage 14: Python 3.10.12 lacks hashlib.file_digest.
+Supplementary independent export verification: PASS (4/4).
+Combined registered obligations: 23/23 satisfied.
+Corrected full reproduction: NOT_RUN.
+Author correspondence: PENDING.
+Full SDK/RLT-RV: DEFERRED.
