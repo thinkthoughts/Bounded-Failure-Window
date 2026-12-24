@@ -14,7 +14,7 @@
 | Causal version at each t (Theorem 7.2's inequality, for a target f(s)) | PROVED, for Y′ and for Y_θ₁ |
 | **Theorem 7.6** | **unverified**: one arrow of its proof and (i) ⇒ (iv) are established |
 
-The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. Pending: John Holder's reading ([`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md)). Dan Hawkley's independent VPS acceptance has passed all 20 registered engine-scope stages.
+The correspondence gate passed: the repository PDF has the MD5 and size that Zenodo lists for v1.1, and each claim has one reading. John Holder accepted all eleven [author questions](AUTHOR_QUESTIONS.md); see the [recipient-relayed author reading](AUTHOR_READING.md). Dan Hawkley's independent VPS acceptance has passed all 20 registered engine-scope stages.
 
 ## Answers to the seven questions
 
@@ -33,7 +33,7 @@ The correspondence gate passed: the repository PDF has the MD5 and size that Zen
 - **Register**: title and status of 7.6a differ between the PDF's Appendix A and the repository.
 - **White components** need a stated meaning of Y_θ(u ≤ t) in the causal definition.
 
-The external audit report was unavailable here. That the printed gap is its item F-01 is an assumption, put to the author.
+The external audit report was unavailable to the implementer. Holder subsequently confirmed that the printed gap is precisely audit item F-01, without an additional discrepancy.
 
 ## Verification
 
@@ -68,7 +68,7 @@ One command, 15 to 40 minutes, about 15 GB of disk and 6 GB of free memory: more
 ( set -euo pipefail; export RLT_SDK_PYTHON="${RLT_SDK_PYTHON:-$HOME/.local/share/rlt-sdk-dev3/venv/bin/python}" RLT_SDK_OXILEAN_VERIFY="${RLT_SDK_OXILEAN_VERIFY:-$HOME/.local/share/rlt-backends/oxilean/oxilean-verify}" RLT_SDK_NANODA_PERDECL="${RLT_SDK_NANODA_PERDECL:-$HOME/rlt-sdk-003-acceptance.Oedt2K/nanoda-pinned/rlt-oxi-nanoda-perdecl}"; for f in "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL"; do test -x "$f" || { echo "missing backend: $f"; exit 2; }; done; W=$(mktemp -d "$HOME/kf003-acceptance.XXXXXX"); cd "$W"; git clone -q --branch rlt-kf-003 https://github.com/thinkthoughts/Bounded-Failure-Window src; git -C src -c advice.detachedHead=false checkout -q --detach 89be11ad5d4b17fe51409fb045e474d93a852b68; git -C src rev-parse HEAD > source-commit.txt; date -u > timestamp-utc.txt; { uname -a; free -g; } > environment.txt; sha256sum "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL" > backend-sha256.txt; rc=0; python3 src/rlt-kf-003/scripts/reproduce.py "$W/run" --engines 2>&1 | tee run.log || rc=$?; find source-commit.txt timestamp-utc.txt environment.txt backend-sha256.txt run.log run/summary.json run/backends.json run/engine-replay.json run/logs -type f 2>/dev/null | sort | xargs sha256sum > SHA256SUMS || true; echo "exit $rc; source $(cat source-commit.txt); evidence in $W"; exit $rc )
 ```
 
-Accept when the last `REPRODUCTION` line reads `REPRODUCTION PASS (scope engines, commit 89be11ad5d4b, 0 local changes)` with 20 steps PASS and the closing line begins `exit 0`. On a machine with 14 GB available, leave out `--engines` to add the SDK workspace and RLT-RV. Commits after `89be11a` add only this report and `evidence/`.
+Accept when the last `REPRODUCTION` line reads `REPRODUCTION PASS (scope engines, commit 89be11ad5d4b, 0 local changes)` with 20 steps PASS and the closing line begins `exit 0`. On a machine with 14 GB available, leave out `--engines` to add the SDK workspace and RLT-RV. The acceptance publication added this report and `evidence/`; subsequent commits record author correspondence separately.
 
 ## Published independent VPS acceptance
 
@@ -81,5 +81,11 @@ Engine scope: 20/20 PASS, zero local changes, exit 0.
 Manifest SHA-256:
 `992a3b77826e31b97f11a6af83208cc5711e142b707621f638604e1b9741c5af`.
 
-Full RLT SDK workspace, RLT-RV reconciliation and author
-reading remain outstanding. Theorem 7.6 remains unverified.
+Full RLT SDK workspace and RLT-RV reconciliation remain outstanding.
+All eleven author readings have been accepted; no machine reconciliation is claimed. Theorem 7.6 remains unverified.
+
+## Author response and revised research order
+
+Holder confirmed the intended Y_θ₁ inequality, the joint-independence wording, raw filtration and integrated observation convention, and accepted the Markov remark. He prefers a buildup using Y′ followed by the final displayed Y_θ₁ result, and retaining the Lévy paragraph as an alternative proof. His intended future register title is “Two-sided ordering”, status proved, linked to the RLT record. No manuscript change is made here.
+
+Next: return to the 001 stochastic-relay derivation (Proposition 3.1, KF-R09), then the remaining Gaussian/spectral steps of Theorem 7.6. Full SDK/RV integration is deferred by agreement; Holder offered to help using his backend-equipped laptop. The 002B remark remains separate. See [AUTHOR_READING.md](AUTHOR_READING.md). These decisions do not change the sealed proof inventory or the independent 20-stage engine replay.
