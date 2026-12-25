@@ -124,3 +124,13 @@ Outside: Proposition 7.5(2), Corollaries 7.3 and 7.4, Theorems 7.8 and 7.9, time
 ## Changes after registration
 
 None at registration.
+
+No target, premise, classification rule or control was removed or weakened.
+
+1. **Statements per row.** The 22 rows are 28 Lean statements. `noise_stationary` is added to KE-A1: the noise family really is stationary (its joint law is unchanged when all intervals move together).
+2. **KE-G2** is stated as an approximation: finite combinations come within every ε > 0 of the mean-square error. The other half of "infimum equals error" is the accepted `RLT.KF003.mse_le_of_measurable`.
+3. **KE-S2** has a third, general form (`Model.mse_eq`) for any functional of the signal with a transform; the two registered forms follow from it.
+4. **KE-1** names the added density max(S_θ₁ − S_θ₂, 0), equal to S_θ₁ − S_θ₂ almost everywhere under (ii).
+5. **Real transforms.** The proofs use cos + sin in place of e^{iω}. For even densities the two give the same integrals (`integral_hartley`); registered statements about the printed formulas are written with cosine and sine transforms, |ĝ|² = (∫g cos)² + (∫g sin)².
+6. **Probability spaces** of the two observations in KE-T are of Lean's lowest universe `Type`. Every law on the path spaces has such a realisation.
+7. **NC-E02**: Lean uses U = Y₁, the independent program U = s. **NC-E05**: Lean refutes the denominator S_s + 2S; the alternatives h = S and h = S_sS are rejected by the independent program.

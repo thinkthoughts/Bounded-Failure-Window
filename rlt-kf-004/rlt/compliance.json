@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "KE-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "KE-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Orderings.lean"]},
+  {"requirement": "KE-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Orderings.lean"]},
+  {"requirement": "KE-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Smoothing.lean"]},
+  {"requirement": "KE-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Levy.lean"]},
+  {"requirement": "KE-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Orderings.lean"]},
+  {"requirement": "KE-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Bridge.lean"]},
+  {"requirement": "KE-R08", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/orderings_independent.py"]},
+  {"requirement": "KE-R09", "status": "PASS", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "KE-R10", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]}]}

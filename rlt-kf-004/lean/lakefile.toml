@@ -1,0 +1,41 @@
+name = "rltkf004"
+version = "0.1.0"
+defaultTargets = ["RltKf004"]
+# Mathlib is a module-system library; these files are ordinary ones. Silences one warning per import.
+allowNonModules = true
+
+# The same Mathlib commit as every accepted package.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+# Accepted packages, reused by path and never copied.
+[[require]]
+name = "rltkf001"
+path = "../../rlt-kf-001/lean"
+
+[[require]]
+name = "rltkf001c"
+path = "../../rlt-kf-001c/lean"
+
+[[require]]
+name = "rltkf001d"
+path = "../../rlt-kf-001d-stochastic/lean"
+
+[[require]]
+name = "rltkf003"
+path = "../../rlt-kf-003/lean"
+
+[[lean_lib]]
+name = "RltKf004"
+
+# Statements only, admitted on purpose. Not default targets, never imported by RltKf004.
+[[lean_lib]]
+name = "ChallengeH"
+
+[[lean_lib]]
+name = "ChallengeHWrong"
+
+[[lean_lib]]
+name = "ChallengeHCarriers"

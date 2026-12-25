@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KE-R01", "title": "The registered source is the published v1.1 PDF, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Holder_2026_Shape_Classification_of_Failure-Sets.pdf"]},
+  {"id": "KE-R02", "title": "(ii) implies (iii): Proposition 7.5(1), with existence of the added noise", "mandatory": true},
+  {"id": "KE-R03", "title": "(iii) implies (i), and (i) implies (iv)", "mandatory": true},
+  {"id": "KE-R04", "title": "(iv) implies (ii), with the smoothing error formula", "mandatory": true},
+  {"id": "KE-R05", "title": "(i) implies (ii) by the printed passage to the limit", "mandatory": true},
+  {"id": "KE-R06", "title": "Theorem 7.6: the four orderings are equivalent", "mandatory": true},
+  {"id": "KE-R07", "title": "The model exists, and it is linked to the 001D model at process level", "mandatory": true},
+  {"id": "KE-R08", "title": "The registered statements and controls hold under an independent computation", "mandatory": true},
+  {"id": "KE-R09", "title": "ChallengeH.lean states what the thesis states (a reading)", "mandatory": true},
+  {"id": "KE-R10", "title": "A physical signal, sensor or sweep follows the model", "mandatory": false}]}
