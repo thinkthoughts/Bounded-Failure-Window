@@ -1,0 +1,88 @@
+{
+ "format": "rlt-kf-004/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, version 1.1, CC BY 4.0",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "261cabeddfa797a8f4319851a5c82b875e451247",
+ "files": [
+  {
+   "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea"
+  }
+ ],
+ "pdf_passages": [
+  {
+   "id": "S-7.1-SET",
+   "page": 54,
+   "printed": 44,
+   "text": [
+    "The signal s is the same stationary Ornstein–Uhlenbeck process for every θ."
+   ]
+  },
+  {
+   "id": "S-7.1-DEF",
+   "page": 54,
+   "printed": 44,
+   "text": [
+    "Definition 7.1 (causal garbling).",
+    "has the same joint law as"
+   ]
+  },
+  {
+   "id": "S-7.5",
+   "page": 55,
+   "printed": 45,
+   "text": [
+    "(white components written as constant densities)",
+    "If Sθ1 ≥ Sθ2 almost everywhere, then θ1 ⪯c θ2 ."
+   ]
+  },
+  {
+   "id": "S-7.6",
+   "page": 56,
+   "printed": 46,
+   "text": [
+    "with Ss > 0 almost everywhere, the following are equivalent.",
+    "(ii) Sθ1 ≥ Sθ2 almost everywhere.",
+    "(iii) θ1 ⪯c θ2 by adding independent stationary Gaussian noise.",
+    "(iv) Yθ1 is a garbling of Yθ2 as whole paths, not necessarily causal"
+   ]
+  },
+  {
+   "id": "S-7.6-D",
+   "page": 56,
+   "printed": 46,
+   "text": [
+    "Because (s, Yθ ) is jointly Gaussian, the two-sided conditional mean is linear.",
+    "So hθ1 ≥ hθ2 at every Lebesgue point."
+   ]
+  },
+  {
+   "id": "S-7.6-E",
+   "page": 56,
+   "printed": 46,
+   "text": [
+    "by Lévy’s upward theorem both sides converge to the two-sided errors"
+   ]
+  },
+  {
+   "id": "S-7.7",
+   "page": 56,
+   "printed": 46,
+   "text": [
+    "(a) Precision: SΠ = 1/Π decreases in Π, so the sweep is ordered."
+   ]
+  }
+ ],
+ "register": {
+  "path": "classification/Appendix_A_Register.md",
+  "contains": "| 7.6 | Theorem |"
+ },
+ "author_reading_003": {
+  "path": "rlt-kf-003/AUTHOR_READING.md",
+  "contains": "Integrated observation is intended"
+ },
+ "author_reading_001d": {
+  "path": "rlt-kf-001d-stochastic/AUTHOR_READING.md",
+  "contains": "Kalman–Bucy optimality is used only as the existing Proposition 3.5 premise"
+ }
+}
