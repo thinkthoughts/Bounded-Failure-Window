@@ -1,0 +1,13 @@
+PASS  FS01_true_statement_failed_script.lean: exit 1, Lean rejection, statement true (KE-S3)
+        error: unsolved goals
+PASS  FS02_missing_positivity_rejected.lean: exit 1, Lean rejection, statement false (NC-E01)
+        error: Application type mismatch: The argument
+PASS  FS03_reversed_inequality_rejected.lean: exit 1, Lean rejection, statement false (pcE_strict)
+        error: Application type mismatch: The argument
+PASS  AX01_sorry.lean: exit 1, audit refusal, statement false (NC-E06)
+        error: AUDIT FAIL: RLT.KF004.ax01 depends on sorryAx
+PASS  AX02_new_axiom.lean: exit 1, audit refusal, statement false (NC-E06)
+        error: AUDIT FAIL: RLT.KF004.ax02 depends on RLT.KF004.flat_map_increasing
+        error: AUDIT FAIL: RLT.KF004.flat_map_increasing is a declared axiom
+        error: AUDIT FAIL: RLT.KF004.flat_map_increasing depends on RLT.KF004.flat_map_increasing
+RESULT PASS

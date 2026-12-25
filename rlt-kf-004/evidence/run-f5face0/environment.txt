@@ -1,0 +1,6 @@
+Linux 6.18.44-fc-v5705 x86_64
+Python 3.10.12
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           2           0           4           7
+Swap:              0           0           0

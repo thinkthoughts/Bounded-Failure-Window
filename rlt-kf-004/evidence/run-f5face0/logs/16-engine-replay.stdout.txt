@@ -1,0 +1,8 @@
+PASS  oxilean solution: exit 0; {'verified': 62445}; the 28 registered theorems among them True
+PASS  nanoda solution: exit 0; {'verified': 64737}; the registered theorems among them True; 62445 of 62445 OxiLean records seen, 0 disagreements
+PASS  oxilean controls: exit 0; {'verified': 61706}; the 8 registered theorems among them True
+PASS  nanoda controls: exit 0; {'verified': 63978}; the registered theorems among them True; 61706 of 61706 OxiLean records seen, 0 disagreements
+PASS  compare solution with challenge: ESTABLISHED (expected: established); statements {'identical': 28}; axioms used ['Classical.choice', 'Quot.sound', 'propext']; forbidden []
+PASS  compare solution with challenge-wrong: NOT ESTABLISHED (expected: statement); statements {'differs': 1}; axioms used ['Classical.choice', 'Quot.sound', 'propext']; forbidden []
+PASS  compare challenge with challenge: NOT ESTABLISHED (expected: axiom); statements {'identical': 28}; axioms used ['Classical.choice', 'Quot.sound', 'propext', 'sorryAx']; forbidden ['sorryAx']
+RESULT PASS

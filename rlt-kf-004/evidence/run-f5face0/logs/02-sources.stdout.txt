@@ -1,0 +1,12 @@
+PASS  thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf sha256 d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea
+PASS  register: classification/Appendix_A_Register.md
+PASS  author_reading_003: rlt-kf-003/AUTHOR_READING.md
+PASS  author_reading_001d: rlt-kf-001d-stochastic/AUTHOR_READING.md
+PASS  S-7.1-SET PDF page 54 (printed 44)
+PASS  S-7.1-DEF PDF page 54 (printed 44)
+PASS  S-7.5 PDF page 55 (printed 45)
+PASS  S-7.6 PDF page 56 (printed 46)
+PASS  S-7.6-D PDF page 56 (printed 46)
+PASS  S-7.6-E PDF page 56 (printed 46)
+PASS  S-7.7 PDF page 56 (printed 46)
+RESULT PASS

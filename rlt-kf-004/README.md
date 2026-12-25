@@ -6,14 +6,20 @@ Read first: [`REPORT.md`](REPORT.md). Registration, made before the proofs: [`RE
 
 ## Independent VPS acceptance
 
-@@ACC@@
+About 25 to 35 minutes on two cores, 12 GB of disk, 6 GB of free memory:
+
+```sh
+( set -euo pipefail; export RLT_SDK_PYTHON="${RLT_SDK_PYTHON:-$HOME/.local/share/rlt-sdk-dev3/venv/bin/python}" RLT_SDK_OXILEAN_VERIFY="${RLT_SDK_OXILEAN_VERIFY:-$HOME/.local/share/rlt-backends/oxilean/oxilean-verify}" RLT_SDK_NANODA_PERDECL="${RLT_SDK_NANODA_PERDECL:-$HOME/rlt-sdk-003-acceptance.Oedt2K/nanoda-pinned/rlt-oxi-nanoda-perdecl}"; for f in "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL"; do test -x "$f" || { echo "missing backend: $f"; exit 2; }; done; W=$(mktemp -d "$HOME/kf004-acceptance.XXXXXX"); cd "$W"; git clone -q --branch rlt-kf-004 https://github.com/thinkthoughts/Bounded-Failure-Window src; git -C src -c advice.detachedHead=false checkout -q --detach f5face0ebab66479cbc477f6c281b987c790270e; git -C src rev-parse HEAD > source-commit.txt; date -u > timestamp-utc.txt; { uname -a; python3 -V; free -g; } > environment.txt; sha256sum "$RLT_SDK_PYTHON" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PERDECL" > backend-sha256.txt; rc=0; python3 src/rlt-kf-004/scripts/reproduce.py "$W/run" 2>&1 | tee run.log || rc=$?; find source-commit.txt timestamp-utc.txt environment.txt backend-sha256.txt run.log run/summary.json run/backends.json run/engine-replay.json run/logs -type f 2>/dev/null | sort | xargs sha256sum > SHA256SUMS || true; echo "exit $rc; source $(cat source-commit.txt); evidence in $W"; exit $rc )
+```
+
+It passes with 28 steps PASS, the line `REPRODUCTION PASS (scope engines, commit f5face0ebab6, 0 local changes)` and a closing line that begins `exit 0`. It keeps logs and digests in a new `kf004-acceptance` directory in your home.
 
 ## Resources
 
 | Scope | Content | Time | Memory | Disk |
 |---|---|---|---|---|
-| `--core` | sources, seals, independent check, Lean build, axiom audit, controls, `leanchecker`, exports | @@CORE@@ | about 5 GB | about 12 GB |
-| none | the same, and the direct replay by OxiLean and Nanoda, one export per process | @@FULL@@ | about 5 GB for Lean; engines about 2 GB | about 12 GB |
+| `--core` | sources, seals, independent check, Lean build, axiom audit, controls, `leanchecker`, exports | about 10 min | about 5 GB | about 12 GB |
+| none | the same, and the direct replay by OxiLean and Nanoda, one export per process | about 24 min | about 5 GB for Lean; engines about 2 GB | about 12 GB |
 
 **Python 3.10 or later.** Times are from a two-core machine and include the Mathlib cache download. Engines run under a 4 GiB address-space limit each. RLT SDK workspace, RLT statement digests and RLT-RV are deferred by agreement; `rlt/` holds the prepared registration, requirements and claims. A step that is killed, times out or is not run makes the overall line `INCONCLUSIVE`: no verdict.
 

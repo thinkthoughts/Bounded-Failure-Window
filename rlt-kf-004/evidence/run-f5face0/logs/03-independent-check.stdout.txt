@@ -1,0 +1,18 @@
+PASS  1. Z/4: the normal equations give sum |g^|^2 S_s S/(S_s+S) exactly in 3645 of 3645 cases
+PASS  4. Z/4: errors ordered for all probing targets iff the spectra are ordered, 729 of 729 pairs
+PASS  4. Z/4: 400 dominated pairs with random targets, every error ordered
+PASS  2. white noise: integral of h is Sigma/sqrt(lam^2 + 2 Sigma Pi) = 0.33333333
+PASS  2. white noise: binned observations on [-4, 4] approach it from above, second order: 4.4e-03, 1.1e-03, 2.8e-04, 6.9e-05
+PASS  2. Ornstein-Uhlenbeck noise: the same towards 0.316228: 2.9e-02, 1.4e-02, 7.2e-03, 3.6e-03
+PASS  3. KE-X2: the transform of (Sigma/lam) e^(-lam|t|) is 2 Sigma/(lam^2 + w^2), largest difference 2.8e-13
+PASS  3. KE-B2: unit white noise over two intervals has covariance their signed overlap, largest difference 6.4e-10
+PASS  4. dominated pair (matched zero frequency): the covariance difference is positive definite in one direction only
+PASS  4. NC-E04 crossing pair (matched variance): it is indefinite in both directions
+PASS  4. NC-E04: a slow target separates the pair in one direction, a fast one in the other
+PASS  NC-E01 where S_s = 0 the errors do not see the noise spectrum
+PASS  NC-E02 with U = s the error of a 'garbling' is 0, below 2/3 for the better observation
+PASS  NC-E03 white density 0.735759 has the same variance over [0, 1] as density 2/(1 + w^2), and crosses it
+PASS  NC-E05 the altered densities S_sS/(S_s+2S), S and S_sS are rejected
+PASS  NC-E06 for S_s = 0 the map is constant
+PASS  NC-E07 a spectrum negative at one frequency gives a negative variance here
+RESULT PASS
