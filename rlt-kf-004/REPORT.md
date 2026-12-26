@@ -7,6 +7,7 @@
 | `261cabeddfa797a8f4319851a5c82b875e451247` | accepted baseline |
 | `70e81691ac290036d6fce03fe184c63e1d59ad9c` | registration: dependency graph, model, targets, classification rule, controls; before any proof |
 | `f5face0ebab66479cbc477f6c281b987c790270e` | proofs, controls, checks: **the source to reproduce** |
+| `5abd5615191181bc48d4fb70aab4ddac0659da13` | independent VPS evidence publication (28/28 engine scope) |
 
 ## Result
 
@@ -51,7 +52,7 @@ Two printed consequences follow: P(θ₂) ≤ P(θ₁) at every t (`filtering_er
 
 ## Verification
 
-Clean clone of `f5face0`, Python 3.10.12: **28 of 28 steps PASS** ([`evidence/run-f5face0`](evidence/run-f5face0)).
+Developer clean clone of `f5face0`, Python 3.10.12: **28 of 28 steps PASS** ([`evidence/run-f5face0`](evidence/run-f5face0)).
 
 | Check | Outcome |
 |---|---|
@@ -79,6 +80,12 @@ This was the first clean run and the first engine replay; both passed. Proof scr
 
 ## Independent VPS acceptance
 
+**Independent VPS acceptance: 28/28 PASS (engine scope).** A separate clean VPS replay of `f5face0ebab66479cbc477f6c281b987c790270e` exited 0 with no local changes. The sealed [VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5abd5615191181bc48d4fb70aab4ddac0659da13/rlt-kf-004/evidence/vps-acceptance) was published at `5abd5615191181bc48d4fb70aab4ddac0659da13`; all 64 listed file digests and the manifest were independently checked against the published copies. Manifest SHA-256: `17731da0d42f94b609b9154b8be595e49177fe124f3ad7eb66016229362c0a00`.
+
+Theorem 7.6 is proved for the registered Gaussian model; the twelve author-correspondence questions remain pending. Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
+
+To reproduce the engine-scope run again, use the command below and verify the resulting evidence manifest separately.
+
 About 25 to 35 minutes on two cores, about 12 GB of disk and 6 GB of free memory, Python 3.10 or later. The backend paths default to those of the earlier acceptances.
 
 ```sh
@@ -91,4 +98,4 @@ Accept when all of these hold:
 2. its last line reads `REPRODUCTION PASS (scope engines, commit f5face0ebab6, 0 local changes)`;
 3. the closing line begins `exit 0`.
 
-The commit that adds this report and `evidence/` follows the source commit and changes neither proofs nor scripts.
+The original developer report and its sealed evidence follow the source commit and change neither proofs nor scripts. The subsequent independent VPS evidence publication and this documentation update likewise leave them unchanged.
