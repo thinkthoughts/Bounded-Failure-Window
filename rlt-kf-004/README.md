@@ -6,6 +6,12 @@ Read first: [`REPORT.md`](REPORT.md). Registration, made before the proofs: [`RE
 
 ## Independent VPS acceptance
 
+**Independent VPS acceptance: 28/28 PASS (engine scope).** A separate clean VPS replay of `f5face0ebab66479cbc477f6c281b987c790270e` exited 0 with no local changes. The sealed [VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5abd5615191181bc48d4fb70aab4ddac0659da13/rlt-kf-004/evidence/vps-acceptance) was published at `5abd5615191181bc48d4fb70aab4ddac0659da13`; all 64 listed file digests and the manifest were independently checked against the published copies. Manifest SHA-256: `17731da0d42f94b609b9154b8be595e49177fe124f3ad7eb66016229362c0a00`.
+
+Theorem 7.6 is proved for the registered Gaussian model; the twelve author-correspondence questions remain pending. Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
+
+To reproduce the engine-scope run again, use the command below and verify the resulting evidence manifest separately.
+
 About 25 to 35 minutes on two cores, 12 GB of disk, 6 GB of free memory:
 
 ```sh
