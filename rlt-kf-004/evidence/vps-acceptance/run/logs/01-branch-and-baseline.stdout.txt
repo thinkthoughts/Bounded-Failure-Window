@@ -1,0 +1,20 @@
+PASS  against 99ff3d16c88d: 999 files added, 0 changes outside ('RLT-KF-001.md', 'rlt-kf-001/', 'rlt-kf-001c/', 'rlt-kf-002/', 'rlt-kf-003/', 'rlt-kf-001d-stochastic/', 'rlt-kf-004/')
+PASS  against 261cabeddfa7: 50 files added, 0 changes outside ('rlt-kf-004/',)
+PASS  rlt-kf-001/evidence/author-reconciliation/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-001/evidence/run-838505c/SHA256SUMS: 57 of 57 files verify
+PASS  rlt-kf-001/evidence/vps-acceptance/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-001c/evidence/run-72a5c93/SHA256SUMS: 66 of 66 files verify
+PASS  rlt-kf-001c/evidence/vps-acceptance/SHA256SUMS: 62 of 62 files verify
+PASS  rlt-kf-001d-stochastic/evidence/r1-regression/SHA256SUMS: 3 of 3 files verify
+PASS  rlt-kf-001d-stochastic/evidence/r1-run-09b7052/SHA256SUMS: 56 of 56 files verify
+PASS  rlt-kf-001d-stochastic/evidence/r1-vps-acceptance/SHA256SUMS: 58 of 58 files verify
+PASS  rlt-kf-001d-stochastic/evidence/run-ce86756/SHA256SUMS: 52 of 52 files verify
+PASS  rlt-kf-001d-stochastic/evidence/vps-acceptance/SHA256SUMS: 57 of 57 files verify
+PASS  rlt-kf-002/evidence/author-reconciliation/SHA256SUMS: 11 of 11 files verify
+PASS  rlt-kf-002/evidence/run-9292324/SHA256SUMS: 78 of 78 files verify
+PASS  rlt-kf-002/evidence/vps-acceptance/SHA256SUMS: 82 of 82 files verify
+PASS  rlt-kf-003/evidence/run-89be11a/SHA256SUMS: 46 of 46 files verify
+PASS  rlt-kf-003/evidence/vps-acceptance/SHA256SUMS: 48 of 48 files verify
+PASS  registration commit 70e81691ac29: 4 files, 0 proofs, checks or evidence
+PASS  REGISTRATION.md unchanged above its change list
+RESULT PASS
