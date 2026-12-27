@@ -1,0 +1,66 @@
+{
+ "format": "rlt-kf-005/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, version 1.1, CC BY 4.0",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "6275799081a47c16311564e3f70a25031fc807de",
+ "files": [
+  {
+   "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea"
+  }
+ ],
+ "pdf_passages": [
+  {
+   "id": "S-7.1-DEF",
+   "page": 54,
+   "printed": 44,
+   "text": [
+    "Definition 7.1 (causal garbling).",
+    "has the same joint law as"
+   ]
+  },
+  {
+   "id": "S-7.6",
+   "page": 56,
+   "printed": 46,
+   "text": [
+    "with Ss > 0 almost everywhere, the following are equivalent.",
+    "(ii) Sθ1 ≥ Sθ2 almost everywhere.",
+    "(iii) θ1 ⪯c θ2 by adding independent stationary Gaussian noise.",
+    "(iv) Yθ1 is a garbling of Yθ2 as whole paths, not necessarily causal"
+   ]
+  },
+  {
+   "id": "S-7.5-2",
+   "page": 55,
+   "printed": 45,
+   "text": [
+    "Suppose Ss > 0. If Y′ = h ∗ yθ2 + n, with h causal and linear time-invariant and n independent, realises θ1 , then h = δ and Sn = Sθ1 − Sθ2 ≥ 0."
+   ]
+  },
+  {
+   "id": "S-7.5-2-PF",
+   "page": 55,
+   "printed": 45,
+   "text": [
+    "The cross-spectrum of s with Y′ is H·Ss , which must equal Ss , so H ≡ 1. Matching the spectra of Y′ then gives Sn ."
+   ]
+  }
+ ],
+ "register": {
+  "path": "classification/Appendix_A_Register.md",
+  "contains": "| 7.5 | Proposition |"
+ },
+ "author_reading_003": {
+  "path": "rlt-kf-003/AUTHOR_READING.md",
+  "contains": "Integrated observation is intended"
+ },
+ "author_reading_001d": {
+  "path": "rlt-kf-001d-stochastic/AUTHOR_READING.md",
+  "contains": "Kalman–Bucy optimality is used only as the existing Proposition 3.5 premise"
+ },
+ "author_reading_004": {
+  "path": "rlt-kf-004/AUTHOR_READING.md",
+  "contains": "12/12 author readings accepted"
+ }
+}
