@@ -1,0 +1,13 @@
+PASS  FS01_true_statement_failed_script.lean: exit 1, Lean rejection, statement true (KI-M2)
+        error: unsolved goals
+PASS  FS02_missing_positivity_rejected.lean: exit 1, Lean rejection, statement false (NC-I01, NC-I02)
+        error: Application type mismatch: The argument
+PASS  FS03_signal_independence_rejected.lean: exit 1, Lean rejection, statement false (NC-I04)
+        error: Application type mismatch: The argument
+PASS  AX01_sorry.lean: exit 1, audit refusal, statement false (NC-I05)
+        error: AUDIT FAIL: RLT.KF005.ax01 depends on sorryAx
+PASS  AX02_new_axiom.lean: exit 1, audit refusal, statement false (NC-I05)
+        error: AUDIT FAIL: RLT.KF005.ax02 depends on RLT.KF005.impulse_even_in_sign
+        error: AUDIT FAIL: RLT.KF005.impulse_even_in_sign is a declared axiom
+        error: AUDIT FAIL: RLT.KF005.impulse_even_in_sign depends on RLT.KF005.impulse_even_in_sign
+RESULT PASS

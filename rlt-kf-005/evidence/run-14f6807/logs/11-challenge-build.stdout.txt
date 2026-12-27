@@ -1,0 +1,95 @@
+⚠ [18451/18510] Replayed RltKf003.Garbling
+warning: RltKf003/Garbling.lean:222:39: Variable name `iΩ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _iΩ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RltKf003/Garbling.lean:222:84: Variable name `hμ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18459/18510] Replayed RltKf001D.Law
+warning: RltKf001D/Law.lean:69:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:91:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: RltKf001D/Law.lean:194:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:195:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:247:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:258:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:269:81: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:315:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18473/18510] Replayed RltKf001D.Existence
+warning: RltKf001D/Existence.lean:242:47: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:278:80: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:314:18: Variable name `mΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18502/18510] Built ChallengeIWrong (4.8s)
+warning: ChallengeIWrong.lean:150:8: declaration uses `sorry`
+⚠ [18505/18510] Built ChallengeI (4.9s)
+warning: ChallengeI.lean:74:8: declaration uses `sorry`
+warning: ChallengeI.lean:105:8: declaration uses `sorry`
+warning: ChallengeI.lean:111:8: declaration uses `sorry`
+warning: ChallengeI.lean:116:8: declaration uses `sorry`
+warning: ChallengeI.lean:121:8: declaration uses `sorry`
+warning: ChallengeI.lean:126:8: declaration uses `sorry`
+warning: ChallengeI.lean:144:8: declaration uses `sorry`
+warning: ChallengeI.lean:150:8: declaration uses `sorry`
+warning: ChallengeI.lean:155:8: declaration uses `sorry`
+warning: ChallengeI.lean:160:8: declaration uses `sorry`
+warning: ChallengeI.lean:178:8: declaration uses `sorry`
+warning: ChallengeI.lean:193:8: declaration uses `sorry`
+warning: ChallengeI.lean:201:8: declaration uses `sorry`
+warning: ChallengeI.lean:204:8: declaration uses `sorry`
+warning: ChallengeI.lean:208:8: declaration uses `sorry`
+warning: ChallengeI.lean:222:8: declaration uses `sorry`
+warning: ChallengeI.lean:233:8: declaration uses `sorry`
+✔ [18508/18510] Built ChallengeICarriers (3.2s)
+Build completed successfully (18510 jobs).
