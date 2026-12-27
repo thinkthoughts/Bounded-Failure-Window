@@ -121,3 +121,13 @@ Outside: Corollaries 7.3 and 7.4, Theorems 7.8 and 7.9, nonlinear garblings beyo
 ## Changes after registration
 
 None at registration.
+
+No target, premise, classification rule or control was removed or weakened.
+
+1. **Statements per row.** The 16 rows are 17 Lean statements; KI-M3 has two halves (`isConv_impulse`, `isConv_of_paths`).
+2. **KI-N1 and KI-N2** are proved for class L, which contains T and M. KI-N2 as stated takes a density D of n, like the printed conclusion; KI-N3 gives S_θ₁ ≥ S_θ₂ without it.
+3. **What rests on 004's implication (iv) ⇒ (ii).** KI-N3, and through it the "only if" half of KI-E, use `RLT.KF004.dominates_of_path`. KI-X1 to KI-N2, KI-C, KI-U, KI-M1 to KI-M3 and KI-P do not.
+4. **KI-N3** writes the density as max(S_θ₁ − S_θ₂, 0), equal to S_θ₁ − S_θ₂ almost everywhere, because a noise density is nonnegative at every point.
+5. **KI-M3, second half**, asks for joint measurability in (shift, path) and one mean-square bound for all shifts of an interval.
+6. **Independent program.** On cyclic time every frequency has mass and every circulant is both a measure and a transfer function, so classes M and T coincide there. The difference between them is examined with impulses at integer delays, in continuous time (NC-I06), and in Lean (KI-M1, KI-M2).
+7. **Lean files.** `Band.lean` was added for NC-I02: it builds a band-limited Gaussian signal with continuous paths, as an Ornstein–Uhlenbeck signal smoothed by 2(1 − cos u)/u².

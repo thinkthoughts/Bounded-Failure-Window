@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KI-R01", "title": "The registered source is the published v1.1 PDF, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Holder_2026_Shape_Classification_of_Failure-Sets.pdf"]},
+  {"id": "KI-R02", "title": "The cross-spectrum argument: H = 1 almost everywhere for S_s > 0", "mandatory": true},
+  {"id": "KI-R03", "title": "The spectrum of the added noise is S_1 - S_2, and it is nonnegative", "mandatory": true},
+  {"id": "KI-R04", "title": "H = 1 almost everywhere iff h = delta, for finite signed measures", "mandatory": true},
+  {"id": "KI-R05", "title": "Proposition 7.5(2) for convolution with a finite signed measure", "mandatory": true},
+  {"id": "KI-R06", "title": "The operator is the identity for every linear garbling", "mandatory": true},
+  {"id": "KI-R07", "title": "Every registered altered hypothesis is refuted, and a strict instance exists", "mandatory": true},
+  {"id": "KI-R08", "title": "The registered statements and controls hold under an independent computation", "mandatory": true},
+  {"id": "KI-R09", "title": "ChallengeI.lean states what the thesis states (a reading)", "mandatory": true},
+  {"id": "KI-R10", "title": "A physical signal, sensor or channel follows the model", "mandatory": false}]}

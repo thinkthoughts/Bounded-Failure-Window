@@ -1,0 +1,26 @@
+import RltKf005
+#print axioms RLT.KF005.filter_cross_spectrum
+#print axioms RLT.KF005.realised_cross_spectrum
+#print axioms RLT.KF005.transfer_eq_one_on
+#print axioms RLT.KF005.transfer_eq_one
+#print axioms RLT.KF005.linear_part_eq
+#print axioms RLT.KF005.spectral_balance
+#print axioms RLT.KF005.noise_density
+#print axioms RLT.KF005.difference_nonneg
+#print axioms RLT.KF005.noise_law
+#print axioms RLT.KF005.density_unique
+#print axioms RLT.KF005.IsConv.isFilter
+#print axioms RLT.KF005.transfer_one_iff_impulse
+#print axioms RLT.KF005.proposition_7_5_2
+#print axioms RLT.KF005.isConv_impulse
+#print axioms RLT.KF005.isConv_of_paths
+#print axioms RLT.KF005.garbling_is_causal
+#print axioms RLT.KF005.convolution_garbling_iff
+#print axioms RLT.KF005.ncI01_no_signal
+#print axioms RLT.KF005.ncI02_band_gap
+#print axioms RLT.KF005.ncI03_dependent_on_signal
+#print axioms RLT.KF005.ncI04_dependent_on_observation
+#print axioms RLT.KF005.ncI05_separate_laws
+#print axioms RLT.KF005.ncI06_one_frequency
+#print axioms RLT.KF005.ncI07_reversed
+#print axioms RLT.KF005.pcI_strict

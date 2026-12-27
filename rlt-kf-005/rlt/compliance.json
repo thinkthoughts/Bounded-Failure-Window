@@ -1,0 +1,12 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "KI-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "KI-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Transfer.lean"]},
+  {"requirement": "KI-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Noise.lean"]},
+  {"requirement": "KI-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Impulse.lean"]},
+  {"requirement": "KI-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Impulse.lean"]},
+  {"requirement": "KI-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Transfer.lean"]},
+  {"requirement": "KI-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Controls.lean"]},
+  {"requirement": "KI-R08", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/garbling_independent.py"]},
+  {"requirement": "KI-R09", "status": "PASS", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "KI-R10", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]}]}

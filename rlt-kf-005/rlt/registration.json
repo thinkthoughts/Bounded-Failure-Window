@@ -1,0 +1,551 @@
+{
+ "format": "rlt-ws/registration/1",
+ "id": "RLT-KF-005",
+ "title": "Proposition 7.5(2): spectral dominance and uniqueness of linear time-invariant garbling",
+ "question": "Do the Lean proofs derive h = delta, S_n = S_1 - S_2 and S_1 >= S_2 from the two models, S_s > 0, independence of n and equality of joint laws, for convolution with a finite signed measure?",
+ "parent": null,
+ "pins": {
+  "rlt_commit": "06763c72114953a9b1f2251b8e7d993aae9674a6",
+  "outcome_spec": {
+   "version": "1.0.0",
+   "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c"
+  }
+ },
+ "budget": {
+  "obligation_timeout_seconds": 3600,
+  "max_artifact_bytes": 536870912
+ },
+ "artifacts": [
+  {
+   "id": "SOLUTION",
+   "role": "lean-export",
+   "path": "inputs/lean/solution.ndjson",
+   "sha256": "32501d9abc59e13490dd68ba775e2cd14c33ddfee90605d33a1fb57c85bdd244",
+   "bytes": 420961532,
+   "required": true
+  },
+  {
+   "id": "CONTROLS",
+   "role": "lean-export",
+   "path": "inputs/lean/controls.ndjson",
+   "sha256": "b351d3a783a168b0c75a5e1d8e4c22276d3e0e416c6444a5ea99ba607f31d350",
+   "bytes": 464373761,
+   "required": true
+  },
+  {
+   "id": "ADMITTED",
+   "role": "lean-export",
+   "path": "inputs/lean/challenge-as-export.ndjson",
+   "sha256": "2b07550660ec88ef3ac1d25e8de5a728040792ba94297f40b459d0f1be0ce7e3",
+   "bytes": 183328787,
+   "required": true
+  },
+  {
+   "id": "CHALLENGE",
+   "role": "lean-challenge",
+   "path": "inputs/lean/challenge.ndjson",
+   "sha256": "2b07550660ec88ef3ac1d25e8de5a728040792ba94297f40b459d0f1be0ce7e3",
+   "bytes": 183328787,
+   "required": true
+  },
+  {
+   "id": "CHALLENGE-WRONG",
+   "role": "lean-challenge",
+   "path": "inputs/lean/challenge-wrong.ndjson",
+   "sha256": "b68eaaec019d840142a11d04bc730306a102079e638cb7c079296eab5ae9f201",
+   "bytes": 183196304,
+   "required": true
+  },
+  {
+   "id": "THESIS",
+   "role": "source",
+   "path": "inputs/source/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea",
+   "bytes": 1496856,
+   "required": true
+  },
+  {
+   "id": "SOURCES",
+   "role": "source",
+   "path": "inputs/source/sources.json",
+   "sha256": "8597b225c40796f067c0585365fc4cafb4ca5212d976ebd38062cd2f5f40b86a",
+   "bytes": 1922,
+   "required": true
+  },
+  {
+   "id": "REGISTRATION-DOC",
+   "role": "source",
+   "path": "inputs/source/REGISTRATION.md",
+   "sha256": "6636f8bf940701edc283788597085a7e0da7f068fd2417f9c5bbaa6267f371cc",
+   "bytes": 11582,
+   "required": true
+  },
+  {
+   "id": "LEAN-DEFS",
+   "role": "other",
+   "path": "inputs/lean/Defs.lean",
+   "sha256": "dded63803d951d49609d69ca7fe2407cd5c86507d11280bb34a96e227d7ddc9b",
+   "bytes": 3604,
+   "required": true
+  },
+  {
+   "id": "LEAN-SPECTRA",
+   "role": "other",
+   "path": "inputs/lean/Spectra.lean",
+   "sha256": "66f08556d62217091bd37fd2f2842f1223269a6a567b2571a9e9e8712bcc237a",
+   "bytes": 10292,
+   "required": true
+  },
+  {
+   "id": "LEAN-TRANSFER",
+   "role": "other",
+   "path": "inputs/lean/Transfer.lean",
+   "sha256": "06c0b9b1c644dc36011c3d5e17b032804e79a899c757f1cb5724a780e07398a1",
+   "bytes": 21191,
+   "required": true
+  },
+  {
+   "id": "LEAN-NOISE",
+   "role": "other",
+   "path": "inputs/lean/Noise.lean",
+   "sha256": "330a6d873327595c2a19c18733990f3009530e0b2b7815057202e3a0bfea7ed3",
+   "bytes": 19323,
+   "required": true
+  },
+  {
+   "id": "LEAN-IMPULSE",
+   "role": "other",
+   "path": "inputs/lean/Impulse.lean",
+   "sha256": "b18767ec17f54db1509e8ad412071c720b908ca783d80dd69eace666fd2af7e9",
+   "bytes": 15676,
+   "required": true
+  },
+  {
+   "id": "LEAN-BAND",
+   "role": "other",
+   "path": "inputs/lean/Band.lean",
+   "sha256": "e01fd5c10f89571285fc2ef6afdd1f279a7a4fee7b35120b342a0a6381354334",
+   "bytes": 22334,
+   "required": true
+  },
+  {
+   "id": "LEAN-CONTROLS",
+   "role": "other",
+   "path": "inputs/lean/Controls.lean",
+   "sha256": "9bc251ecf003a0e6b5412c70503fa3d0c605fde5d0941f3f23b8b62f2bd4cc0e",
+   "bytes": 23423,
+   "required": true
+  },
+  {
+   "id": "LEAN-CHALLENGE",
+   "role": "other",
+   "path": "inputs/lean/ChallengeI.lean",
+   "sha256": "4b40722e0dc39613a9d763edc21c1c6027d295b2b54767079e85463327ca1e08",
+   "bytes": 14628,
+   "required": true
+  },
+  {
+   "id": "LEAN-MANIFEST",
+   "role": "other",
+   "path": "inputs/lean/lake-manifest.json",
+   "sha256": "fd51fe1d025f490cb913609042d6a1552c049c5f9aa74996b74aee094018ef6f",
+   "bytes": 4220,
+   "required": true
+  }
+ ],
+ "obligations": [
+  {
+   "id": "KI-VERIFY",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Does the export replay for the statements of ChallengeI.lean, under the three standard axioms?",
+   "spec": {
+    "action": "verify",
+    "export": "SOLUTION",
+    "challenge": "CHALLENGE",
+    "targets": [
+     "RLT.KF005.filter_cross_spectrum",
+     "RLT.KF005.realised_cross_spectrum",
+     "RLT.KF005.transfer_eq_one_on",
+     "RLT.KF005.transfer_eq_one",
+     "RLT.KF005.linear_part_eq",
+     "RLT.KF005.spectral_balance",
+     "RLT.KF005.noise_density",
+     "RLT.KF005.difference_nonneg",
+     "RLT.KF005.noise_law",
+     "RLT.KF005.density_unique",
+     "RLT.KF005.IsConv.isFilter",
+     "RLT.KF005.transfer_one_iff_impulse",
+     "RLT.KF005.proposition_7_5_2",
+     "RLT.KF005.isConv_impulse",
+     "RLT.KF005.isConv_of_paths",
+     "RLT.KF005.garbling_is_causal",
+     "RLT.KF005.convolution_garbling_iff"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "VERIFIED_PASS",
+    "fields": {
+     "outcome:RLT.KF005.filter_cross_spectrum": "PASS",
+     "closure:RLT.KF005.filter_cross_spectrum": "PASS",
+     "outcome:RLT.KF005.realised_cross_spectrum": "PASS",
+     "closure:RLT.KF005.realised_cross_spectrum": "PASS",
+     "outcome:RLT.KF005.transfer_eq_one_on": "PASS",
+     "closure:RLT.KF005.transfer_eq_one_on": "PASS",
+     "outcome:RLT.KF005.transfer_eq_one": "PASS",
+     "closure:RLT.KF005.transfer_eq_one": "PASS",
+     "outcome:RLT.KF005.linear_part_eq": "PASS",
+     "closure:RLT.KF005.linear_part_eq": "PASS",
+     "outcome:RLT.KF005.spectral_balance": "PASS",
+     "closure:RLT.KF005.spectral_balance": "PASS",
+     "outcome:RLT.KF005.noise_density": "PASS",
+     "closure:RLT.KF005.noise_density": "PASS",
+     "outcome:RLT.KF005.difference_nonneg": "PASS",
+     "closure:RLT.KF005.difference_nonneg": "PASS",
+     "outcome:RLT.KF005.noise_law": "PASS",
+     "closure:RLT.KF005.noise_law": "PASS",
+     "outcome:RLT.KF005.density_unique": "PASS",
+     "closure:RLT.KF005.density_unique": "PASS",
+     "outcome:RLT.KF005.IsConv.isFilter": "PASS",
+     "closure:RLT.KF005.IsConv.isFilter": "PASS",
+     "outcome:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "closure:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "outcome:RLT.KF005.proposition_7_5_2": "PASS",
+     "closure:RLT.KF005.proposition_7_5_2": "PASS",
+     "outcome:RLT.KF005.isConv_impulse": "PASS",
+     "closure:RLT.KF005.isConv_impulse": "PASS",
+     "outcome:RLT.KF005.isConv_of_paths": "PASS",
+     "closure:RLT.KF005.isConv_of_paths": "PASS",
+     "outcome:RLT.KF005.garbling_is_causal": "PASS",
+     "closure:RLT.KF005.garbling_is_causal": "PASS",
+     "outcome:RLT.KF005.convolution_garbling_iff": "PASS",
+     "closure:RLT.KF005.convolution_garbling_iff": "PASS"
+    }
+   }
+  },
+  {
+   "id": "KI-DEFINITIONS",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Are the definitions of the proof export those of ChallengeI.lean?",
+   "spec": {
+    "action": "correspond",
+    "left": "CHALLENGE",
+    "right": "SOLUTION",
+    "profile": "kernel",
+    "targets": [
+     "RLT.KF005.spanFT",
+     "RLT.KF005.shift",
+     "RLT.KF005.Transfer",
+     "RLT.KF005.filtSym",
+     "RLT.KF005.IsFilter",
+     "RLT.KF005.sint",
+     "RLT.KF005.IsConv",
+     "RLT.KF005.transferOf",
+     "RLT.KF005.impulse",
+     "RLT.KF005.Realises",
+     "RLT.KF005.LinGarbling"
+    ]
+   },
+   "expect": {
+    "native": "CORRESPONDS"
+   }
+  },
+  {
+   "id": "KI-ENGINES",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Do OxiLean and the pinned Nanoda build replay the export alike?",
+   "spec": {
+    "action": "compare",
+    "export": "SOLUTION",
+    "targets": [
+     "RLT.KF005.filter_cross_spectrum",
+     "RLT.KF005.realised_cross_spectrum",
+     "RLT.KF005.transfer_eq_one_on",
+     "RLT.KF005.transfer_eq_one",
+     "RLT.KF005.linear_part_eq",
+     "RLT.KF005.spectral_balance",
+     "RLT.KF005.noise_density",
+     "RLT.KF005.difference_nonneg",
+     "RLT.KF005.noise_law",
+     "RLT.KF005.density_unique",
+     "RLT.KF005.IsConv.isFilter",
+     "RLT.KF005.transfer_one_iff_impulse",
+     "RLT.KF005.proposition_7_5_2",
+     "RLT.KF005.isConv_impulse",
+     "RLT.KF005.isConv_of_paths",
+     "RLT.KF005.garbling_is_causal",
+     "RLT.KF005.convolution_garbling_iff"
+    ],
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ]
+   },
+   "expect": {
+    "native": "COMPARED",
+    "fields": {
+     "outcome:oxilean:RLT.KF005.filter_cross_spectrum": "PASS",
+     "closure:oxilean:RLT.KF005.filter_cross_spectrum": "PASS",
+     "outcome:nanoda:RLT.KF005.filter_cross_spectrum": "PASS",
+     "closure:nanoda:RLT.KF005.filter_cross_spectrum": "PASS",
+     "export_replay_class:RLT.KF005.filter_cross_spectrum": "agree_pass",
+     "outcome:oxilean:RLT.KF005.realised_cross_spectrum": "PASS",
+     "closure:oxilean:RLT.KF005.realised_cross_spectrum": "PASS",
+     "outcome:nanoda:RLT.KF005.realised_cross_spectrum": "PASS",
+     "closure:nanoda:RLT.KF005.realised_cross_spectrum": "PASS",
+     "export_replay_class:RLT.KF005.realised_cross_spectrum": "agree_pass",
+     "outcome:oxilean:RLT.KF005.transfer_eq_one_on": "PASS",
+     "closure:oxilean:RLT.KF005.transfer_eq_one_on": "PASS",
+     "outcome:nanoda:RLT.KF005.transfer_eq_one_on": "PASS",
+     "closure:nanoda:RLT.KF005.transfer_eq_one_on": "PASS",
+     "export_replay_class:RLT.KF005.transfer_eq_one_on": "agree_pass",
+     "outcome:oxilean:RLT.KF005.transfer_eq_one": "PASS",
+     "closure:oxilean:RLT.KF005.transfer_eq_one": "PASS",
+     "outcome:nanoda:RLT.KF005.transfer_eq_one": "PASS",
+     "closure:nanoda:RLT.KF005.transfer_eq_one": "PASS",
+     "export_replay_class:RLT.KF005.transfer_eq_one": "agree_pass",
+     "outcome:oxilean:RLT.KF005.linear_part_eq": "PASS",
+     "closure:oxilean:RLT.KF005.linear_part_eq": "PASS",
+     "outcome:nanoda:RLT.KF005.linear_part_eq": "PASS",
+     "closure:nanoda:RLT.KF005.linear_part_eq": "PASS",
+     "export_replay_class:RLT.KF005.linear_part_eq": "agree_pass",
+     "outcome:oxilean:RLT.KF005.spectral_balance": "PASS",
+     "closure:oxilean:RLT.KF005.spectral_balance": "PASS",
+     "outcome:nanoda:RLT.KF005.spectral_balance": "PASS",
+     "closure:nanoda:RLT.KF005.spectral_balance": "PASS",
+     "export_replay_class:RLT.KF005.spectral_balance": "agree_pass",
+     "outcome:oxilean:RLT.KF005.noise_density": "PASS",
+     "closure:oxilean:RLT.KF005.noise_density": "PASS",
+     "outcome:nanoda:RLT.KF005.noise_density": "PASS",
+     "closure:nanoda:RLT.KF005.noise_density": "PASS",
+     "export_replay_class:RLT.KF005.noise_density": "agree_pass",
+     "outcome:oxilean:RLT.KF005.difference_nonneg": "PASS",
+     "closure:oxilean:RLT.KF005.difference_nonneg": "PASS",
+     "outcome:nanoda:RLT.KF005.difference_nonneg": "PASS",
+     "closure:nanoda:RLT.KF005.difference_nonneg": "PASS",
+     "export_replay_class:RLT.KF005.difference_nonneg": "agree_pass",
+     "outcome:oxilean:RLT.KF005.noise_law": "PASS",
+     "closure:oxilean:RLT.KF005.noise_law": "PASS",
+     "outcome:nanoda:RLT.KF005.noise_law": "PASS",
+     "closure:nanoda:RLT.KF005.noise_law": "PASS",
+     "export_replay_class:RLT.KF005.noise_law": "agree_pass",
+     "outcome:oxilean:RLT.KF005.density_unique": "PASS",
+     "closure:oxilean:RLT.KF005.density_unique": "PASS",
+     "outcome:nanoda:RLT.KF005.density_unique": "PASS",
+     "closure:nanoda:RLT.KF005.density_unique": "PASS",
+     "export_replay_class:RLT.KF005.density_unique": "agree_pass",
+     "outcome:oxilean:RLT.KF005.IsConv.isFilter": "PASS",
+     "closure:oxilean:RLT.KF005.IsConv.isFilter": "PASS",
+     "outcome:nanoda:RLT.KF005.IsConv.isFilter": "PASS",
+     "closure:nanoda:RLT.KF005.IsConv.isFilter": "PASS",
+     "export_replay_class:RLT.KF005.IsConv.isFilter": "agree_pass",
+     "outcome:oxilean:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "closure:oxilean:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "outcome:nanoda:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "closure:nanoda:RLT.KF005.transfer_one_iff_impulse": "PASS",
+     "export_replay_class:RLT.KF005.transfer_one_iff_impulse": "agree_pass",
+     "outcome:oxilean:RLT.KF005.proposition_7_5_2": "PASS",
+     "closure:oxilean:RLT.KF005.proposition_7_5_2": "PASS",
+     "outcome:nanoda:RLT.KF005.proposition_7_5_2": "PASS",
+     "closure:nanoda:RLT.KF005.proposition_7_5_2": "PASS",
+     "export_replay_class:RLT.KF005.proposition_7_5_2": "agree_pass",
+     "outcome:oxilean:RLT.KF005.isConv_impulse": "PASS",
+     "closure:oxilean:RLT.KF005.isConv_impulse": "PASS",
+     "outcome:nanoda:RLT.KF005.isConv_impulse": "PASS",
+     "closure:nanoda:RLT.KF005.isConv_impulse": "PASS",
+     "export_replay_class:RLT.KF005.isConv_impulse": "agree_pass",
+     "outcome:oxilean:RLT.KF005.isConv_of_paths": "PASS",
+     "closure:oxilean:RLT.KF005.isConv_of_paths": "PASS",
+     "outcome:nanoda:RLT.KF005.isConv_of_paths": "PASS",
+     "closure:nanoda:RLT.KF005.isConv_of_paths": "PASS",
+     "export_replay_class:RLT.KF005.isConv_of_paths": "agree_pass",
+     "outcome:oxilean:RLT.KF005.garbling_is_causal": "PASS",
+     "closure:oxilean:RLT.KF005.garbling_is_causal": "PASS",
+     "outcome:nanoda:RLT.KF005.garbling_is_causal": "PASS",
+     "closure:nanoda:RLT.KF005.garbling_is_causal": "PASS",
+     "export_replay_class:RLT.KF005.garbling_is_causal": "agree_pass",
+     "outcome:oxilean:RLT.KF005.convolution_garbling_iff": "PASS",
+     "closure:oxilean:RLT.KF005.convolution_garbling_iff": "PASS",
+     "outcome:nanoda:RLT.KF005.convolution_garbling_iff": "PASS",
+     "closure:nanoda:RLT.KF005.convolution_garbling_iff": "PASS",
+     "export_replay_class:RLT.KF005.convolution_garbling_iff": "agree_pass"
+    }
+   }
+  },
+  {
+   "id": "NC-ENGINES",
+   "workflow": "RLT-OP-003",
+   "role": "claim",
+   "required": true,
+   "question": "Do both engines replay the refutations of the altered statements?",
+   "spec": {
+    "action": "compare",
+    "export": "CONTROLS",
+    "targets": [
+     "RLT.KF005.ncI01_no_signal",
+     "RLT.KF005.ncI02_band_gap",
+     "RLT.KF005.ncI03_dependent_on_signal",
+     "RLT.KF005.ncI04_dependent_on_observation",
+     "RLT.KF005.ncI05_separate_laws",
+     "RLT.KF005.ncI06_one_frequency",
+     "RLT.KF005.ncI07_reversed",
+     "RLT.KF005.pcI_strict"
+    ],
+    "engines": [
+     "oxilean",
+     "nanoda"
+    ]
+   },
+   "expect": {
+    "native": "COMPARED",
+    "fields": {
+     "outcome:oxilean:RLT.KF005.ncI01_no_signal": "PASS",
+     "closure:oxilean:RLT.KF005.ncI01_no_signal": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI01_no_signal": "PASS",
+     "closure:nanoda:RLT.KF005.ncI01_no_signal": "PASS",
+     "export_replay_class:RLT.KF005.ncI01_no_signal": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI02_band_gap": "PASS",
+     "closure:oxilean:RLT.KF005.ncI02_band_gap": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI02_band_gap": "PASS",
+     "closure:nanoda:RLT.KF005.ncI02_band_gap": "PASS",
+     "export_replay_class:RLT.KF005.ncI02_band_gap": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI03_dependent_on_signal": "PASS",
+     "closure:oxilean:RLT.KF005.ncI03_dependent_on_signal": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI03_dependent_on_signal": "PASS",
+     "closure:nanoda:RLT.KF005.ncI03_dependent_on_signal": "PASS",
+     "export_replay_class:RLT.KF005.ncI03_dependent_on_signal": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI04_dependent_on_observation": "PASS",
+     "closure:oxilean:RLT.KF005.ncI04_dependent_on_observation": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI04_dependent_on_observation": "PASS",
+     "closure:nanoda:RLT.KF005.ncI04_dependent_on_observation": "PASS",
+     "export_replay_class:RLT.KF005.ncI04_dependent_on_observation": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI05_separate_laws": "PASS",
+     "closure:oxilean:RLT.KF005.ncI05_separate_laws": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI05_separate_laws": "PASS",
+     "closure:nanoda:RLT.KF005.ncI05_separate_laws": "PASS",
+     "export_replay_class:RLT.KF005.ncI05_separate_laws": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI06_one_frequency": "PASS",
+     "closure:oxilean:RLT.KF005.ncI06_one_frequency": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI06_one_frequency": "PASS",
+     "closure:nanoda:RLT.KF005.ncI06_one_frequency": "PASS",
+     "export_replay_class:RLT.KF005.ncI06_one_frequency": "agree_pass",
+     "outcome:oxilean:RLT.KF005.ncI07_reversed": "PASS",
+     "closure:oxilean:RLT.KF005.ncI07_reversed": "PASS",
+     "outcome:nanoda:RLT.KF005.ncI07_reversed": "PASS",
+     "closure:nanoda:RLT.KF005.ncI07_reversed": "PASS",
+     "export_replay_class:RLT.KF005.ncI07_reversed": "agree_pass",
+     "outcome:oxilean:RLT.KF005.pcI_strict": "PASS",
+     "closure:oxilean:RLT.KF005.pcI_strict": "PASS",
+     "outcome:nanoda:RLT.KF005.pcI_strict": "PASS",
+     "closure:nanoda:RLT.KF005.pcI_strict": "PASS",
+     "export_replay_class:RLT.KF005.pcI_strict": "agree_pass"
+    }
+   },
+   "note": "Replay only: the statements of the refutations are read in Controls.lean."
+  },
+  {
+   "id": "CT-REVERSED",
+   "workflow": "RLT-OP-003",
+   "role": "control",
+   "required": true,
+   "question": "Is the proof of Proposition 7.5(2) refused as a proof of the statement with the difference of the densities reversed?",
+   "spec": {
+    "action": "verify",
+    "export": "SOLUTION",
+    "challenge": "CHALLENGE-WRONG",
+    "targets": [
+     "RLT.KF005.proposition_7_5_2"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "NOT_ESTABLISHED",
+    "fields": {
+     "outcome:RLT.KF005.proposition_7_5_2": "PASS",
+     "requirement:RLT.KF005.proposition_7_5_2:statement_correspondence": "FAILED"
+    }
+   }
+  },
+  {
+   "id": "CT-ADMITTED",
+   "workflow": "RLT-OP-003",
+   "role": "control",
+   "required": true,
+   "question": "Is an admitted proof of the right statement refused by the axiom policy?",
+   "spec": {
+    "action": "verify",
+    "export": "ADMITTED",
+    "challenge": "CHALLENGE",
+    "targets": [
+     "RLT.KF005.proposition_7_5_2"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "expect": {
+    "native": "NOT_ESTABLISHED",
+    "fields": {
+     "requirement:RLT.KF005.proposition_7_5_2:axiom_policy": "FAILED"
+    }
+   }
+  },
+  {
+   "id": "EV-INVENTORY",
+   "workflow": "RLT-OP-005",
+   "role": "claim",
+   "required": true,
+   "question": "Are the thesis, the source register, the registration, the Lean files and the manifest the registered bytes?",
+   "spec": {
+    "artifacts": [
+     "THESIS",
+     "SOURCES",
+     "REGISTRATION-DOC",
+     "LEAN-DEFS",
+     "LEAN-SPECTRA",
+     "LEAN-TRANSFER",
+     "LEAN-NOISE",
+     "LEAN-IMPULSE",
+     "LEAN-BAND",
+     "LEAN-CONTROLS",
+     "LEAN-CHALLENGE",
+     "LEAN-MANIFEST"
+    ]
+   },
+   "expect": {
+    "native": "INVENTORY_COMPLETE"
+   }
+  }
+ ],
+ "physical_records": [
+  {
+   "id": "PH-MODEL",
+   "artifact": "THESIS",
+   "statement": "A given signal, sensor or sweep follows the Gaussian model. Outside this work, recorded as such."
+  }
+ ],
+ "limitations": [
+  "h is a finite signed measure and h * Y a mean-square integral; for general transfer functions the conclusion is that the operator is the identity. Both are readings, open to the author.",
+  "Signal and noise are independent as processes; both are Gaussian.",
+  "That ChallengeI.lean says what the thesis says is a reading, recorded in CORRESPONDENCE.md and open to review.",
+  "The RLT kernel checks arithmetic of the natural numbers. It has no measure theory, so it establishes nothing here.",
+  "Both engines read one export written by one exporter.",
+  "Prepared for the deferred SDK integration; no workspace has replayed this registration."
+ ]
+}
