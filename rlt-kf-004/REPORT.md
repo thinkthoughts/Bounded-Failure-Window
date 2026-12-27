@@ -20,7 +20,7 @@
 
 The theorem's hypotheses are the two models and S_s > 0 a.e. The linear conditional mean, the smoothing error formula, the laws of the garblings and the existence of the added noise are all proved. The model itself is proved to exist for every Ornstein–Uhlenbeck signal and every admissible noise density. By the rule fixed before the proofs (section 5) this is PROVED.
 
-The classification is about the mathematical model. The reading of the thesis awaits John Holder: [twelve questions](AUTHOR_QUESTIONS.md). RLT-RV reconciliation is deferred.
+The classification is about the mathematical model. John Holder accepted all twelve readings: [unchanged questions](AUTHOR_QUESTIONS.md) and [recipient-relayed author reading](AUTHOR_READING.md). RLT-RV reconciliation is deferred.
 
 ## The dependency graph, discharged
 
@@ -82,7 +82,7 @@ This was the first clean run and the first engine replay; both passed. Proof scr
 
 **Independent VPS acceptance: 28/28 PASS (engine scope).** A separate clean VPS replay of `f5face0ebab66479cbc477f6c281b987c790270e` exited 0 with no local changes. The sealed [VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5abd5615191181bc48d4fb70aab4ddac0659da13/rlt-kf-004/evidence/vps-acceptance) was published at `5abd5615191181bc48d4fb70aab4ddac0659da13`; all 64 listed file digests and the manifest were independently checked against the published copies. Manifest SHA-256: `17731da0d42f94b609b9154b8be595e49177fe124f3ad7eb66016229362c0a00`.
 
-Theorem 7.6 is proved for the registered Gaussian model; the twelve author-correspondence questions remain pending. Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
+Theorem 7.6 is proved for the registered Gaussian model; all twelve author-correspondence readings are accepted ([recipient-relayed record](AUTHOR_READING.md), December 27, 2026). Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
 
 To reproduce the engine-scope run again, use the command below and verify the resulting evidence manifest separately.
 
@@ -99,3 +99,7 @@ Accept when all of these hold:
 3. the closing line begins `exit 0`.
 
 The original developer report and its sealed evidence follow the source commit and change neither proofs nor scripts. The subsequent independent VPS evidence publication and this documentation update likewise leave them unchanged.
+
+## Agreed next research order
+
+Proposition 7.5(2), then Corollary 7.3, then a joint decision on SDK/RV integration, followed by Corollary 7.4 and sharpness results 7.8–7.9. These are planned stages, not proved results of 004. See [author reading](AUTHOR_READING.md).
