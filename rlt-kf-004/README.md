@@ -8,7 +8,7 @@ Read first: [`REPORT.md`](REPORT.md). Registration, made before the proofs: [`RE
 
 **Independent VPS acceptance: 28/28 PASS (engine scope).** A separate clean VPS replay of `f5face0ebab66479cbc477f6c281b987c790270e` exited 0 with no local changes. The sealed [VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5abd5615191181bc48d4fb70aab4ddac0659da13/rlt-kf-004/evidence/vps-acceptance) was published at `5abd5615191181bc48d4fb70aab4ddac0659da13`; all 64 listed file digests and the manifest were independently checked against the published copies. Manifest SHA-256: `17731da0d42f94b609b9154b8be595e49177fe124f3ad7eb66016229362c0a00`.
 
-Theorem 7.6 is proved for the registered Gaussian model; the twelve author-correspondence questions remain pending. Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
+Theorem 7.6 is proved for the registered Gaussian model; all twelve author-correspondence readings are accepted ([recipient-relayed record](AUTHOR_READING.md), December 27, 2026). Full RLT SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN (deferred by agreement). This is not an RV-reconciled result or physical validation. Earlier sealed evidence and requirements matrices are unchanged.
 
 To reproduce the engine-scope run again, use the command below and verify the resulting evidence manifest separately.
 
@@ -53,3 +53,7 @@ Lean alone: `cd rlt-kf-004/lean && lake exe cache get && lake build RltKf004`.
 Thesis PDF `d5e9e884…` at `99ff3d16`; baseline `261cabed`; Lean v4.37.0 (`8ace68f1`); Mathlib `b19a33db`; the accepted packages 001A/B, 001C, 001D and 003 by path; OxiLean 0.1.7 (`906967a9`); Nanoda `7aa17cf6`, variant `pinned`.
 
 Code in this directory is offered under the repository's MIT license; the text under CC BY 4.0.
+
+## Agreed next research order
+
+Proposition 7.5(2), then Corollary 7.3, then a joint decision on SDK/RV integration, followed by Corollary 7.4 and sharpness results 7.8–7.9. These are planned stages, not proved results of 004. See [author reading](AUTHOR_READING.md).
