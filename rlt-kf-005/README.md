@@ -4,7 +4,11 @@ If a filter h followed by independent noise turns one Gaussian observation of a 
 
 Read first: [`REPORT.md`](REPORT.md). Registration, made before the proofs: [`REGISTRATION.md`](REGISTRATION.md). Statement by statement: [`CORRESPONDENCE.md`](CORRESPONDENCE.md). Questions for the author: [`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md).
 
-## Independent VPS acceptance: pending
+## Independent VPS acceptance
+
+**Independent VPS acceptance: 24/24 PASS (engine scope).** Clean source `14f6807d79a0d7ab415790fff9c4e69db67d0e47`, Python 3.10.12, exit 0, no local changes. [Published VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5044eb3a2e40a22ced63bf74598361061cd99271/rlt-kf-005/evidence/vps-acceptance): all 56 listed file hashes and the manifest were checked against the published repository bytes. Manifest SHA-256: `47506dafea50b6566938f426bfc95d19ba6d04bf1763155f33a7d17419b8af1f`. Author correspondence remains pending; full SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN/deferred. No physical validation or RV reconciliation is claimed.
+
+To reproduce again:
 
 About 25 to 35 minutes on two cores, 13 GB of disk, 6 GB of free memory, Python 3.10 or later. The backend paths default to those of the earlier acceptances.
 
