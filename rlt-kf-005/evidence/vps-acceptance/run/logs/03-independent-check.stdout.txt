@@ -1,0 +1,33 @@
+== A. cyclic time, exact (KI-X1, X2, H1, H2, I, B, N1, N2)
+PASS  Z_3, signal spectrum [2, 5]: solutions of the cross-covariance equation, dimension 0 (all linear G), 0 (time-invariant); zeros of the spectrum 0; G = identity
+PASS  Z_3, signal spectrum [0, 3]: solutions of the cross-covariance equation, dimension 3 (all linear G), 1 (time-invariant); zeros of the spectrum 1
+PASS  Z_3, signal spectrum [4, 0]: solutions of the cross-covariance equation, dimension 6 (all linear G), 2 (time-invariant); zeros of the spectrum 2
+PASS  Z_4, signal spectrum [1, 2, 3]: solutions of the cross-covariance equation, dimension 0 (all linear G), 0 (time-invariant); zeros of the spectrum 0; G = identity
+PASS  Z_4, signal spectrum [1, 0, 2]: solutions of the cross-covariance equation, dimension 8 (all linear G), 2 (time-invariant); zeros of the spectrum 2
+PASS  Z_4, signal spectrum [0, 0, 5]: solutions of the cross-covariance equation, dimension 12 (all linear G), 3 (time-invariant); zeros of the spectrum 3
+PASS  Z_4, signal spectrum [1, 2, 0]: solutions of the cross-covariance equation, dimension 4 (all linear G), 1 (time-invariant); zeros of the spectrum 1
+PASS  Z_6, signal spectrum [3, 1, 4, 1]: solutions of the cross-covariance equation, dimension 0 (all linear G), 0 (time-invariant); zeros of the spectrum 0; G = identity
+PASS  Z_6, signal spectrum [3, 1, 0, 0]: solutions of the cross-covariance equation, dimension 18 (all linear G), 3 (time-invariant); zeros of the spectrum 3
+PASS  Z_6, signal spectrum [0, 2, 0, 1]: solutions of the cross-covariance equation, dimension 18 (all linear G), 3 (time-invariant); zeros of the spectrum 3
+PASS  Z_6, signal spectrum [0, 0, 0, 0]: solutions of the cross-covariance equation, dimension 36 (all linear G), 6 (time-invariant); zeros of the spectrum 6
+PASS  Z_6, G = identity: the added noise needs the spectrum ['4', '0', '1', '4'] = S1 - S2; a covariance: True
+PASS  Z_4, G = identity: the added noise needs the spectrum ['0', '-1', '1/2'] = S1 - S2; a covariance: False
+PASS  Z_3, G = identity: the added noise needs the spectrum ['0', '3'] = S1 - S2; a covariance: True
+PASS  Z_6, a filter H other than 1: spectrum of what is left for n = S_s + S1 - |H|^2 (S_s + S2) (KI-B)
+== B. impulses at integer delays, signal covariance q^|t|, exact (KI-M2, KI-P)
+PASS  delays 0..5: the only weights with Cov(s, h * s) = Cov(s, s) are those of the impulse; determinant 243/1024
+PASS  delays -3..3: the only weights with Cov(s, h * s) = Cov(s, s) are those of the impulse; determinant 729/4096
+PASS  contrast, a signal with one spectral line: rank 2 of 6, so causal weights other than the impulse exist
+== C. continuous time, numerical (KI-X1, M1, B, U and the control signal)
+PASS  cross moments E[s(t) (h*Y)(I)], time domain against Re(H 1_I e^(-itw)) S_s: largest gap 2.3e-08 in 15 cases
+PASS  variance of (h*Y)(I), time domain against |H|^2 |1_I|^2 (S_s + S2): largest gap 1.6e-07 in 3 cases
+PASS  control signal: transform of 2(1 - cos u)/u^2 is 2 pi (1 - |w|)+, zero outside the band: largest gap 8.9e-07
+PASS  NC-I06: H changed by 1 on [-e, e] moves Z(I) by 6e-02, 6e-03, 6e-04, 6e-05 in mean square: nothing for one frequency
+== D. registered controls on cyclic time, exact
+PASS  NC-I01: no signal, h = 0, n white of density 1: law of theta_1; S1 - S2 = -1
+PASS  NC-I02: signal in a band, H = 1 there and 0 outside, n outside the band: law of theta_1 with H other than 1, S_n other than S1 - S2 = 0
+PASS  NC-I03: h = 0, n = Y2: law of theta_1; Cov(n, s) = Cs is not zero
+PASS  NC-I04: h = delta, n = -2 N2: law of theta_1; Cov(n, s) = 0, Cov(n, Y2) = -2 S2, S_n = 4 S2 in place of 0
+PASS  NC-I05: h = -delta, n = 0: Y' has its law, the pair (s, Y') has not
+PASS  PC-I and NC-I07: densities 2 and 1, h = delta, S_n = 1 = S1 - S2; the reversed difference is -1, no spectrum
+RESULT PASS
