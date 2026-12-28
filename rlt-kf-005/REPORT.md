@@ -7,6 +7,7 @@
 | `6275799081a47c16311564e3f70a25031fc807de` | accepted baseline |
 | `7debff1605e4dfbbe80bbfbff45cb682cdb8c057` | registration, before any proof |
 | `14f6807d79a0d7ab415790fff9c4e69db67d0e47` | proofs, controls, checks: **the source to reproduce** |
+| `5044eb3a2e40a22ced63bf74598361061cd99271` | independent VPS evidence publication |
 
 ## Result
 
@@ -43,6 +44,8 @@ The spectral argument ends at "H = 1 almost everywhere". For finite measures, H 
 
 ## Verification
 
+**Independent VPS acceptance: 24/24 PASS (engine scope).** Clean source `14f6807d79a0d7ab415790fff9c4e69db67d0e47`, Python 3.10.12, exit 0, no local changes. [Published VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5044eb3a2e40a22ced63bf74598361061cd99271/rlt-kf-005/evidence/vps-acceptance): all 56 listed file hashes and the manifest were checked against the published repository bytes. Manifest SHA-256: `47506dafea50b6566938f426bfc95d19ba6d04bf1763155f33a7d17419b8af1f`. Author correspondence remains pending; full SDK workspace, RLT statement digests and RLT-RV remain NOT_RUN/deferred. No physical validation or RV reconciliation is claimed.
+
 Developer clean clone of `14f6807`, Python 3.10.20: **24 of 24 steps PASS** ([`evidence/run-14f6807`](evidence/run-14f6807)).
 
 | Check | Outcome |
@@ -65,7 +68,7 @@ This was the first clean run and it passed, as did the engine replay before it. 
 
 ## Open
 
-- **Independent VPS acceptance: pending** (Dan Hawkley).
+- **Independent VPS acceptance: PASS (24/24 engine-scope stages)** (Dan Hawkley); sealed evidence published.
 - **Author reading: pending** (John Holder, twelve questions).
 - **RLT SDK workspace, RLT statement digests, RLT-RV: NOT_RUN**, deferred by agreement. `rlt/` holds untested registrations.
 - **Outside**: Corollaries 7.3 and 7.4, Theorems 7.8 and 7.9, nonlinear garblings beyond Theorem 7.6, non-Gaussian noise.
