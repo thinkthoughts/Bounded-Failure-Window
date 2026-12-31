@@ -1,0 +1,122 @@
+{
+ "format": "rlt-kf-006/sources/1",
+ "work": "Holder, J. (2026), doi:10.5281/zenodo.23755886, version 1.1, CC BY 4.0",
+ "commit": "99ff3d16c88d8a65b24cc32129a87c2230d97be3",
+ "evidence_baseline": "c1abcf0cfab584c4824de8ab20643947c962e38e",
+ "files": [
+  {
+   "path": "thesis/Holder_2026_Shape_Classification_of_Failure-Sets.pdf",
+   "sha256": "d5e9e884c262df1fe6f7f6ed5604887b41f1b1acd0bcbc9805520dac31ca45ea"
+  }
+ ],
+ "pdf_passages": [
+  {
+   "id": "S-2.1-H1",
+   "page": 17,
+   "printed": 7,
+   "text": [
+    "θ ranges over D = (θ− , θ+ ), with −∞ ≤ θ− < θ+ ≤ ∞.",
+    "never belong to D."
+   ]
+  },
+  {
+   "id": "S-2.1-H2P",
+   "page": 17,
+   "printed": 7,
+   "text": [
+    "H2′ (plateaus). As H2, but finitely many pieces may be constant."
+   ]
+  },
+  {
+   "id": "S-2.4",
+   "page": 20,
+   "printed": 10,
+   "text": [
+    "Theorem 2.4 (plateaus). Under H2′ instead of H2, Theorem 2.2 holds with three changes.",
+    "carries a ray if and only if R2 < L."
+   ]
+  },
+  {
+   "id": "S-6.3-METRICS",
+   "page": 46,
+   "printed": 36,
+   "text": [
+    "the periodic error curve",
+    "the time average over the period"
+   ]
+  },
+  {
+   "id": "S-7.1-DEF",
+   "page": 54,
+   "printed": 44,
+   "text": [
+    "Definition 7.1 (causal garbling).",
+    "has the same joint law as"
+   ]
+  },
+  {
+   "id": "S-7.2",
+   "page": 54,
+   "printed": 44,
+   "text": [
+    "Theorem 7.2 (monotonicity under causal garbling). If θ1 ⪯c θ2 , then P(θ2 ) ≤ P(θ1 ).",
+    "The argument is pointwise in t, so it holds for cyclostationary observations too."
+   ]
+  },
+  {
+   "id": "S-7.3",
+   "page": 55,
+   "printed": 45,
+   "text": [
+    "Corollary 7.3 (no optimal windows along causal orderings). Suppose θ1 < θ2 implies θ1 ⪯c θ2 on the whole domain.",
+    "If moreover P is continuous (and satisfies H2′), the optimal failure set is Empty, All, or a lower ray at every R2 .",
+    "Windows, two rays and mixed classes are impossible."
+   ]
+  },
+  {
+   "id": "S-7.3-PF",
+   "page": 55,
+   "printed": 45,
+   "text": [
+    "it is open, hence Empty, the whole domain, or (θ− , x). Plateaus are allowed by Theorem 2.4."
+   ]
+  },
+  {
+   "id": "S-7.12",
+   "page": 59,
+   "printed": 49,
+   "text": [
+    "Counterexample 7.12 (pathwise order is not enough).",
+    "Definition 7.1 must be causal."
+   ]
+  },
+  {
+   "id": "S-7.16",
+   "page": 60,
+   "printed": 50,
+   "text": [
+    "Proposition 7.16 (M-P is not a causal-garbling family)."
+   ]
+  }
+ ],
+ "register": {
+  "path": "classification/Appendix_A_Register.md",
+  "contains": "| 7.3 | Corollary | No optimal windows along causal orderings |"
+ },
+ "author_reading_003": {
+  "path": "rlt-kf-003/AUTHOR_READING.md",
+  "contains": "Integrated observation is intended"
+ },
+ "author_reading_001d": {
+  "path": "rlt-kf-001d-stochastic/AUTHOR_READING.md",
+  "contains": "Kalman–Bucy optimality is used only as the existing Proposition 3.5 premise"
+ },
+ "author_reading_004": {
+  "path": "rlt-kf-004/AUTHOR_READING.md",
+  "contains": "12/12 author readings accepted"
+ },
+ "author_reading_005": {
+  "path": "rlt-kf-005/AUTHOR_READING.md",
+  "contains": "7.3 uses no filter class at all"
+ }
+}
