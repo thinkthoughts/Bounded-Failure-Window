@@ -1,0 +1,5 @@
+Linux srv838187 6.8.0-163-generic #163~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 23:03:08 UTC  x86_64 x86_64 x86_64 GNU/Linux
+Python 3.10.12
+               total        used        free      shared  buff/cache   available
+Mem:              31           1           5           0          25          29
+Swap:              7           0           7
