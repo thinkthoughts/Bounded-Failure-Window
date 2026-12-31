@@ -1,0 +1,13 @@
+{"schema": "rlt-rv/compliance/v1",
+ "claims": [
+  {"requirement": "KJ-R01", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sources.json"]},
+  {"requirement": "KJ-R02", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Order.lean"]},
+  {"requirement": "KJ-R03", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Order.lean"]},
+  {"requirement": "KJ-R04", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Ends.lean"]},
+  {"requirement": "KJ-R05", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Shape.lean"]},
+  {"requirement": "KJ-R06", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Phase.lean"]},
+  {"requirement": "KJ-R07", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Realise.lean"]},
+  {"requirement": "KJ-R08", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/Controls.lean"]},
+  {"requirement": "KJ-R09", "status": "PASS", "basis": "VERIFIED", "evidence": ["evidence/sweep_independent.py"]},
+  {"requirement": "KJ-R10", "status": "PASS", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]},
+  {"requirement": "KJ-R11", "status": "NOT_RUN", "basis": "READ", "evidence": ["evidence/CORRESPONDENCE.md"]}]}

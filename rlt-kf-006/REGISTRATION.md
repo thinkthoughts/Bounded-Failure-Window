@@ -156,3 +156,15 @@ Outside: Corollary 7.4, Theorems 7.8, 7.9 and 7.15, proofs of Propositions 3.5 a
 ## Changes after registration
 
 None at registration.
+
+No target, premise, classification rule or control was removed or weakened.
+
+1. **Statements per row.** The 25 rows are 30 Lean statements. KJ-C2 is the combined theorem `corollary_7_3_cyclostationary`, which covers fixed time, worst phase, best phase and own-period average at once; KJ-C7 adds the comparison of two periodic curves on which it rests.
+2. **KJ-S6** is stated for a bounded open interval and for ℝ, the two kinds of end.
+3. **KJ-S7**, first half, is stated for non-increasing curves.
+4. **KJ-O5** claims the class of the precision sweep, which follows from the order alone. Its open right end rests on continuity of P(Π); that comes from the formula of Proposition 3.5, outside this work.
+5. **KJ-C6 and KJ-C2** ask that the observations available at t grow with t (`Monotone A`), as they do for (≤ t) and (< t).
+6. **Spaces.** Signal, observation and probability spaces are of Lean's lowest universe `Type`. The domain of Definition 7.1 allows any index set for observations with a preorder.
+7. **NC-J05** uses fair bits at integer times and a unit delay chosen by a coin, so that the error is exact; Proposition 7.11's own error formula enters as a premise in NC-J11 only.
+8. **NC-J03, J04 and J10** are statements about curves. By KJ-O6 every non-increasing curve with values in [0, 1], hence those of NC-J03 and NC-J04, is the error of a causally ordered sweep up to the variance of the signal. NC-J10 is claimed for curves only.
+9. **Independent program.** NC-J01 is examined with an exact rational staircase in place of the sine staircase of the Lean proof.

@@ -1,0 +1,13 @@
+{"schema": "rlt-rv/requirements/v1",
+ "requirements": [
+  {"id": "KJ-R01", "title": "The registered source is the published v1.1 PDF, byte for byte", "mandatory": true, "verification": "integrity", "artifacts": ["requirements/assets/Holder_2026_Shape_Classification_of_Failure-Sets.pdf"]},
+  {"id": "KJ-R02", "title": "Theorem 7.2 for every lower set of observation times", "mandatory": true},
+  {"id": "KJ-R03", "title": "Corollary 7.3 and its reverse, without H2'", "mandatory": true},
+  {"id": "KJ-R04", "title": "Failure sets of continuous monotone curves on all nine types of interval", "mandatory": true},
+  {"id": "KJ-R05", "title": "Plateaus, equality and thresholds", "mandatory": true},
+  {"id": "KJ-R06", "title": "Cyclostationary sweeps: fixed time, worst phase, best phase, own-period average", "mandatory": true},
+  {"id": "KJ-R07", "title": "Every non-increasing curve is the error of a causally ordered sweep", "mandatory": true},
+  {"id": "KJ-R08", "title": "Every registered altered hypothesis is refuted, and a strict instance exists", "mandatory": true},
+  {"id": "KJ-R09", "title": "The registered statements and controls hold under an independent computation", "mandatory": true},
+  {"id": "KJ-R10", "title": "ChallengeJ.lean states what the thesis states (a reading)", "mandatory": true},
+  {"id": "KJ-R11", "title": "A physical sweep satisfies Definition 7.1", "mandatory": false}]}
