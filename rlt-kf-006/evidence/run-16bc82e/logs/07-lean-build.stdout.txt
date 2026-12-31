@@ -1,0 +1,181 @@
+✔ [18452/18464] Built RltKf001D.Pathwise (16s)
+⚠ [18456/18496] Built RltKf003.Garbling (18s)
+warning: RltKf003/Garbling.lean:222:39: Variable name `iΩ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _iΩ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RltKf003/Garbling.lean:222:84: Variable name `hμ₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18461/18517] Built RltKf001.NormalForm (2.5s)
+✔ [18463/18517] Built RltKf001D.Moments (5.3s)
+✔ [18465/18517] Built RltKf006.CarrierCmd (1.8s)
+✔ [18467/18517] Built RltKf001.NegativeControls (1.0s)
+✔ [18469/18517] Built RltKf001C.Envelope (8.5s)
+⚠ [18471/18517] Built RltKf001D.Law (10s)
+warning: RltKf001D/Law.lean:69:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:91:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: RltKf001D/Law.lean:194:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RltKf001D/Law.lean:195:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:247:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:258:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:269:81: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: RltKf001D/Law.lean:315:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18473/18517] Built RltKf001D.Relay (3.4s)
+⚠ [18475/18517] Built RltKf001D.Existence (3.9s)
+warning: RltKf001D/Existence.lean:242:47: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:278:80: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: RltKf001D/Existence.lean:314:18: Variable name `mΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18477/18517] Built RltKf004.Basic (2.3s)
+✔ [18479/18517] Built RltKf004.Defs (2.5s)
+✔ [18481/18517] Built RltKf004.Gauss (4.5s)
+✔ [18483/18517] Built RltKf004.Spectral (4.8s)
+✔ [18485/18517] Built RltKf004.Model (3.2s)
+✔ [18487/18517] Built RltKf004.Smoothing (5.6s)
+✔ [18489/18517] Built RltKf004.Existence (3.2s)
+✔ [18491/18517] Built RltKf004.Signal (3.4s)
+✔ [18493/18517] Built RltKf004.Orderings (3.3s)
+✔ [18495/18517] Built RltKf004.Bridge (4.7s)
+✔ [18497/18517] Built RltKf006.Defs (2.5s)
+✔ [18499/18517] Built RltKf006.Shape (2.9s)
+✔ [18501/18517] Built RltKf006.Order (2.0s)
+⚠ [18503/18517] Built RltKf006.Ends (3.8s)
+warning: RltKf006/Ends.lean:36:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RltKf006/Ends.lean:64:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18505/18517] Built RltKf006.Phase (3.4s)
+✔ [18507/18517] Built RltKf006.Realise (3.5s)
+✔ [18509/18517] Built RltKf006.Carriers (4.2s)
+✔ [18511/18517] Built RltKf006.Controls (6.8s)
+ℹ [18513/18517] Built RltKf006.Audit (16s)
+info: RltKf006/Audit.lean:42:0: THEOREM RLT.KF006.average_continuous AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.average_le_of_periodic AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.best_phase AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.bit_measurable AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.bitsCoin AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.bitsProb AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.bits_eval AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.bits_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.causalLE_of_kf004 AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.class_of_antitone AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.class_of_monotone AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.coin_and AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.coin_prob AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.coords_memLp AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.corollary_7_3 AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.corollary_7_3_cyclostationary AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.corollary_7_3_reverse AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.endpoint_forms_lower AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.endpoint_forms_upper AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.err_bounds AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.err_le_of_causalLE AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.err_of_process AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.every_form_occurs AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.fair_moments AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.initial_segment AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.integral_coin AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.limits_exist AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.measurable_diagonal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.measurable_restrict_path AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.memLp_law AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.mse_of_indep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.mse_of_known AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.mse_of_orthogonal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ01_infinitely_many_plateaus AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ02_closed_end AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ03_left_end AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ04_strictness AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ05_causality AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ06_signal_independence AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ07_separate_laws AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ08_fixed_fraction AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ09_average_order AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ10_best_phase AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.ncJ11_latency AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.nonstrict_lower AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.open_iff_right_continuous AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.own_period_average AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.pcJ_strict AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.phaseErr_const AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.phaseErr_measurable AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.phaseErr_periodic AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.plateau_excluded AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.precision_sweep AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.prod_coin AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.realisation AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.revealErr_eq AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.reveal_causal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.reveal_measurable AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.sqrt_integral_add_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.sqrt_mse_le AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.stair_facts AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.sweep_antitone AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.switch_causal AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.switch_measurable AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.switch_mse AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.tentCurve_facts AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.thresholds AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.trichotomy_lower AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.trichotomy_open AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.trichotomy_upper AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.window_average AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.window_iff_component AXIOMS [Classical.choice, Quot.sound, propext]
+THEOREM RLT.KF006.worst_phase AXIOMS [Classical.choice, Quot.sound, propext]
+AUDIT PASS: 229 constants, 73 theorems, permitted axioms only
+✔ [18515/18517] Built RltKf006 (11s)
+Build completed successfully (18517 jobs).

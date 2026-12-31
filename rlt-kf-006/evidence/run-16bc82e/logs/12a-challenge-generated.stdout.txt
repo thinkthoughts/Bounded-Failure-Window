@@ -1,0 +1,1 @@
+wrote ChallengeJ.lean with 30 statements, and ChallengeJWrong.lean

@@ -1,0 +1,26 @@
+== A. finite processes, exact (KJ-O1, O3, C2, C3, C4, C5)
+PASS  540 curves along chains of 5 (each time, before each time, worst, best, average): 0 rise, 480 fall strictly; 7362 failure sets, 0 other than an initial segment
+PASS  garblings that look ahead: the error at some time falls below the original in 60 of 60; given the whole path in 0 of 60
+== B. continuous curves, exact (KJ-S3, S5, S7, E1, E2, E4)
+PASS  3888 monotone curves with ends in or out and tolerances on and between their values (624 on a plateau): 0 outside the registered forms
+PASS  the same routine finds windows for 512 of 1024 arbitrary curves
+PASS  NC-J04: P >= R in place of P > R closes the right end, and adds the plateau at height R
+PASS  NC-J03: a domain with its left end keeps it in the failure set
+== C. periodic curves with different periods, exact (KJ-C7, NC-J08)
+PASS  400 pairs, one curve below the other at every time, each averaged over its own period: 0 averages out of order; read at a fixed fraction of the period, 66 out of order
+== D. the thesis' sampled models and the latency sweep, numerical
+PASS  integrate-and-dump, posterior error against the closed form of Theorem 7.15: largest gap 2.2e-16
+PASS  nested grids (Corollary 7.14): the finer error is below the coarser one at every time, largest excess -3.0e-04
+PASS  integrate-and-dump: best phase, worst phase and own-period average all rise with the interval
+PASS  point samples: the best phase falls while worst phase and average rise, so the sweep has no causal order in either direction (Proposition 7.16)
+PASS  NC-J11: latency sweep, printed values 0.0099505 and 0.0099763 reproduced; ordered on each side of 1; window (0.181, 2.985)
+== E. controls, exact
+PASS  NC-J05: error tent/4, failure set at 1/8 is the window (-1/2, 1/2)
+PASS  NC-J06: error tent/4, failure set at 1/8 is the window (-1/2, 1/2)
+PASS  NC-J06: the manufactured observation has the joint law of the other member, and U is independent of the signal
+PASS  NC-J07: the member that Y' imitates by its separate law has error (1 - q)/4, any q from any other
+PASS  NC-J08: ordered at every time; half way through its own period the poorer member reads 0, the richer 1/4
+PASS  NC-J09: ordered averages, crossing curves
+PASS  NC-J10: the infimum over time jumps from 1 to 0 at 0, each curve being continuous
+PASS  NC-J01: 1/(1 + staircase) is non-increasing with 20 plateaus in 20 turns, one more in every turn
+RESULT PASS
