@@ -4,7 +4,11 @@ If each member of a sweep can be made causally from the next, the optimal error 
 
 Read first: [`REPORT.md`](REPORT.md). Registration, made before the proofs: [`REGISTRATION.md`](REGISTRATION.md). Statement by statement: [`CORRESPONDENCE.md`](CORRESPONDENCE.md). Questions for the author: [`AUTHOR_QUESTIONS.md`](AUTHOR_QUESTIONS.md).
 
-## Independent VPS acceptance: pending
+## Independent VPS acceptance: PASS (24/24, engines)
+
+Independent VPS clean replay (Dan Hawkley, December 30, 2026 Mountain Time; timestamp December 31 UTC): **24/24 PASS, scope engines**, pinned source `16bc82e9c3cc003510b70d21fec5bd9dd3d33e0e`, zero local changes. [Sealed VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/374d0420c3cff217c5752306ce6e7c77db8d18ef/rlt-kf-006/evidence/vps-acceptance); all 56 published file hashes independently checked against the manifest. Manifest SHA-256: `108bb8436a9cb05b0f54ca192b3389cee9cd9fe2ff29840a732dfc31965ebce9`. Author reading of the twelve questions remains pending; full SDK/RV is NOT_RUN/deferred. Physical validation is outside this result.
+
+### Reproduction command
 
 About 25 to 35 minutes on two cores, 13 GB of disk, 6 GB of free memory, Python 3.10 or later. The backend paths default to those of the earlier acceptances.
 
@@ -37,7 +41,7 @@ Lean alone: `cd rlt-kf-006/lean && lake exe cache get && lake build RltKf006`.
 | `controls/` | 5 scripts that must fail, each for a registered reason |
 | `independent/sweep_independent.py` | independent computation, standard library only |
 | `rlt/` | direct engine replay; prepared RLT registrations |
-| `evidence/` | sealed developer runs |
+| `evidence/` | sealed developer and independent VPS runs |
 
 ## Pins
 
