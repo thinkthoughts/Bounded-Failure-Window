@@ -36,6 +36,8 @@ By the rules fixed before the proofs (registration, section 5) these are: Coroll
 
 ## Verification
 
+Independent VPS clean replay (Dan Hawkley, December 30, 2026 Mountain Time; timestamp December 31 UTC): **24/24 PASS, scope engines**, pinned source `16bc82e9c3cc003510b70d21fec5bd9dd3d33e0e`, zero local changes. [Sealed VPS evidence](https://github.com/thinkthoughts/Bounded-Failure-Window/tree/374d0420c3cff217c5752306ce6e7c77db8d18ef/rlt-kf-006/evidence/vps-acceptance); all 56 published file hashes independently checked against the manifest. Manifest SHA-256: `108bb8436a9cb05b0f54ca192b3389cee9cd9fe2ff29840a732dfc31965ebce9`. Author reading of the twelve questions remains pending; full SDK/RV is NOT_RUN/deferred. Physical validation is outside this result.
+
 Developer clean clone of `16bc82e`, Python 3.10.20: **24 of 24 steps PASS** ([`evidence/run-16bc82e`](evidence/run-16bc82e)).
 
 | Check | Outcome |
@@ -58,7 +60,7 @@ The clean run passed at the first attempt. The first engine replay, before the i
 
 ## Open
 
-- **Independent VPS acceptance: pending** (Dan Hawkley).
+- **Independent VPS acceptance: PASS (24/24, engine scope)** (Dan Hawkley; sealed published evidence above).
 - **Author reading: pending** (John Holder, twelve questions).
 - **RLT SDK workspace, RLT statement digests, RLT-RV: NOT_RUN**, deferred by agreement and non-blocking. `rlt/` holds untested registrations.
 - **Premises**: a physical sweep satisfies Definition 7.1; continuity of P along a given sweep; the printed formula of Proposition 7.11 in control NC-J11.
